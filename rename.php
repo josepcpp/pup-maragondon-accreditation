@@ -12,7 +12,7 @@ if (empty($_SESSION['cms_auth'])) {
 }
 
 $token = $_POST['_csrf'] ?? '';
-if (empty($token) || $token !== ($_SESSION['csrf_token'] ?? '')) {
+if (empty($token) || !hash_equals((string) ($_SESSION['csrf_token'] ?? ''), (string) $token)) {
     http_response_code(403);
     echo json_encode(['ok' => false, 'error' => 'Invalid CSRF token']);
     exit;

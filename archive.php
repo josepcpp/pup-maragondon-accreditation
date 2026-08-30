@@ -21,7 +21,7 @@ if (!is_dir(RECYCLE_DIR)) mkdir(RECYCLE_DIR, 0755, true);
 // ── CSRF validation ───────────────────────────────────────────────────────────
 function requireCsrf(): void {
     $token = $_POST['_csrf'] ?? ($_SERVER['HTTP_X_CSRF_TOKEN'] ?? '');
-    if (empty($token) || $token !== ($_SESSION['csrf_token'] ?? '')) {
+    if (empty($token) || !hash_equals((string) ($_SESSION['csrf_token'] ?? ''), (string) $token)) {
         http_response_code(403);
         echo json_encode(['ok' => false, 'error' => 'Invalid or missing CSRF token']);
         exit;

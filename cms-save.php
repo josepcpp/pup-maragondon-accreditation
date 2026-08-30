@@ -24,7 +24,7 @@ if (empty($_SESSION['cms_auth'])) {
 
 // ── CSRF check ────────────────────────────────────────────────────────────────
 $csrfHeader = $_SERVER['HTTP_X_CSRF_TOKEN'] ?? '';
-if (empty($csrfHeader) || $csrfHeader !== ($_SESSION['csrf_token'] ?? '')) {
+if (empty($csrfHeader) || !hash_equals((string) ($_SESSION['csrf_token'] ?? ''), (string) $csrfHeader)) {
     http_response_code(403);
     echo json_encode(['ok' => false, 'error' => 'Invalid or missing CSRF token']);
     exit;

@@ -9,6 +9,7 @@ your-project/
 ├── cms-save.php          ← API endpoint: saves JSON from admin panel
 ├── admin.php             ← Hidden admin panel (secret URL, password login)
 ├── config.sample.php     ← Template for config.php (committed)
+├── hash-password.php     ← CLI tool: generates the bcrypt hash for config.php
 ├── config.php            ← Admin password — NOT committed, create on each server
 │
 ├── upload.php            ← Media upload endpoint (MIME-validated)
@@ -56,14 +57,25 @@ not part of this repository. Create it from the template:
 cp config.sample.php config.php
 ```
 
-Then open `config.php` and set a strong password:
-```php
-define('CMS_PASSWORD', 'your-strong-password-here');
+Then generate the password hash:
+
+```bash
+php hash-password.php
 ```
 
-`admin.php` refuses to start if `config.php` is missing or still holds the
-placeholder value. Never commit `config.php`, and never put the real password
-in `config.sample.php`.
+It prompts for a password and prints a line like:
+```php
+define('CMS_PASSWORD_HASH', '$2y$10$...');
+```
+
+Paste that into `config.php`, replacing the empty placeholder. The plaintext
+password is never written to disk — only the bcrypt hash is stored, and
+`admin.php` checks it with `password_verify()`.
+
+`admin.php` refuses to start if `config.php` is missing or the hash is unset.
+Never commit `config.php`, and never put a real hash in `config.sample.php`.
+
+To change the password later, run `hash-password.php` again and replace the line.
 
 ### 4. Access the admin panel
 Go to: `https://yoursite.com/admin.php`
@@ -112,6 +124,12 @@ To add another program:
 - `upload.php` derives each file's extension from its sniffed MIME type, never
   from the uploaded filename. SVG is rejected because it executes script when
   opened directly
+- The admin password is stored only as a bcrypt hash and checked with
+  `password_verify()`; the plaintext is never written to disk
+- CSRF tokens on all four write endpoints are compared with `hash_equals()`,
+  so the check does not leak information through timing
+- `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy` and
+  `Permissions-Policy` are set site-wide in `.htaccess`
 - **Never commit `config.php`** — it is in `.gitignore` and must be created
   separately on each server
 
@@ -128,8 +146,8 @@ those limits in `php.ini` instead.
 | Problem | Solution |
 |---|---|
 | "Could not write temp file" | Run `chmod 755 data/` on the server |
-| "Missing config.php" on the admin page | Run `cp config.sample.php config.php` and set a password |
-| Login not working | Check `CMS_PASSWORD` in `config.php` |
+| "Missing config.php" on the admin page | Run `cp config.sample.php config.php`, then `php hash-password.php` |
+| Login not working | Regenerate the hash with `php hash-password.php` and update `config.php` |
 | Upload rejected as too large | `upload.php` caps uploads at 100 MB; host larger PDFs externally |
 | Changes not appearing | Clear browser cache, or check JSON was saved correctly |
 | Images not showing | Verify the image path is correct relative to the site root |

@@ -14,13 +14,13 @@ session_start();
 $configFile = __DIR__ . '/config.php';
 if (!file_exists($configFile)) {
     http_response_code(500);
-    exit('Missing config.php — copy config.sample.php to config.php and set CMS_PASSWORD.');
+    exit('Missing config.php — copy config.sample.php to config.php and run: php hash-password.php');
 }
 require_once $configFile;
 
-if (!defined('CMS_PASSWORD') || CMS_PASSWORD === '' || CMS_PASSWORD === 'change-me-before-going-live') {
+if (!defined('CMS_PASSWORD_HASH') || CMS_PASSWORD_HASH === '' || !str_starts_with(CMS_PASSWORD_HASH, '$2y$')) {
     http_response_code(500);
-    exit('CMS_PASSWORD is not set in config.php.');
+    exit('CMS_PASSWORD_HASH is not set in config.php — run: php hash-password.php');
 }
 
 define('CMS_DATA_DIR', __DIR__ . '/data/');
@@ -103,7 +103,7 @@ $ip = $_SERVER['REMOTE_ADDR'] ?? '0.0.0.0';
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['cms_password'])) {
     if (isRateLimited($ip)) {
         $loginError = 'Too many failed attempts. Please wait a few minutes and try again.';
-    } elseif ($_POST['cms_password'] === CMS_PASSWORD) {
+    } elseif (password_verify((string) $_POST['cms_password'], CMS_PASSWORD_HASH)) {
         recordAttempt($ip, true);
         session_regenerate_id(true);
         $_SESSION['cms_auth']      = true;

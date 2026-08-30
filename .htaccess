@@ -18,9 +18,10 @@
 # No directory listings anywhere on the site.
 Options -Indexes
 
-# config.php holds the admin password. It is only ever require'd from PHP,
-# so it never needs to be reachable over HTTP.
-<FilesMatch "(?i)^config(\.sample)?\.php$">
+# config.php holds the admin password hash and hash-password.php generates it.
+# Both are only ever used server-side or from the command line, so neither needs
+# to be reachable over HTTP.
+<FilesMatch "(?i)^(config(\.sample)?|hash-password)\.php$">
     <IfModule mod_authz_core.c>
         Require all denied
     </IfModule>
@@ -29,3 +30,17 @@ Options -Indexes
         Deny from all
     </IfModule>
 </FilesMatch>
+
+<IfModule mod_headers.c>
+    # Don't let a browser second-guess a declared Content-Type.
+    Header always set X-Content-Type-Options "nosniff"
+    # The admin panel should never be framed by another site (clickjacking).
+    Header always set X-Frame-Options "SAMEORIGIN"
+    # Don't leak the full admin URL in referrers to external sites.
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    # This site needs none of these device APIs.
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=(), payment=()"
+    # No Content-Security-Policy yet: the pages use Google Fonts and inline
+    # scripts, so a strict policy needs testing rather than a blind add.
+    # No HSTS yet either — only add it once the site is served over HTTPS.
+</IfModule>

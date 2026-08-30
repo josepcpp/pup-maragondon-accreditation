@@ -2,12 +2,15 @@
 /**
  * config.sample.php — template for local configuration.
  *
- * Setup: copy this file to config.php and set a real password.
- *   cp config.sample.php config.php
+ * Setup:
+ *   1. cp config.sample.php config.php
+ *   2. php hash-password.php
+ *   3. paste the printed line into config.php, replacing the one below
  *
  * config.php is excluded from version control by .gitignore. Never commit it,
- * and never put the real password in this sample file.
+ * and never put a real hash in this sample file.
  */
 
-// Admin panel password. Use something long and unique to this site.
-define('CMS_PASSWORD', 'change-me-before-going-live');
+// bcrypt hash of the admin password — generate it with hash-password.php.
+// The plaintext password is never stored on disk.
+define('CMS_PASSWORD_HASH', '');
