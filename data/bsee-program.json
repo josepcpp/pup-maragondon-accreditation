@@ -1,0 +1,340 @@
+{
+    "hero": {
+        "eyebrow": "PUP Maragondon — Program Under Survey",
+        "title_line1": "Bachelor of Science",
+        "title_accent": "Electrical",
+        "title_line2": "Engineering",
+        "subtitle": "BSEE · College of Engineering",
+        "description": "A comprehensive, industry-aligned engineering program that produces globally competent electrical engineers equipped with the knowledge, skills, and values to design, analyze, and innovate for the advancement of Philippine industry.",
+        "stats": [
+            {
+                "target": "4",
+                "label": "Years Program"
+            },
+            {
+                "target": "189",
+                "label": "Active Students"
+            },
+            {
+                "target": "8",
+                "label": "Faculty Members"
+            },
+            {
+                "target": "65.22%",
+                "label": "% Board Pass Rate"
+            }
+        ]
+    },
+    "description": {
+        "paragraphs": [
+            "The Bachelor of Science in Electrical Engineering (BSEE) is a four-year engineering degree program designed to prepare students for the practice of electrical engineering in the fields of power generation, transmission, distribution, instrumentation, control systems, electrical machines, renewable energy, and industrial automation. The program equips students with competencies in the analysis, design, operation, maintenance, and management of electrical systems and facilities using scientific and mathematical principles, modern engineering tools, and outcomes-based education approaches.",
+            "The program is implemented pursuant to CHED Memorandum Order (CMO) No. 88, series of 2017 entitled “Policies, Standards and Guidelines for the Bachelor of Science in Electrical Engineering (BSEE) Program,” effective Academic Year 2018–2019. The curriculum follows the Outcomes-Based Education (OBE) framework under CHED CMO No. 37, s. 2012 and quality assurance standards under CMO No. 46, s. 2012.",
+            "The program includes foundational courses in mathematics, natural sciences, engineering sciences, and professional electrical engineering subjects such as power systems, electrical machines, electrical design, power electronics, control engineering, industrial plants, and electrical safety. Laboratory experimentation, research, practicum, and capstone design are integral parts of the curriculum.",
+            "Graduates of the program are qualified to take the Electrical Engineer Licensure Examination administered by the Professional Regulation Commission (PRC). Career opportunities include electrical design engineer, power systems engineer, plant engineer, maintenance engineer, energy auditor, control systems engineer, electrical consultant, academe practitioner, and positions in electric utilities, manufacturing industries, construction firms, and government agencies."
+        ],
+        "details": [
+            {
+                "label": "Degree",
+                "value": "Bachelor of Science in Electrical Engineering"
+            },
+            {
+                "label": "Duration",
+                "value": "4 Years (8 Semesters)"
+            },
+            {
+                "label": "Total Units",
+                "value": "168 Academic Units"
+            },
+            {
+                "label": "Accreditation",
+                "value": "AACCUP Level II (Under Survey)"
+            },
+            {
+                "label": "Licensure Exam",
+                "value": "Electrical Engineer Licensure Exam (EELE)"
+            },
+            {
+                "label": "College",
+                "value": ""
+            },
+            {
+                "label": "Campus",
+                "value": "PUP Maragondon, Cavite"
+            }
+        ]
+    },
+    "objectives": {
+        "intro": "The BSEE program is guided by defined Program Educational Objectives (PEOs) and Student Outcomes (SOs) aligned with ABET and CHED standards.",
+        "peos": [
+            {
+                "code": "PEO1",
+                "text": "Practice their profession as competent and ethical Electrical Engineers, contributing to Philippine power and industrial development."
+            },
+            {
+                "code": "PEO2",
+                "text": "Demonstrate leadership in multidisciplinary engineering environments, applying electrical principles to solve complex real-world problems."
+            },
+            {
+                "code": "PEO3",
+                "text": "Pursue lifelong learning through continuing education and active participation in professional engineering organizations."
+            },
+            {
+                "code": "PEO4",
+                "text": "Engage in research, innovation, and entrepreneurship to advance electrical engineering and contribute to national development."
+            }
+        ],
+        "sos": [
+            {
+                "code": "SO-a",
+                "text": "Apply knowledge of mathematics, science, and engineering fundamentals to electrical engineering problems."
+            },
+            {
+                "code": "SO-b",
+                "text": "Design and conduct experiments, analyze and interpret data in electrical systems and circuits."
+            },
+            {
+                "code": "SO-c",
+                "text": "Design electrical systems, components, or processes to meet desired needs within realistic constraints."
+            },
+            {
+                "code": "SO-d",
+                "text": "Function effectively on multidisciplinary teams and communicate technical information clearly."
+            },
+            {
+                "code": "SO-e",
+                "text": "Understand professional and ethical responsibility, and the impact of engineering on society and the environment."
+            },
+            {
+                "code": "SO-f",
+                "text": "Recognize the need for and engage in lifelong learning and professional growth."
+            }
+        ]
+    },
+    "chair": {
+        "image": "",
+        "image_alt": "Program Chair",
+        "name": "",
+        "title": "PROGRAM CHAIR",
+        "paragraphs": [
+            "Good day, students.\n\nIn line with our commitment to providing quality education and fostering professional growth, we encourage all students to take an active role in the different initiatives and requirements of the program. Your participation is essential in maintaining the standards and integrity of our academic community.\n\nMay we all continue to uphold excellence, preparedness, and teamwork as we move forward. Together, we can achieve greater success and further improve the program for future generations.\n\nThank you for your dedication and support.\n\n- Dr. Edison E. Mojica, PEE"
+        ],
+        "image_position": "50% 20%",
+        "video_url": ""
+    },
+    "avp": {
+        "youtube_id": "",
+        "caption": "BSEE Audio-Visual Presentation · PUP Maragondon Campus · AY 2025-2026"
+    },
+    "gallery": [
+        {
+            "image": "assets/uploads/images/5901878a-2f76-4318-83bf-858626710740_1779076247.jpg",
+            "alt": "Electrical Lab",
+            "label": "Electrical Machines Laboratory",
+            "image_position": "56% 70%"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=400&q=80",
+            "alt": "Power Systems Lab",
+            "label": "Power Systems Laboratory"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=400&q=80",
+            "alt": "Students",
+            "label": "Student Project Presentations"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=300&q=80",
+            "alt": "Campus",
+            "label": "Campus Life"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=300&q=80",
+            "alt": "Projects",
+            "label": "Capstone Engineering Projects"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1562774053-701939374585?w=600&q=80",
+            "alt": "PUP Campus",
+            "label": "PUP Maragondon Campus"
+        }
+    ],
+    "alumni": [
+        {
+            "name": "Engr. Jann Frey P. Pescasio",
+            "role": "Electrical Design Engineer — JHA Consulting Engineers",
+            "batch": "Batch 2020",
+            "quote": "PUP Maragondon's rigorous curriculum and hands-on lab work gave me the foundation I needed to excel in the power sector.",
+            "photo": "",
+            "photo_alt": "Alumni",
+            "video_url": "https://youtu.be/1v0emtdD51I?si=j168owKvjKGCW1uV",
+            "video_title": "Alumni Testimonial - Engr. Pescasio"
+        },
+        {
+            "name": "Engr. Melvin S. Tubal",
+            "role": "President / Owner — MJRB Engineering Services, Trading and Consultancy",
+            "batch": "Batch 2018",
+            "quote": "The faculty at PUP Maragondon are world-class. Their guidance shaped me into the engineer I am today.",
+            "photo": "",
+            "photo_alt": "Alumni",
+            "video_url": "https://youtu.be/a4k_tNPeUPk?si=PSjRteZ3G_-jq3DC",
+            "video_title": "Alumni Testimonial - Engr. Tubal"
+        },
+        {
+            "name": "Engr. Bryan Palustre",
+            "role": "BIZ Zone Officer — Meralco BIZ North Metro East Zone",
+            "batch": "Batch 2012",
+            "quote": "From power systems lab to the national grid — PUP BSEE prepared me for every challenge in my career.",
+            "photo": "",
+            "photo_alt": "Alumni",
+            "video_url": "https://youtu.be/NIx3U4CNF1w?si=pw_9VO_bvLfVd0YM",
+            "video_title": "Alumni Testimonial - Engr. Palustre"
+        }
+    ],
+    "faculty": [
+        {
+            "name": "Dr. Edison E. Mojica, PEE",
+            "title": "Program Coordinator",
+            "specializations": [
+                "Research Electronics"
+            ],
+            "photo": "assets/uploads/images/8c336256-da36-4244-a37d-491881968462_1779098587.jpg"
+        },
+        {
+            "name": "Engr. Rico H. Balderama",
+            "title": "Assoc. Prof.",
+            "specializations": [
+                "Circuit Analysis",
+                "Electronics"
+            ],
+            "photo_alt": "Circuits"
+        },
+        {
+            "name": "Engr. Melvin S. Tubal, PEE",
+            "title": "Instructor",
+            "specializations": [
+                "Project Management",
+                "Electrical Design and Maintenance"
+            ],
+            "photo": "assets/uploads/images/e66f64d2-3c0f-4005-93ed-a637a860d348__1__1779098648.jpg"
+        },
+        {
+            "name": "Engr. Bryan L. Palustre",
+            "title": "Instructor ",
+            "specializations": [
+                "Distribution Design"
+            ],
+            "photo": "assets/uploads/images/ceff8d63-b9b5-46e3-826b-33d961029553_1779098954.jpg"
+        },
+        {
+            "name": "Engr. Lev L. Abril",
+            "title": "Instructor I",
+            "specializations": [
+                "Electrical Apparatus",
+                "Economy"
+            ],
+            "photo": "assets/uploads/images/652959c0-1194-44f8-b87d-75e7fb47977d_1779157303.jpg"
+        },
+        {
+            "name": "Engr. Joel C. Gammayao",
+            "title": "Instructor ",
+            "specializations": [
+                "Power System"
+            ],
+            "photo": "assets/uploads/images/51c28738-1dd9-4237-a628-67397599684d_1779157381.jpg"
+        },
+        {
+            "name": "Engr. Marcelo B. Narvaez",
+            "title": "Instructor",
+            "specializations": [
+                "Control Systems"
+            ],
+            "photo": "assets/uploads/images/e0ada755-d96c-48f6-be31-06f4ec218ed4_1779098614.jpg",
+            "photo_alt": "",
+            "photo_position": "50% 20%"
+        },
+        {
+            "name": "Engr. Andrew Bitancor, PEE",
+            "title": "Special Lecturer",
+            "specializations": [
+                "Power System and Electrical Machines"
+            ],
+            "photo": "assets/uploads/images/e766b33f-5e87-4dca-acd0-aa14f822c171_1779100431.jpg",
+            "photo_alt": "",
+            "photo_position": "50% 20%"
+        }
+    ],
+    "narratives": {
+        "extension": {
+            "youtube_id": "https://youtu.be/CSW84_XqZDw?si=K6MoXdoKZFl0gvQm",
+            "thumbnail": "",
+            "caption": "Extension Program Narrative",
+            "pdf": "assets/uploads/pdfs/NARRATIVE-_EXTENSION-BSEE_1783428578.pdf",
+            "pdf_label": "Extension Narrative Document",
+            "pdfs": [
+                {
+                    "label": "EVIDENCES",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        "faculty_development": {
+            "youtube_id": "https://youtu.be/mhECVw9Rzao?si=WoyYu9jq57Y9aT5A",
+            "thumbnail": "",
+            "caption": "Faculty Development Narrative",
+            "pdf": "assets/uploads/pdfs/BSEE_Narrative_Faculty_Dev_1783428606.pdf",
+            "pdf_label": "Faculty Development Narrative Document",
+            "pdfs": [
+                {
+                    "label": "EVIDENCES",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        "instruction": {
+            "youtube_id": "https://youtu.be/FBzDjgpbji8?si=GvaWq1BRkH9BdPVU",
+            "thumbnail": "",
+            "caption": "Instruction Narrative",
+            "pdf": "assets/uploads/pdfs/Instuction_BSEE_1783428661.pdf",
+            "pdf_label": "Instruction Narrative Document",
+            "pdfs": [
+                {
+                    "label": "EVIDENCES",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        "library": {
+            "youtube_id": "https://youtu.be/M5ZYjWyWpF8?si=c0QdMccM4eWBlvNr",
+            "thumbnail": "",
+            "caption": "Library Services Narrative",
+            "pdf": "assets/uploads/pdfs/BSEE_-_NARRATIVE_1783428680.pdf",
+            "pdf_label": "Library Narrative Document",
+            "pdfs": [
+                {
+                    "label": "EVIDENCES",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,2190 @@
+{
+    "hero": {
+        "eyebrow": "Transparency & Accountability",
+        "title": "Good Governance",
+        "subtitle": "PUP Maragondon Campus is committed to transparency, accountability, and integrity in public service — making government documents accessible to all."
+    },
+    "intro": {
+        "heading": "Transparency in Public Service",
+        "description": "In compliance with Republic Act No. 11032 (Ease of Doing Business and Efficient Government Service Delivery Act) and Executive Order No. 2 (Freedom of Information), PUP Maragondon Campus makes the following official documents available for public access.",
+        "year": "2026"
+    },
+    "categories": [
+        {
+            "id": "mandate",
+            "icon": "fa-landmark",
+            "title": "Agency Mandate & Leadership",
+            "description": "Institutional mandate, organizational structure, functions, and official contact information.",
+            "documents": [
+                {
+                    "title": "Agency Mandate",
+                    "url": "https://www.pup.edu.ph/about/mandate.aspx",
+                    "year": "2023"
+                },
+                {
+                    "title": "Vision and Mission",
+                    "url": "https://www.pup.edu.ph/about/vm.aspx",
+                    "year": "2023"
+                },
+                {
+                    "title": "University Officials with Contact Information",
+                    "url": "https://www.pup.edu.ph/about/contactinformation.aspx",
+                    "year": "2023"
+                },
+                {
+                    "title": "Agency Mandate",
+                    "url": "https://www.pup.edu.ph/about/mandate.aspx",
+                    "year": "2024"
+                },
+                {
+                    "title": "Vision and Mission",
+                    "url": "https://www.pup.edu.ph/about/vm.aspx",
+                    "year": "2024"
+                },
+                {
+                    "title": "University Officials with Contact Information",
+                    "url": "https://www.pup.edu.ph/about/contactinformation.aspx",
+                    "year": "2024"
+                },
+                {
+                    "title": "Agency Mandate",
+                    "url": "https://www.pup.edu.ph/about/mandate.aspx",
+                    "year": "2025"
+                },
+                {
+                    "title": "Vision and Mission",
+                    "url": "https://www.pup.edu.ph/about/vm.aspx",
+                    "year": "2025"
+                },
+                {
+                    "title": "University Officials with Contact Information",
+                    "url": "https://www.pup.edu.ph/about/contactinformation.aspx",
+                    "year": "2025"
+                },
+                {
+                    "title": "Agency Mandate",
+                    "url": "https://www.pup.edu.ph/about/mandate.aspx",
+                    "year": "2026"
+                },
+                {
+                    "title": "Vision and Mission",
+                    "url": "https://www.pup.edu.ph/about/vm.aspx",
+                    "year": "2026"
+                },
+                {
+                    "title": "University Officials with Contact Information",
+                    "url": "https://www.pup.edu.ph/about/contactinformation.aspx",
+                    "year": "2026"
+                }
+            ]
+        },
+        {
+            "id": "budget",
+            "icon": "fa-coins",
+            "title": "Budget & Financial Planning",
+            "description": "Multi-year budgets, performance targets, and fiscal year budget allocations for the campus.",
+            "documents": [
+                {
+                    "title": "FY 2023 Budget",
+                    "url": "https://drive.google.com/file/d/12Jcp9HNq08_dG6wb_xUPxS56kvkLWey9/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FY 2023 GAA Performance Targets",
+                    "url": "https://drive.google.com/file/d/1yPjtNNYOk7ATmQoMAjm-a5gwpbQ-O7fT/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FY 2024 Budget",
+                    "url": "https://drive.google.com/file/d/1XBrX9dR9ySd8PG476kHfD-FFnVJ9tQF1/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 GAA Performance Targets",
+                    "url": "https://drive.google.com/file/d/1YA2-XRt9zZswQq_BlUXD4w7_oMOxGwi_/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2025 Budget",
+                    "url": "https://drive.google.com/file/d/1_LNdJTqxxkFKA5DxACvaVaEC0dW3uMx5/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 GAA Performance Targets",
+                    "url": "https://drive.google.com/file/d/1OuBbps_AUYnQSil8sFylQmj-epCLJTrv/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2026 Budget",
+                    "url": "https://drive.google.com/file/d/1KiesNQKIPGqx39wzL7nKuZjzI9R3RTrV/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "FY 2026 GAA Performance Targets",
+                    "url": "https://drive.google.com/file/d/1ZK--UNo04vQgJsZloj3Z7gO93SdyDg0I/view?usp=drive_link",
+                    "year": "2026"
+                }
+            ]
+        },
+        {
+            "id": "budget-mod",
+            "icon": "fa-arrows-rotate",
+            "title": "Budget Modifications",
+            "description": "Quarterly tracking of budget changes, realignments, and supplemental appropriations.",
+            "documents": [
+                {
+                    "title": "Modification Advice Form (MAF) No. 2023-12-011: Regular Agency Fund - General Fund - New General Appropriations - Specific Budgets of National Government Agencies",
+                    "url": "https://drive.google.com/file/d/1Dn7VzvGr1kFzuJDCQqDdOzxRVd2App_Q/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "Budget Modification (FY 2024 GAA) - Current: First Quarter",
+                    "url": "https://drive.google.com/file/d/1DSIpUmxCJEY_lqPzMoZ-M0eehMG7F72B/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Budget Modification (FY 2024 GAA) - Current: Second Quarter",
+                    "url": "https://drive.google.com/file/d/1YOfAtmCYRh0pLGMlvSAr0bVS4VpeBjpC/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Budget Modification (FY 2024 GAA) - Current: Third Quarter",
+                    "url": "https://drive.google.com/file/d/1sDrwNhTsvIw5wVBXuUqtRQvBh-G6ersM/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Budget Modification (FY 2024 GAA) - Current: Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1ZCuqFTpE_zSKbXsAH74j1W7W4s2KqgR_/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Budget Modification (FY 2024 GAA) - Continuing: First Quarter",
+                    "url": "https://drive.google.com/file/d/1THYlUa2FAcMur7DOF6S-mn0fJWxshGTp/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Budget Modification (FY 2024 GAA) - Continuing: Second Quarter",
+                    "url": "https://drive.google.com/file/d/15nWFJeqF84GN4M5F5g-z0Rn7p3f06IAS/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Budget Modification (FY 2024 GAA) - Continuing: Third Quarter",
+                    "url": "https://drive.google.com/file/d/13WOymH_7eVnZM--cvHqfuU2-cus87O0C/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Budget Modification (FY 2024 GAA) - Continuing: Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/17Tu1r5af0zMgsdM0kRyNnsYm6wtmOEAD/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Budget Modification (FY 2025 GAA) - Current: First Quarter",
+                    "url": "https://drive.google.com/file/d/19UAIP8svpRqmEVXz6mx2zpQhNKsTuPTJ/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Budget Modification (FY 2025 GAA) - Current: Second Quarter",
+                    "url": "https://drive.google.com/file/d/15cl8TMOu4Wp-g1umn0AmS8mfkFbQxC-y/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Budget Modification (FY 2025 GAA) - Current: Third Quarter",
+                    "url": "https://drive.google.com/file/d/12Q7rg4XeQDY4Ux5vhbNx2u1SXrN9hK0h/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Budget Modification (FY 2025 GAA) - Current: Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1pWltlqUcIbAMkh4vQRugB7musofLOFBP/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Budget Modification (FY 2025 GAA) - Continuing: First Quarter",
+                    "url": "https://drive.google.com/file/d/19UAIP8svpRqmEVXz6mx2zpQhNKsTuPTJ/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Budget Modification (FY 2025 GAA) - Continuing: Second Quarter",
+                    "url": "https://drive.google.com/file/d/1nYP9bZ1szpSr3nZxLA3o5AF12Y4oJ7D0/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Budget Modification (FY 2025 GAA) - Continuing: Third Quarter",
+                    "url": "https://drive.google.com/file/d/1Ofmh1BfgTLn0auWDMhNeGSRDNcPHn0B3/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Budget Modification (FY 2025 GAA) - Continuing: Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1TW9m7DNa0Prij89_JXzuoUF2mINjePgv/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Budget Modification (FY 2025 GAA) - APSA: First Quarter",
+                    "url": "https://drive.google.com/file/d/19UAIP8svpRqmEVXz6mx2zpQhNKsTuPTJ/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Budget Modification (FY 2025 GAA) - APSA: Second Quarter",
+                    "url": "https://drive.google.com/file/d/14O5YDsgJ7prpTULx1d_NWaengTeS7RXK/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Budget Modification (FY 2025 GAA) - APSA: Third Quarter",
+                    "url": "https://drive.google.com/file/d/1lHboYHrA32Wg8_gYpR3UbZ9nQnOi-_Ds/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Budget Modification (FY 2025 GAA) - APSA: Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/144NnC9cLEprCcdw6Z0MO37koEUwj4pos/view?usp=sharing",
+                    "year": "2025"
+                },
+                {
+                    "title": "Budget Modification (FY 2026 GAA) - MAF Current: First Quarter",
+                    "url": "https://drive.google.com/file/d/1jBxlKXkUfxObm_864I94S8lbcEn66CEm/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "Budget Modification (FY 2026 GAA) - MAF Continuing: First Quarter",
+                    "url": "https://drive.google.com/file/d/1BoIMpFm_6iAhv-84IiiFar-lAVXN2uwd/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "Budget Modification (FY 2025 GAA) - APSA: First Quarter",
+                    "url": "https://drive.google.com/file/d/1xh5SXjNHn08yqBIOXEsAmI1D1H5xwaF1/view?usp=drive_link",
+                    "year": "2026"
+                }
+            ]
+        },
+        {
+            "id": "procurement",
+            "icon": "fa-file-contract",
+            "title": "Procurement",
+            "description": "Annual and supplemental procurement plans, awarded contracts, and notices organized by procurement method.",
+            "documents": [
+                {
+                    "title": "A. FY 2024 Annual Procurement Plan",
+                    "url": "https://drive.google.com/file/d/1lBSMXgiJWhjRwiKJfWblBPilvOzGmxhY/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "B. Indicative FY 2024 Annual Procurement Plan",
+                    "url": "https://drive.google.com/file/d/1SdnDHu1egnGy6pUu5lGzQz_L3Nfn2JgL/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "C. FY 2024 Annual Procurement Plan CSE: Items available at the DBM-PS, Other items not available at the DBM-PS",
+                    "url": "https://drive.google.com/file/d/1ROmWE4lT6Er1DIQOVHkoohs8kR_n1n2D/view?usp=drive_link ",
+                    "year": "2023"
+                },
+                {
+                    "title": "D. Indicative FY 2023 Annual Procurement Plan",
+                    "url": "https://drive.google.com/file/d/1IHz6BGBZDnhV1xU5OceOqgOYJ07QzNCM/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "E. FY 2023 Annual Procurement Plan CSE",
+                    "url": "https://drive.google.com/file/d/1vDjYhSmjjKOuvyp3J6iykKpem1alrY7E/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "F. FY 2023 Annual Procurement Plan",
+                    "url": "https://drive.google.com/file/d/15URg_Q_wN03-9Rwu5LED1lO3zkjDFWuI/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 1",
+                    "url": "https://drive.google.com/file/d/1A44A1AED0xdg7IRNClBboYJb9RtlMbgH/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 2",
+                    "url": "https://drive.google.com/file/d/1yn1pbcyTThF9bkoupbJrIvvp2K8Siy4b/view?usp=share_link ",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 3",
+                    "url": "https://drive.google.com/file/d/1S56FwWyuYcjgT0vbFp4Z40QuEsjzNWae/view?usp=share_link ",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 4",
+                    "url": "https://drive.google.com/file/d/1SVL8yvkVkJd8lCGK3RcedbICHD44VjvY/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 5",
+                    "url": "https://drive.google.com/file/d/1WiRs-EkUDM5ezh41CAstP6CilzlDAE0r/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 6",
+                    "url": "https://drive.google.com/file/d/1C5OL3Jg1tZajkKgd80JmrFcoRUB-9--Q/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 7",
+                    "url": "https://drive.google.com/file/d/1Lq1gc4VH_d2cb4NMj4jgRnap795Kf_R4/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 8",
+                    "url": "https://drive.google.com/file/d/143k9QSxxLTlbRaQTGt8oD6GpoMibHtpj/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 9",
+                    "url": "https://drive.google.com/file/d/1CxCKAGOAcR2_U5OnK05XQtZrxvZ7yRsQ/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 10",
+                    "url": "https://drive.google.com/file/d/18FHhd_ughy_P72_JH25EnkcMAa2t5tUP/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 11",
+                    "url": "https://drive.google.com/file/d/1s6DWKxWYImbrCSzHePsBM6ztxSbT75Nw/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 12",
+                    "url": "https://drive.google.com/file/d/1GHr72AD4pt3qpBGqInI33-J-bXdey50g/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 13",
+                    "url": "https://drive.google.com/file/d/1ITvVz6hU-9LbKsOHDy-LshejkPEaovMD/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 14",
+                    "url": "https://drive.google.com/file/d/11OXk-0s1QR7_6QTfpAGc82KCa9YHyLGI/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 15",
+                    "url": "https://drive.google.com/file/d/1NG0Cv0FUvlAoDz945wMDBt-_Gfigg76F/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 16",
+                    "url": "https://drive.google.com/file/d/1nbEvZ3z7kGuvH6EVIOV7OdkXwwE-_ajI/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 17",
+                    "url": "https://drive.google.com/file/d/1SQSx_U3vkYCkyzJCdbbNTB4bqVldv0Jo/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 18",
+                    "url": "https://drive.google.com/file/d/1IKViIElSVRrDoJa672BCmYiF5zP1awaj/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 19",
+                    "url": "https://drive.google.com/file/d/1sfVlTW8vKI0uR7QEjdwXGh_QCiNfXPkQ/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 20",
+                    "url": "https://drive.google.com/file/d/1xmMAT4mEpSXsxTbTu9RyRBqzmvrNHdj4/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Supplemental APP No. 21",
+                    "url": "https://drive.google.com/file/d/1DqEmUVaF_RBECJ8vWxGhQyDidQb1KZl4/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 1",
+                    "url": "https://drive.google.com/file/d/1IZR5EANTqp8OiELhlS6K00DP311dsgyx/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 2",
+                    "url": "https://drive.google.com/file/d/1-WvoN9hCjWaucQ6Apm02tClQRzXP0A41/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 3",
+                    "url": "https://drive.google.com/file/d/1oM8di7HTmBOTqm7Lkl0B2YjzASyHdHC0/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 4",
+                    "url": "https://drive.google.com/file/d/1QIkqwuaGyLVU3mA5o12ncUUpygz0dSWA/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 5",
+                    "url": "https://drive.google.com/file/d/1vRnN3LpW0B2XCc69SeMaluqBJGckaZb0/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 6",
+                    "url": "https://drive.google.com/file/d/1868ktnSh4DYNrvlmRRVzFpw2M5OyXx2o/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 7",
+                    "url": "https://drive.google.com/file/d/13NQGb6JCxH2ajUDwk6dQ1z5JC7CB9MBd/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 8",
+                    "url": "https://drive.google.com/file/d/1qLuzbxSj910uHFmYgJrq-ky02CExA3qo/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 9",
+                    "url": "https://drive.google.com/file/d/19Ew_1LPFjSok30QPY_Uy2LvN4PJ1pgtA/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 10",
+                    "url": "https://drive.google.com/file/d/1NjVnWIdEt2-GZ_Zu02FWRnlmRi6cft1q/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 11",
+                    "url": "https://drive.google.com/file/d/1lSknNHWiJNDPvXl2z_Cj_aKSwqUT-yiL/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 13",
+                    "url": "https://drive.google.com/file/d/136UApoujfIr9Cd64gYpDMEHMaO2Ie4VD/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 14",
+                    "url": "https://drive.google.com/file/d/191Jap-7AMGSN_r2zprpmFiusr9kalY7x/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 15",
+                    "url": "https://drive.google.com/file/d/1PmfYSLNo3VjhxAnyoj0znf21_vsT2wEv/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 16",
+                    "url": "https://drive.google.com/file/d/1dcA_dsfDaPpAPduEsc95HIsW_d6s4YgB/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 17",
+                    "url": "https://drive.google.com/file/d/1XbLvpOQKrBNJsISJxnv9JJjZolU6CLNf/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 18",
+                    "url": "https://drive.google.com/file/d/1u823k38CNpchOuHIjrh3fr-68lUtReHy/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 19",
+                    "url": "https://drive.google.com/file/d/1tX-k4XKjXGkoQCRhn539VtG2_gMM50KB/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 20",
+                    "url": "https://drive.google.com/file/d/1uqIjMGPZnjFfu-ppfBeVouJsYdfAIqCE/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "• FY 2023 Amendatory APP No. 21",
+                    "url": "https://drive.google.com/file/d/1q40uppuysS5bXXs7dikos_Gh-G0aUrSq/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FY 2025 Annual Procurement Plan",
+                    "url": "https://drive.google.com/file/d/16s8nha9f5dsyfbtYvZFHvUOsc8AR7AXm/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2025 Annual Procurement Plan CSE",
+                    "url": "https://drive.google.com/file/d/1sMJeGd6vwiw_rN7IkUqzkAud_KPRvGqo/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Indicate FY 2025 Annual Procurement Plan",
+                    "url": "https://drive.google.com/file/d/1ZrYV4eSFiPpxHOUfZUzLVOdl-8Z1uZg1/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Annual Procurement Plan",
+                    "url": "https://drive.google.com/file/d/1Wf3Ko8NZCjsPYMHS9DeMpDh_tS0FfwQw/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Indicate FY 2024 Annual Procurement Plan",
+                    "url": "https://drive.google.com/file/d/1SdnDHu1egnGy6pUu5lGzQz_L3Nfn2JgL/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Annual Procurement Plan CSE: Items available at the DBM-PS",
+                    "url": "https://drive.google.com/file/d/1ROmWE4lT6Er1DIQOVHkoohs8kR_n1n2D/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Annual Procurement Plan CSE: Other items not available at the DBM-PS",
+                    "url": "https://drive.google.com/file/d/1IHz6BGBZDnhV1xU5OceOqgOYJ07QzNCM/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 1",
+                    "url": "https://drive.google.com/file/d/1FLRjYRA9-ur5ILMd_apFQxk3W2ZxuKPi/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 2",
+                    "url": "https://drive.google.com/file/d/1SjpoAgBgGLSUHgDq8vEV7_EpzQoRR9D7/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 3",
+                    "url": "https://drive.google.com/file/d/14eHBmyNHTT6ri-1_1F8t_sWZ-SGf_Eqo/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 4",
+                    "url": "https://drive.google.com/file/d/1VUOg2ORKjU27dNKxQOKbx3Glz8_v-kvJ/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 5",
+                    "url": "https://drive.google.com/file/d/1-fm-RTP-S1K7nktRGmojbN82mxCa7xzk/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 6",
+                    "url": "https://drive.google.com/file/d/1H_j1EH9zf88JffXzSkIx1i4jPm4GiQ3v/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 7",
+                    "url": "https://drive.google.com/file/d/1XMRaaF_C9yOctXj6h_vHCNFGwKjq-vQf/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 8",
+                    "url": "https://drive.google.com/file/d/1C6vDIcu-ZOgAGvKYJ7WQbigHcSck5xWq/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 9",
+                    "url": "https://drive.google.com/file/d/1QzwyFk54ZcKsLhTO7CJJwwVmEfoZJ2z-/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 10",
+                    "url": "https://drive.google.com/file/d/1IoMSVcUWYk_37hAuVs5MnYsZV7rzqOzd/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 11",
+                    "url": "https://drive.google.com/file/d/11BkJtNPtnkIrxABrzIq9CtZcNkfBrpw-/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 12",
+                    "url": "https://drive.google.com/file/d/1iulwPEwT_rJHmijCCYvVy25fY0WXlV8W/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 13",
+                    "url": "https://drive.google.com/file/d/1lw_trxn6G67a-FeaGDUOCOEZqOvsH97-/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 14",
+                    "url": "https://drive.google.com/file/d/1CgB5tkepzCrtK4M9rz2jBQhPI3blWsTb/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 15",
+                    "url": "https://drive.google.com/file/d/1CjknXzJPJoe_5JhY0i4Et2ta2CFjqovw/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 16",
+                    "url": "https://drive.google.com/file/d/1DhktW3_o71XKGSL-YVrYfn1jmQNOOvCy/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 17",
+                    "url": "https://drive.google.com/file/d/1M6KGz7RndAXwiHi-SKW11T1slIWK96F8/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 18",
+                    "url": "https://drive.google.com/file/d/11rQgM6I4J9d55hzsorb4lWatMo8HCzMS/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 19",
+                    "url": "https://drive.google.com/file/d/1e3jUCNYXdd-S7vUpVmhEJVRCDUNzv2bR/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 20",
+                    "url": "https://drive.google.com/file/d/124_sHZnK2KbmGZ3e1wjQzJI_P2R67yrh/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 21",
+                    "url": "https://drive.google.com/file/d/1F7Vyfl8QG7ioB9wHaN2uHo1pVBPHrngF/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 22",
+                    "url": "https://drive.google.com/file/d/1ERuHZvnW7oCdwA5VNutjKIQDq7f_dAfA/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 23",
+                    "url": "https://drive.google.com/file/d/1MDIkJoryPvWrSOjUd-znYNW62uQd9-X3/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 24",
+                    "url": "https://drive.google.com/file/d/1Vl59wiH-KhlFQF9gtxCqgDQwxydcFhpl/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 25",
+                    "url": "https://drive.google.com/file/d/1E1TV6f90oD6N7YdivBHVckuHxy_O_YUR/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 26",
+                    "url": "https://drive.google.com/file/d/10yo1PamfHbJR35h-L6JnOMbgW6AIBZxx/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 27",
+                    "url": "https://drive.google.com/file/d/1lVOuWfxQzo58mDPv0XUy9-FEUP8O33FF/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 28",
+                    "url": "https://drive.google.com/file/d/10Q905A5Jnlo5kjwVxjfFDO8Vv2bHKl5y/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 29",
+                    "url": "https://drive.google.com/file/d/1T4X4NiBzvW3uGfqD1iZGmEkySYS5Qh8G/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Supplemental APP No. 30",
+                    "url": "https://drive.google.com/file/d/10OkE0tW2rUzNJkWm6SQB-MyLAgmSf4PG/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 1",
+                    "url": "https://drive.google.com/file/d/1LIqGamelOZbsGWJ4KDLVmufRgcyFM3rr/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 2",
+                    "url": "https://drive.google.com/file/d/1Dt6CVEHTgWrVmdbTmWW0PBg8BMA9w0Tw/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 3",
+                    "url": "https://drive.google.com/file/d/1YN0zIMk3S-3Sv1DNWGIfEsud66vjiwFR/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 4",
+                    "url": "https://drive.google.com/file/d/1FSLYmVd8OJOXvWVt5d7hqGghWQE7I2Me/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 5",
+                    "url": "https://drive.google.com/file/d/1r70qH9ie73e0LynCtGeKXHNhvhloMcAn/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 6",
+                    "url": "https://drive.google.com/file/d/1nxGYYGNGceEX0EGKxzVjL06Q6sjMyB7c/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 7",
+                    "url": "https://drive.google.com/file/d/1nLilyNLf_XXvIPe3FdEFXcLKvnxUvEIJ/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 8",
+                    "url": "https://drive.google.com/file/d/15CvLkBwVoar0NIo_vNBxnUNjgaQuIa3Y/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 9",
+                    "url": "https://drive.google.com/file/d/1dNn8TcQcZvngpdTA0Uc08BDG1xYBS5Yu/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 10",
+                    "url": "https://drive.google.com/file/d/1U8KF3gwRJ4loq6dbT81efAycmsL_1r7F/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 11",
+                    "url": "https://drive.google.com/file/d/1NZoqkPUN6HgDTmdpMz7MJXj1zr54miat/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 12",
+                    "url": "https://drive.google.com/file/d/1zwxdKY1obxnq_GlGZOo7MZAY-gsb2Jw9/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 13",
+                    "url": "https://drive.google.com/file/d/10vutBP3_uPf8oPS8HLeAMgybS_zTqFJq/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 14",
+                    "url": "https://drive.google.com/file/d/19renHZbP8OfIaKUCqGygmmONKcN5wXo9/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 15",
+                    "url": "https://drive.google.com/file/d/1rrE6knROEJVOMHo65FlNC2DBfy6yg3jY/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 16",
+                    "url": "https://drive.google.com/file/d/10ioptdRK3zyOEnqjMMAN12pSHl26b7jR/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 17",
+                    "url": "https://drive.google.com/file/d/1peVEQ8NtlTB6V3fOVYSbYpU9h_xE8-Ux/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 18",
+                    "url": "https://drive.google.com/file/d/1YmU6_Ol-xZ7G7MufyeTlP7sy6rkrcYys/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 19",
+                    "url": "https://drive.google.com/file/d/1pdatJcwIEqJaWYAxZXGCrrKerG__GgIo/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 20",
+                    "url": "https://drive.google.com/file/d/1LVgRON6WSQ2I03InEhL0oQhNR0ln-M_W/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 21",
+                    "url": "https://drive.google.com/file/d/1aJlyaGEhEAawtCy_rBQB01_xA1VebpOu/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 22",
+                    "url": "https://drive.google.com/file/d/14-inBbWG9fPKQZDWtnrimjWpqBKL18T9/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FY 2026 Annual Procurement Plan",
+                    "url": "https://drive.google.com/file/d/1UDYggJCtpC2t3qrBoU_FZWCgf0M9omwh/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Indicate FY 2026 Annual Procurement Plan",
+                    "url": "https://drive.google.com/file/d/1fnqN3GMdn6JV2zLtmOrj_gdVc1sLyBSp/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2026 Annual Procurement Plan CSE: Items available at the DBM-PS",
+                    "url": "https://drive.google.com/file/d/1rggw-TxU4aiImJ6HAIVaMagAYH9H06il/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2026 Annual Procurement Plan CSE: Other items not available at the DBM-PS",
+                    "url": "https://drive.google.com/file/d/1TnvxWptsLnlqOEn9cNtu1oRJwCLmLH14/view?usp=drive_linkc",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Annual Procurement Plan",
+                    "url": "https://drive.google.com/file/d/16s8nha9f5dsyfbtYvZFHvUOsc8AR7AXm/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Indicate FY 2025 Annual Procurement Plan",
+                    "url": "https://drive.google.com/file/d/1ZrYV4eSFiPpxHOUfZUzLVOdl-8Z1uZg1/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Annual Procurement Plan CSE",
+                    "url": "https://drive.google.com/file/d/1sMJeGd6vwiw_rN7IkUqzkAud_KPRvGqo/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 1",
+                    "url": "https://drive.google.com/file/d/1to6AXHjWQnvVloKty1HRAP6EkTRLaSEd/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 2",
+                    "url": "https://drive.google.com/file/d/1SaKQRknLEN6Y630ST3MWSif0cI3jvFhl/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 3",
+                    "url": "https://drive.google.com/file/d/1-3hO1mH2hQ68pJjQMEBQpA7OObroiWTX/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 4",
+                    "url": "https://drive.google.com/file/d/1lNBhhJwJMVVKtG9U_in_CxLDOzViZ8VK/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 5",
+                    "url": "https://drive.google.com/file/d/10Jt-Hr_9vP0AmwbXPnmJgNgyOD4_kd2J/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 6",
+                    "url": "https://drive.google.com/file/d/1-vsueRY4BbTR80AjkbmqIcsHDEfBQUrm/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 7",
+                    "url": "https://drive.google.com/file/d/1YN9JI5k0k8xvdR9pYz6M91d5NypgkjHT/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 8",
+                    "url": "https://drive.google.com/file/d/1vq493oo2Hchrv1a8hqq-KQTIp0hf3mna/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 9",
+                    "url": "https://drive.google.com/file/d/1_bmk6Wopo7PvPuVby0cHgk0Hhmd6Swb4/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 10",
+                    "url": "https://drive.google.com/file/d/1K6Et3-FSeCTzM1pAcRgtLnEf47M9U1Z2/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 11",
+                    "url": "https://drive.google.com/file/d/1kTRl8XeDUIfQsdnyiWgcLUkT8c4XmoBf/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 12",
+                    "url": "https://drive.google.com/file/d/1UryZVaEplV3AysbTKoLCeIiA_buJf_iO/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 13",
+                    "url": "https://drive.google.com/file/d/1qNFc4VcCSbxZggGfeHSs7d3Zgti2OAnS/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 14",
+                    "url": "https://drive.google.com/file/d/1G5l6j9Wr0svIoTE9_BTNU9D1mp2tma6E/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 15",
+                    "url": "https://drive.google.com/file/d/1kU1WXMJwOrgSQyiVTdxN-2UqQMzalJaW/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 16",
+                    "url": "https://drive.google.com/file/d/1Q527-RuWVcbkwyODwm1brqHlYENsAYtm/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 17",
+                    "url": "https://drive.google.com/file/d/1VDhzi2Bips4FIZuvrPCZdNgpi8w40X6R/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 18",
+                    "url": "https://drive.google.com/file/d/1XOpjA987PY9KrR4JfPMl91Ux-4l0xdKy/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2025 Supplemental APP No. 19",
+                    "url": "https://drive.google.com/file/d/12aLnLrFORPSvW_dab6_y9LYS20jyG8tT/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 1",
+                    "url": "https://drive.google.com/file/d/18pyQJ_L36zpzChBYL6sB3R2LhDn2Q1Mc/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 2",
+                    "url": "https://drive.google.com/file/d/1IKiu7AGfSxSlyNty9_tmwk3YQKxWorJq/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 3",
+                    "url": "https://drive.google.com/file/d/1tSPHmqD8SeZrPRtxg6Ur2fVLXNw54Qv0/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 4",
+                    "url": "https://drive.google.com/file/d/1cJTn3W78pxXwO4oE4kPLNKxhAn1dvAb6/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 5",
+                    "url": "https://drive.google.com/file/d/1Ul7TlZWyifoRlJyfxAqJ31d7jqVYE5_a/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 6",
+                    "url": "https://drive.google.com/file/d/1jtJgnHMf4upd15QCSuntM-mGzWSThSjG/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 7",
+                    "url": "https://drive.google.com/file/d/1WuBUhXLUXefbA9g_d9gDkVflBAW4mclX/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 8",
+                    "url": "https://drive.google.com/file/d/1oj3m3Azxq3wQ76NJNjk2stxKkAd1_S5S/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 9",
+                    "url": "https://drive.google.com/file/d/1b_VMBAgOaDaqDC41O3nnUA-tbdcayH-Y/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 10",
+                    "url": "https://drive.google.com/file/d/1bCitvYX7aeGCOlsADBHIdKRipFYYRrUs/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 11",
+                    "url": "https://drive.google.com/file/d/1sDC0LNzO0BPKSxifryvBFqesbDhiW9sT/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 12",
+                    "url": "https://drive.google.com/file/d/1cNPbNASgBAnzq6p_9Wa1yDVEqK1KEe5R/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 13",
+                    "url": "https://drive.google.com/file/d/19QoLm_XloKvkBoYCZlVza3672x80nu09/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 14",
+                    "url": "https://drive.google.com/file/d/1UuRw2szmhoD2uBfUjA1-4hkck1FEpgNv/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 15",
+                    "url": "https://drive.google.com/file/d/15on9uxjCyDHzz9W1XZITuQ9a5CfYKAhW/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 16",
+                    "url": "https://drive.google.com/file/d/1qZf3DhvcY6xr-15Cs7U6rIb4lSxMm8Oh/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 17",
+                    "url": "https://drive.google.com/file/d/1PDoZTnr9LfW3MAInsmN9BCQcy6nRvRv1/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 18",
+                    "url": "https://drive.google.com/file/d/1r4VnbYBXx6sPb_NU3Dsx_78skB37nN58/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 19",
+                    "url": "https://drive.google.com/file/d/1zNF2rrdkw13lHg-eL2RTMecOWY-YUWHd/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2024 Amendatory APP No. 20",
+                    "url": "https://drive.google.com/file/d/1bxjvyVOLKkV9ZV59SX5_QAOiVhLPgypR/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FY 2026 Annual Procurement Plan",
+                    "url": "https://drive.google.com/file/d/1UDYggJCtpC2t3qrBoU_FZWCgf0M9omwh/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "Indicate FY 2026 Annual Procurement Plan",
+                    "url": "https://drive.google.com/file/d/1fnqN3GMdn6JV2zLtmOrj_gdVc1sLyBSp/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "FY 2026 Annual Procurement Plan CSE: Items available at the DBM-PS",
+                    "url": "https://drive.google.com/file/d/1rggw-TxU4aiImJ6HAIVaMagAYH9H06il/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "FY 2026 Annual Procurement Plan CSE: Other items not available at the DBM-PS",
+                    "url": "https://drive.google.com/file/d/1TnvxWptsLnlqOEn9cNtu1oRJwCLmLH14/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "FY 2026 APP Update No. 1",
+                    "url": "https://drive.google.com/file/d/1alKwxB8x8HrqQ3Farn8bnrxebMOVhz6w/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "FY 2026 APP Update No. 2",
+                    "url": "https://drive.google.com/file/d/1lRxr--ylI_IPoWgPV6xCyBrutKzLQsZD/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "FY 2026 APP Update No. 3",
+                    "url": "https://drive.google.com/file/d/1QAHvs5C48Vk7hHfMMDibLvlFIXHq99tq/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "FY 2026 APP Update No. 4",
+                    "url": "https://drive.google.com/file/d/1EY8mxZb5wByWhfQUjtZ2EnKTvG2pefxp/view?usp=sharing",
+                    "year": "2026"
+                },
+                {
+                    "title": "FY 2026 APP Update No. 5",
+                    "url": "https://drive.google.com/file/d/1HiDx98hRsjSFfZUZQgaIOpdeOpTlFLfY/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "FY 2026 APP Update No. 6",
+                    "url": "https://drive.google.com/file/d/1yARWfdVeBIYlf7HsDzpZNcxqk_zTGP-t/view?usp=drive_link",
+                    "year": "2026"
+                }
+            ]
+        },
+        {
+            "id": "contracts",
+            "icon": "fa-trophy",
+            "title": "Contracts Awarded",
+            "description": "Contracts awarded with the winning supplier, contractor or consultant",
+            "documents": [
+                {
+                    "title": "2023 Alternative Mode of Procurement",
+                    "url": "https://drive.google.com/drive/folders/1NI_Qw81zwKZDxXaT0YsdDK4qzcUwwpFm?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "2023 Competitive Public Bidding",
+                    "url": "https://drive.google.com/drive/folders/1m63eMoAI9PBEnoDGRf4SIYx0BTC2Uhtc?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "2023 Infrastructure Projects",
+                    "url": "https://drive.google.com/drive/folders/1UNaKwTac-4_YbmdPAjRyPCJ-gGxmMkXO?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "Alternative Mode of Procurement",
+                    "url": "https://drive.google.com/drive/folders/1raCNhThfAl9YQy1PZgbzV9SAfnQogHe8?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Competitive Public Bidding",
+                    "url": "https://drive.google.com/drive/folders/1OLiTXefxSj3bEZEIkecDIsy6zHAzD17t?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Infrastructure Projects",
+                    "url": "https://drive.google.com/drive/folders/1IPBUZNLyimRjg_fBh0_fgPdUOB9LNH7E?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Alternative Mode of Procurement",
+                    "url": "https://drive.google.com/drive/folders/1TKvCLs61RUjTbckqVmq1rH47pwoGEB0r?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Competitive Public Bidding",
+                    "url": "https://drive.google.com/drive/folders/19Pdu04eF6uFHdmqEM_GvHHNfunEkpmvW?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Infrastructure Projects",
+                    "url": "https://drive.google.com/drive/folders/1N4IlAjs-WVhdiev-dNZ--AJtl6YY1xyU?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Alternative Mode of Procurement",
+                    "url": "https://drive.google.com/drive/folders/1jAloLDUY-pcvKMF3Gw67rMJE4Bov3bGl?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "Competitive Public Bidding",
+                    "url": "https://drive.google.com/drive/folders/1uKmJpE2kFYVBMHhNlaKOsU-WsHaa2CfW?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "Infrastructure Projects",
+                    "url": "https://drive.google.com/drive/folders/13k3DpuLWJBdGe-x3lC8xn7_ojBm92txm?usp=drive_link",
+                    "year": "2026"
+                }
+            ]
+        },
+        {
+            "id": "procurement monitoring",
+            "icon": "fa-chart-bar",
+            "title": "Procurement Monitoring Report",
+            "description": "Evidence of systematic monitoring, compliance, and fiscal responsibility in university purchasing activities.",
+            "documents": [
+                {
+                    "title": "As of June 2023",
+                    "url": "https://drive.google.com/file/d/1-2N7b_vnakNDvkdStPdV304a0fKmcnbO/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "As of December 2023",
+                    "url": "https://drive.google.com/file/d/1eXj0xR6T5BkmQ0XajlVoCOo5gofyRixS/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "Procurement Monitoring Report (June 2024)",
+                    "url": "https://drive.google.com/file/d/16WcWsugXEpntsJ2wQtDcMbiZpFCgnSjc/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Procurement Monitoring Report (December 2024)",
+                    "url": "https://drive.google.com/file/d/1GXl0oNy6UHL436Z9Av4y9TNIXiFWXLNE/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Procurement Monitoring Report (June 2025)",
+                    "url": "https://drive.google.com/file/d/1aPvP_a5Ik2l8PkMmAiraG5NIrHk9oMjn/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Procurement Monitoring Report (December 2025)",
+                    "url": "https://drive.google.com/file/d/1L_9Tj1iV0RPi-9W1A8BWLz6Umscu1Vm8/view?usp=drive_link",
+                    "year": "2025"
+                }
+            ]
+        },
+        {
+            "id": "major activities",
+            "icon": "fa-building",
+            "title": "Major Activities / Projects",
+            "description": "Evidence of systematic procurement oversight and policy compliance for major institutional projects and strategic activities.",
+            "documents": [
+                {
+                    "title": "Republic Act No. 10931: Universal Access to Quality Tertiary Education Act",
+                    "url": "https://www.officialgazette.gov.ph/downloads/2017/08aug/20170803-RA-10931-RRD.pdf",
+                    "year": "2023"
+                },
+                {
+                    "title": "Major Programs / Projects / Activities and its Beneficiaries for FY 2024",
+                    "url": "https://drive.google.com/file/d/1SbQCvoIencvhHJHtMM77ve5BUVvO96a8/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Capacity Development Futures Thinking and Strategic Foresight",
+                    "url": "https://drive.google.com/file/d/1VC-3IlBjzE98bfdO2zzTWNZRS2fQokmf/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Tulong Dunong Program",
+                    "url": "https://drive.google.com/file/d/1zr9dq-gJRhBjBe2QM0xIjga6XRfofXpM/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Financial Assistance to Athletes and Athletic Program",
+                    "url": "https://drive.google.com/file/d/1I1aDj83jkN22PbWaG0sCFFG4Swy3hfZD/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Electrical Substation",
+                    "url": "https://drive.google.com/file/d/1pPKJl8t9iDzw-COdHaS_PVNSTqFcMKan/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Construction of Academic Building PUP Sablayan",
+                    "url": "https://www.facebook.com/share/p/15qEFMWGoF/",
+                    "year": "2024"
+                },
+                {
+                    "title": "Construction of Academic Building, PUP Bansud",
+                    "url": "https://www.facebook.com/share/p/1BHDtCqhoV/",
+                    "year": "2024"
+                },
+                {
+                    "title": "Construction of Multi-Purpose Building, PUP Taguig",
+                    "url": "https://drive.google.com/file/d/1Kh4CKXr_JCq6pi4-Qcf_7iUcGK-VnJ5t/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Major Programs / Projects / Activities and its Beneficiaries for FY 2025",
+                    "url": "https://drive.google.com/file/d/1pphAck4XdSgzyHiee8Qx50U_fWXGHZMC/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Major Programs / Projects / Activities and its Beneficiaries for FY 2026",
+                    "url": "https://drive.google.com/file/d/14OHYdwt89SXP-RM5bKRonQBc-JwHr0Yz/view?usp=drive_link",
+                    "year": "2026"
+                }
+            ]
+        },
+        {
+            "id": "implementation",
+            "icon": "fa-certificate",
+            "title": "Status of Implementation",
+            "description": "Current execution stage, milestone tracking, and completion timelines for active institutional procurement activities.",
+            "documents": [
+                {
+                    "title": "2023",
+                    "url": "https://drive.google.com/file/d/1VJmw5Mz_f6C2xZXIAqMK7mG3foNdncOk/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "2022",
+                    "url": "https://drive.google.com/file/d/10pkU7TkDVIPP22T1Gr1g0-GCZt0OGwnU/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "Status of Implementation (2023)",
+                    "url": "https://drive.google.com/file/d/1VJmw5Mz_f6C2xZXIAqMK7mG3foNdncOk/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Status of Implementation (2024)",
+                    "url": "https://drive.google.com/file/d/1hoQqbnRoGgsEo347yQbxGmGeEb-D4Qed/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Status of Implementation (2024)",
+                    "url": "https://drive.google.com/file/d/1hoQqbnRoGgsEo347yQbxGmGeEb-D4Qed/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Status of Implementation (2025)",
+                    "url": "https://drive.google.com/file/d/1XAGoF78ZmEPcn7EpW36nc6nMEFwq_rDa/view?usp=drive_link",
+                    "year": "2025"
+                }
+            ]
+        },
+        {
+            "id": "budget and financial",
+            "icon": "fa-stamp",
+            "title": "Budget and Financial Accountability Reports",
+            "description": "Documentation of budget alignment, cost variances, and financial policy compliance for university procurement activities.",
+            "documents": [
+                {
+                    "title": "FAR No. 1 - 2023 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1sPtVATBZPtO-y5wd-YlGWfAfDYAgUhvK/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 1 - 2023 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1LXsf3cWG10wcczWNX7G21VqhWj9On84I/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 1 - 2023 Second Quarter",
+                    "url": "https://drive.google.com/file/d/17fHW8K0P-vDChoVeyeMxbWZZysp2HqHD/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 1 - 2023 First Quarter",
+                    "url": "https://drive.google.com/file/d/1T0qU57A8OBoIs1NeMyJMyMxxBCG6YhJi/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 1-A - 2023 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1MI4V_PJQb1qf1WAZYN_uWBW-c8ke97KC/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 1-A - 2023 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1EDdL0S8D9vD8S_vL18GhmtqE5XKudvo_/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 1-A - 2023 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1oHn2wtSwa94q9-4ceUpjJ3AjFy2EMUwY/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 1-A - 2023 First Quarter",
+                    "url": "https://drive.google.com/file/d/1sjHrjDKfwS2o1d1urI1kCb0n-2DuhPst/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 1-B - 2023 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/10xl1wNeha69WpRR5-KXli5Ri3icnWbnx/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 1-B - 2023 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1FbEOH6p83LVGI7MYix6UH4O__tTrm8Qx/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 1-B - 2023 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1puRkMNuiug5F4jbldsZ8rNOwF8d5Kasl/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 1-B - 2023 First Quarter",
+                    "url": "https://drive.google.com/file/d/1m-4vbq55bNGr0ua8yPhnwc1AzPXsQB6O/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 1-C – 2023 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1UL7ssI6XcJZ7AlkjI8W7J4XIRPdnv17o/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 1-C – 2023 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1idlWPcSNNVYkcvK0D6Jaj1fpvGXdtqQ8/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 1-C – 2023 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1TLbKXEFuQoGBjpYuWiArNP9L4dytLfzE/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 1-C – 2023 First Quarter",
+                    "url": "https://drive.google.com/file/d/1PC1e1533FdEHsRSKSY97wCyyfSPhNyye/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 2 – 2023 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/13KhBjnDGysKF1Uh6fqFaeukdkyJeQIyG/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 2 – 2023 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1rObeZ0Uwq6AVov_oblRb6I2_f5JLLO1m/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 2 – 2023 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1F29gkPRgWuJZTv42gwD9O99osE8tYxhx/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 2 – 2023 First Quarter",
+                    "url": "https://drive.google.com/file/d/1Gttdg8WPbNudk7cecYMUvAi7v_9EEc7g/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 2-A – 2023 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1MW-sAzdupa0gfCsdM1KlECRgR8T5v0tN/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 2-A – 2023 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1ANtZPLqVZt3x2snEx-cauxrbax9Z_TEq/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 2-A – 2023 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1qGtr0IZypukeOK1sTYqUEkNx2oHjPSkH/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 2-A – 2023 First Quarter",
+                    "url": "https://drive.google.com/file/d/1YRrVWe6QZ9qrCZ5p1LphMnjCebRp-OMK/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 3 - 2023",
+                    "url": "https://drive.google.com/file/d/1vtecAEZ6cVSWNO2fPDPNgISISXkmj1G9/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 4 – 2023 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1CNcYrqlqEC9fgCgcn6M3hXQkkPNhc8gK/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 4 – 2023 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1Fa5g9XzgVo1jEjUeQAtaID74lGrURQ0A/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 4 – 2023 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1URGTCDisxNGScbO_cF_rsxl2cLQMnHfo/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 4 – 2023 First Quarter",
+                    "url": "https://drive.google.com/file/d/1e--z3ZuxnEIK6uxAHn8NEmWD0OJWLlYG/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 5 – 2023 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1BDbsAI5qi7klFuyqHwWrRUUaTX70740T/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 5 – 2023 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1Jk59qSqC2nD5SIlCmeIp0aTd2h-OXAlr/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 5 – 2023 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1RybXx9RIl8TLxns_Ku-bQ2YySGbzr1BB/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 5 – 2023 First Quarter",
+                    "url": "https://drive.google.com/file/d/10IMcgSLhsyt8s8PxwufcjrVxJDnOTy5_/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 6 – 2023 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1Y9QYqKK6_eH-16hYdS7SAV1ldnzgLxcS/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 6 – 2023 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1FgX3uvCReRtu3rhQRI8yey6Z3d6iqL_r/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "BAR No. 1 – 2023 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1oiu7qJfmTATpcRNROHk473QAgFYtEb78/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "BAR No. 1 – 2023 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1nZnN9TR84SFEJEHviOtJDZCULTqUrwBH/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "BAR No. 1 – 2023 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1ZshS5cj_WzpYa3nl3Uq5y2o8sXf2kmNx/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "BAR No. 1 – 2023 First Quarter",
+                    "url": "https://drive.google.com/file/d/1mc2KkG6TsMBkY6sGk-GSKXXkTkHpEuzH/view?usp=share_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "BED No. 1",
+                    "url": "https://drive.google.com/file/d/1sd5Qf2U7IO4LLLEA1yeZfxWuqUa15zSK/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "FAR No. 1 - 2024 First Quarter",
+                    "url": "https://drive.google.com/file/d/13fT28vzVZARMv8QIF-243tUvd0PksMNv/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 1 - 2024 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1wQz0KZFbZOkZKdPR0215-bnyydYqJiv-/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 1 - 2024 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1hJF7fpe-KtChKVn3mMNuBvXWCkuFgexv/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 1 - 2024 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1QJU3fgGOeSQwKxfnlceQumhVbovd-inW/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 1 - 2024 Fourth Quarter: Continuing",
+                    "url": "https://drive.google.com/file/d/1mHS-jUXAuACEiP8xFk-IauOlRzw4Ne-W/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 1-A - 2024 First Quarter",
+                    "url": "https://drive.google.com/file/d/1Usu1KknISphWuMrXMyIHbYMcD8EpHV7k/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 1-A - 2024 Second Quarter",
+                    "url": "https://drive.google.com/file/d/19Z150GES6LVd-yOxkO5LBtDDH8cRN0nf/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 1-A - 2024 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1aV6gji-YILKTSHt7ygv4gzQQOdIqIWRn/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 1-A - 2024 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1ewI-ZU-1TfTYQ4I0D6SRF8OwJLjPKLU8/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 1-A - 2024 Fourth Quarter: Continuing",
+                    "url": "https://drive.google.com/file/d/1BlFEX3Io31NNC9i_XiII8LMn1vID0Vl6/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 1-B - 2024 First Quarter",
+                    "url": "https://drive.google.com/file/d/1YgVoUSMbGUziqsFRfptRlCZkTPYhetZV/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 1-B - 2024 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1IsmQ9d94Dodx5GoKIaOhQn2ZgpBqbU5D/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 1-B - 2024 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1Z75SQF0xfQx4UXvJrnUGTpEZD1vVzDOF/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 1-B - 2024 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1nhkNfduwGRRqYqwuqUsFgkkrxmyskRaw/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 1-C - 2024 First Quarter",
+                    "url": "https://drive.google.com/file/d/18zQ3s3d7oZNsB9o4H_kBSqcEcyHcbIfD/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 1-C - 2024 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1ndyYxVCUdOMWuxvmbvq3r6hjOwFexhNe/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 1-C - 2024 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1pdKpEJuHCL4z60z2_OEa2_yJVadPNc7j/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 1-C - 2024 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1396ofK5v2IC2nHTLSjMPyxKvLAGt7jtj/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 2 - 2024 First Quarter",
+                    "url": "https://drive.google.com/file/d/1O23MUQGttPA6gNXHSom2DeUc1xiwFB8N/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 2 - 2024 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1cniscDnHJa1fOIdFMFpc6ckYzIEnNwVq/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 2 - 2024 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1fVUj9keK_zYtjBK0BcnStdTEOyIb7tWM/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 2 - 2024 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1TNGUGBZJgf_hbfdvGwYKvGB34HGEV5Jr/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 2-A - 2024 First Quarter",
+                    "url": "https://drive.google.com/file/d/1i4O_5OybGqPQ0KtoFQnh7itiCfuZL2g1/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 2-A - 2024 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1Jkh_xJ4zJCWWE5OaVvSx1BfkPRWWaZZE/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 2-A - 2024 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1hZHJzIs2PMan6YQuzM9gkwBNgsdA_JpH/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 2-A - 2024 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1XkJnFdA2pSGUSuU53h0R6IWa5hzApubR/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 3 - 2024",
+                    "url": "https://drive.google.com/file/d/1dI3kcVbn5VXkvBGLoisva63X1La09C6x/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 4 - 2024 First Quarter",
+                    "url": "https://drive.google.com/file/d/15y2zZAyq2x7I7L9BzCfcLe1c5KTvA1F0/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 4 - 2024 Second Quarter",
+                    "url": "",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 4 - 2024 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1YQVGoN_s3bJcqmOxh_8yiPHVV3I0GhZe/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 4 - 2024 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1oOAr4Z4-1TbIYF1Tlrkdc6WkmvnGdGjG/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 5 - 2024 First Quarter",
+                    "url": "https://drive.google.com/file/d/1-XGfkvjrmnQr_gwEO95aNRRRwTNUEmzn/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 5 - 2024 Second Quarter",
+                    "url": "https://drive.google.com/file/d/11ffx9CWBQpBRv1f5AfU5KyLwS-bcjOJm/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 5 - 2024 Third Quarter",
+                    "url": "https://drive.google.com/file/d/18Q1itU35jBKj7Qviyt1WS7LOGXojYFwg/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 5 - 2024 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1Ax-rOqem5VkoRc-FNGl5tweiGPwCpac2/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 6 - 2024 First Quarter",
+                    "url": "https://drive.google.com/file/d/1A0gw5sdX9yXURgVBo_Qsq5HTHMQIAr6K/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 6 - 2024 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1lwi3wqf94QtYQH1LfpQXlhY0dLBOF09p/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 6 - 2024 Third Quarter",
+                    "url": "https://drive.google.com/file/d/16Jt-OAlwPy3UVorXJgBymRKQXm6VrK5w/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 6 - 2024 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1FcX9GyyVy61qQY-MtTGfugViq-ktU58l/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "BAR No. 1 - 2024 First Quarter",
+                    "url": "https://drive.google.com/file/d/1kb1eTE6MXva0pTVtOeNwfSL09_Xdq1KW/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "BAR No. 1 - 2024 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1n36uI_o9Y1hMwSS_TIoPo6fXZU374D8P/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "BAR No. 1 - 2024 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1QH1PyvHNUIrPfsUAmRxqgmcsVU34sHHT/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "BAR No. 1 - 2024 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1OfO4B-wDb3N2G6Ol8W_INTYOFgrmj1gu/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "BED No. 1",
+                    "url": "https://drive.google.com/file/d/1Bf9Y_gHIyBylLh7Nmb99e87Xo6uJQ_s_/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "FAR No. 1 - 2025 First Quarter",
+                    "url": "https://drive.google.com/file/d/19UAIP8svpRqmEVXz6mx2zpQhNKsTuPTJ/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1 - 2025 First Quarter: Continuing",
+                    "url": "https://drive.google.com/file/d/1-XlaX9cO1p-xP464HObZd5uY8JOu42Lp/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1 - 2025 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1NRmnQrmYNkjKD1f1_9e8LHj0TmN9ypk-/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1 - 2025 Second Quarter: Continuing",
+                    "url": "https://drive.google.com/file/d/1qmlARITDaZl3DR6TpDpgpwXHIMX3UPU0/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1 - 2025 Third Quarter",
+                    "url": "https://drive.google.com/file/d/19tVp_GLRnMQFFTadFe3dnL1iqJO32vWd/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1 - 2025 Third Quarter: Continuing",
+                    "url": "https://drive.google.com/file/d/1Xx-dGVfK0-nfT3O8mbkuj_vh-r8xd3wU/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1 - 2025 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1wPlHilMIIuf4adH_RAxT5a-xHYxoV9q4/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1 - 2025 Fourth Quarter: Continuing",
+                    "url": "https://drive.google.com/file/d/1IBCs5uhVXul3HISIIDyR57ocobT8wS00/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1-A - 2025 First Quarter",
+                    "url": "https://drive.google.com/file/d/19UAIP8svpRqmEVXz6mx2zpQhNKsTuPTJ/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1-A - 2025 First Quarter: Continuing",
+                    "url": "https://drive.google.com/file/d/1LowqXUvxBMfHLwiEMVXqpJuEtJNcJ4u0/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1-A - 2025 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1x8hHc7525WtZXhNFOdeP3oc1FqTWkUPu/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1-A - 2025 Second Quarter: Continuing",
+                    "url": "https://drive.google.com/file/d/1guDvMOEr1ZToQUEqTj95n-H3h54pws39/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1-A - 2025 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1yQTsS-cluH1zmyXiP_ix7q0W1TN7uwDi/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1-A - 2025 Third Quarter: Continuing",
+                    "url": "https://drive.google.com/file/d/19yCDCZryWDAavPfGMYRDrbxn5DiIhKWm/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1-A - 2025 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1QdyxrgkgXzMWiDBuuTtLcVoQekJme8QK/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1-A - 2025 Fourth Quarter: Continuing",
+                    "url": "https://drive.google.com/file/d/11au5ZIyichVw1CVZAzrXeP94PV6TGWKW/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1-B - 2025 First Quarter",
+                    "url": "https://drive.google.com/file/d/1GuL0qznqOLUCBLWiSaIvnlpeXcpb7wMW/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1-B - 2025 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1HX2ZelJuF_Q2_JptaK_YQZDZLgpwYMm8/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1-B - 2025 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1Bpn29xHugiNKdI7v75cSiMh8AOedxJnN/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1-B - 2025 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1WrTNTZe6fbS441DJOP2IVwRRrEVR95Cl/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1-C - 2025 First Quarter",
+                    "url": "https://drive.google.com/file/d/1atSyl3D9BnHKr92mqc-hi5GEPgGPf0FR/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1-C - 2025 Second Quarter",
+                    "url": "https://drive.google.com/file/d/10GHhbr1AUJwxGnaeMcr5yWyybo-SDyDT/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1-C - 2025 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1Zl38At6aicxYw1vcLmRySVsHJuM_USz2/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1-C - 2025 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1HKiAli11y3KvDxb9P5v5DLdbH5xateLd/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 2 - 2025 First Quarter",
+                    "url": "https://drive.google.com/file/d/1SaGQlfI5XhaDzTaCiJliDRr2eCMLpORB/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 2 - 2025 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1hGgPzXf3rDFIPC49_uOL8B7Q9xVJkSOE/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 2 - 2025 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1jdjJ_xcl3a1CHPKxoCWMLEH4dKy6yHIe/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 2 - 2025 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1ZYxzz3fQEKJ0rTfkXABHee1DyexYBRob/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 2-A - 2025 First Quarter",
+                    "url": "https://drive.google.com/file/d/1aycKh4ZuyZ8gzRny4YEVducKd7_X9ipk/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 2-A - 2025 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1eULibqCBiLlR9aJHXFb239BTdZ93v07w/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 2-A - 2025 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1_KHumMqI0_-G9K1uiXcVBsHxm2xyBtRm/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 2-A - 2025 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1iCBRvlFVw-KUf85Dly9MB59aoe2m7pCZ/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 3 - 2025",
+                    "url": "https://drive.google.com/file/d/1cCKwsczHdP3WYvwGZXbLnjMyNJt28o3P/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 4 - 2025 First Quarter",
+                    "url": "https://drive.google.com/file/d/1bCoHQFRTNh6spkfI5wbwFgZmyqK85ZWQ/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 4 - 2025 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1HeH5QIf2HGNebPublQmgZUSXd_qi4OOa/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 4 - 2025 Third Quarter",
+                    "url": "https://drive.google.com/file/d/14JwijOWkcMwpFYvF6ijk4FuvDiJ5KsGu/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 4 - 2025 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1wwiHI54P5L4Kt-sj1InL8GNzxlR0UJ6K/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 5 - 2025 First Quarter",
+                    "url": "https://drive.google.com/file/d/1plynsnNuhkYiEQA0DWdw02A7uu56BdBI/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 5 - 2025 Second Quarter",
+                    "url": "https://drive.google.com/file/d/16x_qRbvMo9LR0dmnpAARHszHCs4f1_cI/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 5 - 2025 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1VQU2ZnMs_eAcaJYH3_-8mogy6jgw_7US/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 5 - 2025 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1cCKwsczHdP3WYvwGZXbLnjMyNJt28o3P/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 6 - 2025 First Quarter",
+                    "url": "https://drive.google.com/file/d/18WGLvjPxw9G4JVXGpU5LhWAgqiruogR4/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 6 - 2025 Second Quarter",
+                    "url": "https://drive.google.com/file/d/19_xw9Y68DoVb5cEYLZkifx_dDeIVruhv/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 6 - 2025 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1Kim9kBbRklQyBKSStdd4TzMRwXAm2l3f/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 6 - 2025 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1w-a1O-7HYpW6W1vtwGOM3nbVt3WtIGuZ/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "BAR No. 1 - 2025 First Quarter",
+                    "url": "https://drive.google.com/file/d/1XZ63D8nTc729fVGyFPAcR9sHBH2csKfK/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "BAR No. 1 - 2025 Second Quarter",
+                    "url": "https://drive.google.com/file/d/1N3Sa1N21n6WmCv1fmp8EFjz5UAhowQW7/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "BAR No. 1 - 2025 Third Quarter",
+                    "url": "https://drive.google.com/file/d/1L2QoJluwEy6vgXeB0a_8TBmu6O2SK4J7/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "BAR No. 1 - 2025 Fourth Quarter",
+                    "url": "https://drive.google.com/file/d/1WBQPdBWTBBp9UYaHzFILuKJVFXxYvOmS/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "BED No. 1",
+                    "url": "https://drive.google.com/file/d/1m68X-EjQj0rSk5IOFPgFFMz_N8o6ZfeB/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "FAR No. 1 - 2026 First Quarter (Current)",
+                    "url": "https://drive.google.com/file/d/1NKGCZI87y5BHu9jdoMASDqWcMlFN-Rq4/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "FAR No. 1 - 2026 First Quarter (Current): Continuing",
+                    "url": "https://drive.google.com/file/d/1SqlzDMUmkMjPtmaC1e0cq69ay5wAl8hq/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "FAR No. 1-A - 2026 First Quarter (Current)",
+                    "url": "https://drive.google.com/file/d/1MLtZI1F2IpKHGzNqYuiREBujD2QYq8G8/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "FAR No. 1-A - 2026 First Quarter (Current): Continuing",
+                    "url": "https://drive.google.com/file/d/1GTq5mZ2K0re6tHDNH-jWAC8KdK9gfpzf/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "FAR No. 1-B - 2026 First Quarter",
+                    "url": "https://drive.google.com/file/d/1mfnnvqZuV9mDgJtjz5-CyqvghN6thesU/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "FAR No. 1-C - 2026 First Quarter",
+                    "url": "https://drive.google.com/file/d/1a1WASzKjiX9qgydtv9xiTjyRivaspUgo/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "FAR No. 2 - 2026 First Quarter",
+                    "url": "https://drive.google.com/file/d/1rEajVIMbK7YX25KUCbs7qqE3Ud0OLCqx/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "FAR No. 2-A - 2026 First Quarter",
+                    "url": "https://drive.google.com/file/d/1qC55rOp_Py1P8pa62jiXdCkiqUEK45hA/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "FAR No. 4 - 2026 First Quarter",
+                    "url": "https://drive.google.com/file/d/1TAI8At_o4EAuk3S1HjelNafnRcAGhsIr/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "FAR No. 5 - 2026 First Quarter",
+                    "url": "https://drive.google.com/file/d/16-iuSplZ90h4X45jWztxN1hDyRSbED6q/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "FAR No. 6 - 2026 First Quarter",
+                    "url": "https://drive.google.com/file/d/13yxLoOONIBXkVUOb0loa7saPyIA0YStO/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "BAR No. 1 - 2026 First Quarter",
+                    "url": "https://drive.google.com/file/d/1iN2NYtYP0ZRkJPe2cZ9WfqJfq2t5HID4/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "BED No. 1",
+                    "url": "https://drive.google.com/file/d/18SBe0exzdsGfUv8UuHV2dx6fEKm9GEoR/view?usp=drive_link",
+                    "year": "2026"
+                }
+            ]
+        },
+        {
+            "id": "freedom to information",
+            "icon": "fa-scale-balanced",
+            "title": "People's Freedom to Information",
+            "description": "Evidence of university compliance, public data disclosure, and transparency under Freedom of Information mandates.",
+            "documents": [
+                {
+                    "title": "PUP FOI One-page Manual",
+                    "url": "https://drive.google.com/file/d/1SgmuUEQw2yB-uQ-NjU35fhM88VdpKQAj/view?usp=sharing",
+                    "year": "2023"
+                },
+                {
+                    "title": "PUP FOI Manual",
+                    "url": "https://drive.google.com/file/d/0B1BuDAuN0r8SZDhpRWtHdmdOQWM/view?usp=sharing&resourcekey=0-M3LUcsI9ccZvC0ZHc9TyoA",
+                    "year": "2023"
+                },
+                {
+                    "title": "PUP FOI Reports (FOI Inventory, FOI Registry, and FOI Summary)",
+                    "url": "https://bit.ly/PUPFOIReports",
+                    "year": "2023"
+                },
+                {
+                    "title": "Certificate of Compliance - 2023",
+                    "url": "https://drive.google.com/file/d/1Finowk3FnFU-C6vtQ31Cag5d2aC86Mdu/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "PUP FOI One-page Manual",
+                    "url": "https://drive.google.com/file/d/1SgmuUEQw2yB-uQ-NjU35fhM88VdpKQAj/view?usp=sharing",
+                    "year": "2024"
+                },
+                {
+                    "title": "PUP FOI Manual",
+                    "url": "https://drive.google.com/file/d/0B1BuDAuN0r8SZDhpRWtHdmdOQWM/view?usp=sharing&resourcekey=0-M3LUcsI9ccZvC0ZHc9TyoA",
+                    "year": "2024"
+                },
+                {
+                    "title": "PUP FOI Reports (FOI Inventory, FOI Registry, and FOI Summary)",
+                    "url": "https://bit.ly/PUPFOIReports",
+                    "year": "2024"
+                },
+                {
+                    "title": "Certificate of Compliance - 2023",
+                    "url": "https://drive.google.com/file/d/1Finowk3FnFU-C6vtQ31Cag5d2aC86Mdu/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "PUP FOI One-page Manual",
+                    "url": "https://drive.google.com/file/d/1SgmuUEQw2yB-uQ-NjU35fhM88VdpKQAj/view?usp=sharing",
+                    "year": "2025"
+                },
+                {
+                    "title": "PUP FOI Manual",
+                    "url": "https://drive.google.com/file/d/0B1BuDAuN0r8SZDhpRWtHdmdOQWM/view?usp=sharing&resourcekey=0-M3LUcsI9ccZvC0ZHc9TyoA",
+                    "year": "2025"
+                },
+                {
+                    "title": "PUP FOI Reports (FOI Inventory, FOI Registry, and FOI Summary)",
+                    "url": "https://bit.ly/PUPFOIReports",
+                    "year": "2025"
+                },
+                {
+                    "title": "Certificate of Compliance - 2023",
+                    "url": "https://drive.google.com/file/d/1Finowk3FnFU-C6vtQ31Cag5d2aC86Mdu/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "PUP FOI One-page Manual",
+                    "url": "https://drive.google.com/file/d/1SgmuUEQw2yB-uQ-NjU35fhM88VdpKQAj/view?usp=sharing",
+                    "year": "2026"
+                },
+                {
+                    "title": "PUP FOI Manual",
+                    "url": "https://drive.google.com/file/d/0B1BuDAuN0r8SZDhpRWtHdmdOQWM/view?usp=sharing&resourcekey=0-M3LUcsI9ccZvC0ZHc9TyoA",
+                    "year": "2026"
+                },
+                {
+                    "title": "PUP FOI Reports (FOI Inventory, FOI Registry, and FOI Summary)",
+                    "url": "https://bit.ly/PUPFOIReports",
+                    "year": "2026"
+                },
+                {
+                    "title": "Certificate of Compliance - 2023",
+                    "url": "https://drive.google.com/file/d/1Finowk3FnFU-C6vtQ31Cag5d2aC86Mdu/view?usp=drive_link",
+                    "year": "2026"
+                }
+            ]
+        },
+        {
+            "id": "annual reports",
+            "icon": "fa-clipboard-check",
+            "title": "Annual Reports on Income Retained",
+            "description": "Annual documentation of retained institutional income, fund utilization, and fiscal policy compliance.",
+            "documents": [
+                {
+                    "title": "2023",
+                    "url": "https://drive.google.com/file/d/1UX1JvRRCOK85NOgAdyt_EuWm4ZRMLYBJ/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "Annual Reports on Income Retained (2024)",
+                    "url": "https://drive.google.com/file/d/1513vzZ8oIHpekdY6SmpjeQIdehpgOwds/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Annual Reports on Income Retained (2025)",
+                    "url": "https://drive.google.com/file/d/1Zw5-ynIDtfX5fPLINsCzfVIUcRQ87sxZ/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Report on Concessions, Permits, and Authorizations Granted",
+                    "url": "https://drive.google.com/file/d/1-ZeiDZqsJ7C01HFsI8ApD6PazQBkCVVv/view?usp=drive_link",
+                    "year": "2026"
+                }
+            ]
+        },
+        {
+            "id": "qms certification",
+            "icon": "fa-newspaper",
+            "title": "QMS Certification",
+            "description": "Official certification and audit data verifying the alignment of university procurement operations with global Quality Management System (QMS) standards.",
+            "documents": [
+                {
+                    "title": "Attestation Certificate 2023",
+                    "url": "https://drive.google.com/file/d/1PGwBJG-e0p4zkTZOHH0GgoTCNnbhc7_3/view?usp=drive_link",
+                    "year": "2023"
+                },
+                {
+                    "title": "Attestation Certificate (2023)",
+                    "url": "https://drive.google.com/file/d/1PGwBJG-e0p4zkTZOHH0GgoTCNnbhc7_3/view?usp=drive_link",
+                    "year": "2024"
+                },
+                {
+                    "title": "Recognition for Proficiency in Quality Management",
+                    "url": "https://drive.google.com/file/d/1qvHDF0T-tItFExdWyvWvPgGt6mAhq80d/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "ISO 21001:2018 - Certification (2025)",
+                    "url": "https://drive.google.com/file/d/10pEV6pJzdBALAZ9HhaMH88zpr3i6qKHM/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "ISO 9001:2015 - Certification (2025)",
+                    "url": "https://drive.google.com/file/d/18kWkRFd3u-6QUO0XEvOG_5Gxh9R9_oMe/view?usp=drive_link",
+                    "year": "2025"
+                },
+                {
+                    "title": "Recognition for Proficiency in Quality Management",
+                    "url": "https://drive.google.com/file/d/1qvHDF0T-tItFExdWyvWvPgGt6mAhq80d/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "ISO 21001:2018 - Certification (2025)",
+                    "url": "https://drive.google.com/file/d/10pEV6pJzdBALAZ9HhaMH88zpr3i6qKHM/view?usp=drive_link",
+                    "year": "2026"
+                },
+                {
+                    "title": "ISO 9001:2015 - Certification (2025)",
+                    "url": "https://drive.google.com/file/d/18kWkRFd3u-6QUO0XEvOG_5Gxh9R9_oMe/view?usp=drive_link",
+                    "year": "2026"
+                }
+            ]
+        }
+    ]
+}

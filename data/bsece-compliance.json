@@ -1,0 +1,85 @@
+{
+    "hero": {
+        "eyebrow": "AACCUP ACCREDITATION SURVEY",
+        "title": "BSECE Compliance Report",
+        "subtitle": "Official Document Repository — Electronics Engineering Program Survey 2026"
+    },
+    "areas": [
+        {
+            "number": "01",
+            "title": "Area I: VMGO",
+            "description": "Vision, Mission, Goals, and Objectives alignment with institutional standards.",
+            "pdf": "assets/uploads/pdfs/Area_I-ECE_docx_1783426174.pdf",
+            "pdf_label": "BSECE VMG Statement"
+        },
+        {
+            "number": "02",
+            "title": "Area II: Faculty",
+            "description": "Professional profiles, licenses, and teaching load documentation.",
+            "pdf": "assets/uploads/pdfs/Area_II_-_Faculty_1783426183.pdf",
+            "pdf_label": "BSECE Faculty Profiles"
+        },
+        {
+            "number": "03",
+            "title": "Area III: Curriculum",
+            "description": "Syllabi, curriculum maps, and instructional material compliance.",
+            "pdf": "assets/uploads/pdfs/Area_III_-_BSECE_Curriculum_1783426201.pdf",
+            "pdf_label": "BSECE Curriculum"
+        },
+        {
+            "number": "04",
+            "title": "Area IV: Students",
+            "description": "Support services, scholarship records, and guidance program data.",
+            "pdf": "assets/uploads/pdfs/Area_IV_-_Support_to_Students_1783426214.pdf",
+            "pdf_label": "BSECE Student Support"
+        },
+        {
+            "number": "05",
+            "title": "Area V: Research",
+            "description": "Faculty research, student capstones, and scholarly publications.",
+            "pdf": "assets/uploads/pdfs/AREA_V_-_RESEARCH_1783426226.pdf",
+            "pdf_label": "BSECE Research"
+        },
+        {
+            "number": "06",
+            "title": "Area VI: Extension",
+            "description": "Community engagement, outreach, and technology transfer reports.",
+            "pdf": "assets/uploads/pdfs/COMPLIANCE_REPORT_WITH_TEMPLATE-BSECE_1783426236.pdf",
+            "pdf_label": "BSECE Extension"
+        },
+        {
+            "number": "07",
+            "title": "Area VII: Library",
+            "description": "Book collections, e-resources, and learning facility records.",
+            "pdf": "assets/uploads/pdfs/L3-COMPLIANCE-ECE-4_1783426246.pdf",
+            "pdf_label": "BSECE Library"
+        },
+        {
+            "number": "08",
+            "title": "Area VIII: Plant",
+            "description": "Physical plant, maintenance logs, and infrastructure safety certs.",
+            "pdf": "assets/uploads/pdfs/Compliance_from_BSECE__1__1783426255.pdf",
+            "pdf_label": "BSECE Plant"
+        },
+        {
+            "number": "09",
+            "title": "Area IX: Labs",
+            "description": "Laboratory equipment inventory, manuals, and safety protocols.",
+            "pdf": "assets/uploads/pdfs/Area_IX-_BSECE_Compliance_1783426264.pdf",
+            "pdf_label": "BSECE Labs"
+        },
+        {
+            "number": "10",
+            "title": "Area X: Admin",
+            "description": "Governance structure, budget allocation, and administrative memos.",
+            "pdf": "assets/uploads/pdfs/Compliance_Report_BSECE_docx_1783426271.pdf",
+            "pdf_label": "BSECE Admin"
+        }
+    ],
+    "recommendation": {
+        "title": "Recommendation",
+        "description": "Official recommendation documents from the AACCUP accreditation survey team.",
+        "pdf": "assets/uploads/pdfs/RecBSECE_docx__1__1779088299.pdf",
+        "pdf_label": "BSECE Recommendation"
+    }
+}

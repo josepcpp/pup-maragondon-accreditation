@@ -1,0 +1,43 @@
+# Uploaded files are served as static content only, never executed.
+# Both the filenames and the contents here originate from CMS uploads.
+
+# php_value/php_flag only apply under mod_php; they are ignored (or fatal) under
+# CGI/FastCGI/FPM, hence the guards.
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php7.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php5.c>
+    php_flag engine off
+</IfModule>
+
+# These apply regardless of how PHP is wired up.
+RemoveHandler .php .phtml .phps .phar .php3 .php4 .php5 .php7 .php8 .pl .py .cgi .asp .aspx .shtml
+RemoveType    .php .phtml .phps .phar .php3 .php4 .php5 .php7 .php8
+AddType text/plain .php .phtml .phps .phar
+
+<FilesMatch "(?i)\.(php|phtml|phps|phar|php[0-9]|pl|py|cgi|asp|aspx|shtml|htaccess|htpasswd)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# The recycle bin holds files an editor already deleted. Blocking it from the
+# parent keeps it unreachable even if archive.php recreates the directory.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^recycle/ - [F,L]
+</IfModule>
+
+# Stop browsers MIME-sniffing an upload into something executable.
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+</IfModule>
+
+Options -Indexes -ExecCGI

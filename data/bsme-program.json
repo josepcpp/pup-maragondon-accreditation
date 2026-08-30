@@ -1,0 +1,316 @@
+{
+    "hero": {
+        "eyebrow": "PUP Maragondon — Program Under Survey",
+        "title_line1": "Bachelor of Science",
+        "title_accent": "Mechanical",
+        "title_line2": "Engineering",
+        "subtitle": "BSME · College of Engineering",
+        "description": "A rigorous, industry-aligned engineering program that produces globally competent mechanical engineers equipped with the knowledge, skills, and values to design, analyze, and innovate for the advancement of Philippine industry.",
+        "stats": [
+            {
+                "target": "4",
+                "label": "Years Program"
+            },
+            {
+                "target": "179",
+                "label": "Active Students"
+            },
+            {
+                "target": "17",
+                "label": "Faculty Members"
+            },
+            {
+                "target": "62.86%",
+                "label": "% Board Pass Rate"
+            }
+        ]
+    },
+    "description": {
+        "paragraphs": [
+            "The Bachelor of Science in Mechanical Engineering (BSME) is a four-year engineering degree program focused on the study, design, development, operation, installation, and maintenance of mechanical systems and machinery used in industries, manufacturing plants, transportation systems, power generation facilities, and thermal systems. The program aims to develop technically competent, socially responsible, and globally competitive mechanical engineers.",
+            "The program operates under CHED Memorandum Order (CMO) No. 97, series of 2017 entitled “Policies, Standards and Guidelines for the Bachelor of Science in Mechanical Engineering (BSME) Program,” effective Academic Year 2018–2019. The program likewise adheres to the Outcomes-Based Education framework and quality assurance systems mandated by CHED.",
+            "The curriculum provides students with strong foundations in mathematics, physics, engineering sciences, thermodynamics, machine design, fluid mechanics, heat transfer, manufacturing processes, materials engineering, industrial plants, and energy systems. Laboratory work, plant visits, practicum, research, and design projects are incorporated to strengthen technical and practical competencies.",
+            "Graduates are qualified to take the Mechanical Engineer Licensure Examination administered by the PRC. Career opportunities include mechanical engineer, plant engineer, manufacturing engineer, HVAC engineer, maintenance engineer, design engineer, automotive engineer, energy systems engineer, project engineer, and positions in manufacturing industries, energy sectors, construction companies, transportation industries, and government institutions."
+        ],
+        "details": [
+            {
+                "label": "Degree",
+                "value": "Bachelor of Science in Mechanical Engineering"
+            },
+            {
+                "label": "Duration",
+                "value": "4 Years (8 Semesters)"
+            },
+            {
+                "label": "Total Units",
+                "value": "203 Academic Units"
+            },
+            {
+                "label": "Accreditation",
+                "value": "AACCUP Level II (Under Survey)"
+            },
+            {
+                "label": "Licensure Exam",
+                "value": "Mechanical Engineer Licensure Exam (MELE)"
+            },
+            {
+                "label": "College",
+                "value": ""
+            },
+            {
+                "label": "Campus",
+                "value": "PUP Maragondon, Cavite"
+            }
+        ]
+    },
+    "objectives": {
+        "intro": "The BSME program is guided by defined Program Educational Objectives (PEOs) and Student Outcomes (SOs) aligned with ABET and CHED standards.",
+        "peos": [
+            {
+                "code": "PEO1",
+                "text": "Practice their profession and contribute to society as competent and ethical Mechanical Engineers, responsive to the needs of Philippine industry."
+            },
+            {
+                "code": "PEO2",
+                "text": "Demonstrate leadership and adaptability in multidisciplinary environments, applying engineering principles to solve complex real-world problems."
+            },
+            {
+                "code": "PEO3",
+                "text": "Pursue lifelong learning through continuing education, professional development, and participation in professional engineering organizations."
+            },
+            {
+                "code": "PEO4",
+                "text": "Engage in research, innovation, and entrepreneurship to advance mechanical engineering practice and contribute to national development."
+            }
+        ],
+        "sos": [
+            {
+                "code": "SO-a",
+                "text": "Apply knowledge of mathematics, science, and engineering fundamentals to ME problems."
+            },
+            {
+                "code": "SO-b",
+                "text": "Design and conduct experiments, analyze and interpret data in mechanical systems."
+            },
+            {
+                "code": "SO-c",
+                "text": "Design mechanical systems, components, or processes to meet desired needs within realistic constraints."
+            },
+            {
+                "code": "SO-d",
+                "text": "Function effectively on multidisciplinary teams and communicate technical information clearly."
+            },
+            {
+                "code": "SO-e",
+                "text": "Understand professional and ethical responsibility, and the impact of engineering on society."
+            },
+            {
+                "code": "SO-f",
+                "text": "Recognize the need for and engage in lifelong learning and professional growth."
+            }
+        ]
+    },
+    "chair": {
+        "image": "assets/uploads/images/eae2e97b-2513-466a-ad3f-afa19955e3ce_1779094092.jpg",
+        "image_alt": "Program Coordinator",
+        "name": "ENGR. JHAY-AHR C. FLORES",
+        "title": "PROGRAM COORDINATOR",
+        "paragraphs": [
+            "Good day, students.\n\nAs part of our program’s accreditation process, we encourage everyone to actively participate and cooperate in all related activities and requirements. Accreditation is an important step in ensuring the quality of education, continuous improvement of our program, and the strengthening of our institution’s standards.\n\nYour support, professionalism, and participation will greatly contribute to the success of this undertaking. We ask everyone to maintain discipline, preparedness, and cooperation throughout the accreditation period.\n\nThank you for your continued support and commitment to excellence.\n\n— Engr. Jhay-Ahr C. Flores"
+        ],
+        "image_position": "63% 61%",
+        "video_url": ""
+    },
+    "avp": {
+        "youtube_id": "",
+        "caption": "BSME Audio-Visual Presentation · PUP Maragondon Campus · AY 2025-2026"
+    },
+    "gallery": [
+        {
+            "image": "assets/uploads/images/e3eb3901-0f0c-4378-8588-ab99a83c2fbe_1779089281.jpg",
+            "alt": "Engineering Lab",
+            "label": "Thermodynamics Laboratory"
+        },
+        {
+            "image": "assets/uploads/images/34846cf3-f466-45c4-822c-95f0a40d5791__1__1779087355.jpg",
+            "alt": "Students in Lab",
+            "label": "Student Project Presentations"
+        },
+        {
+            "image": "assets/uploads/images/3bcd0347-7c84-4fec-bca9-381a839b08a0_1779089766.jpg",
+            "alt": "Campus",
+            "label": "Campus Life"
+        },
+        {
+            "image": "assets/uploads/images/d7a843d3-d1ef-4359-bb6b-bcb06d331dca__1__1779033650.jpg",
+            "alt": "Engineering Projects",
+            "label": "Capstone Engineering Projects"
+        }
+    ],
+    "alumni": [
+        {
+            "name": "Engr. Jazz Dayroll Basubas",
+            "role": "Facility Manager",
+            "batch": "Batch 2014",
+            "quote": "LIFE AFTER PUP has been a whirlwind, but the good kind",
+            "photo": "",
+            "photo_alt": "Alumni",
+            "video_url": "https://youtu.be/W0coEfjyHPk?si=kpOXvYT7B0XSH7cF",
+            "video_title": ""
+        },
+        {
+            "name": "Engr. Nino Ray J. Caraig",
+            "role": "Reviewer",
+            "batch": "Batch 2016",
+            "quote": "PUP didn't teach me theories and formulas, it trained me to survive academically and in life.",
+            "photo": "",
+            "photo_alt": "Alumni",
+            "video_url": "https://youtu.be/3QNAEveM09E?si=rvCQCgmE91qi7NSN",
+            "video_title": ""
+        },
+        {
+            "name": "Engr. Ae-Mark Jude Patinio",
+            "role": "Building Administration Officer",
+            "batch": "Batch 2018",
+            "quote": "Ngayon nagagamit ko 'yong mga natutunan ko sa PUP sa pang araw - araw na pagtahak sa aking karera at propesyon",
+            "photo": "",
+            "photo_alt": "Alumni",
+            "video_url": "https://youtu.be/DnhSycofiNc?si=TQ9gTSQMgJjvK9U4",
+            "video_title": ""
+        }
+    ],
+    "faculty": [
+        {
+            "name": " Engr. Jhay-Ahr C. Flores, MSMEME",
+            "title": "Program Coordinator",
+            "specializations": [
+                "Energy Engineering"
+            ],
+            "photo": "assets/uploads/images/eae2e97b-2513-466a-ad3f-afa19955e3ce_1779094092.jpg",
+            "photo_position": "88% 79%"
+        },
+        {
+            "name": "Engr.Mark Ronie C. Viscarra",
+            "title": "Instructor I",
+            "specializations": [
+                "Design and Manufacturing Engineering"
+            ],
+            "photo": "assets/uploads/images/39422747-66ce-4159-98ea-1db52ddf68dd__1__1779094384.jpg"
+        },
+        {
+            "name": "Engr. Joshua A. Sismaet",
+            "title": "Instructor I",
+            "specializations": [
+                "Fluid Mechanics",
+                "Hydraulics"
+            ],
+            "photo": "assets/uploads/images/fd3c920e-8817-445d-af2a-23504888403c_1779094324.jpg"
+        },
+        {
+            "name": "Engr. Antonio Flores, ME",
+            "title": "Instructor I",
+            "specializations": [
+                "Power Plant Eng.",
+                "Energy Systems"
+            ]
+        },
+        {
+            "name": "Engr. Grace Mendoza, ME",
+            "title": "Instructor I",
+            "specializations": [
+                "CAD/CAM",
+                "Product Design"
+            ]
+        },
+        {
+            "name": "Engr. Ernesto Ramos, ME",
+            "title": "Instructor I",
+            "specializations": [
+                "Materials Science",
+                "Metallurgy"
+            ]
+        },
+        {
+            "name": "Engr. Cynthia Tan, ME",
+            "title": "Instructor I",
+            "specializations": [
+                "Strength of Materials",
+                "Statics"
+            ]
+        }
+    ],
+    "narratives": {
+        "extension": {
+            "youtube_id": "https://youtu.be/ZOaj7sKqu2U?si=EFCuC-FxYw9PIW_5",
+            "thumbnail": "",
+            "caption": "Extension Narrative",
+            "pdf": "assets/uploads/pdfs/BSME_Narrative_-_Area_of_Extension_1783427413.pdf",
+            "pdf_label": "Extension Narrative",
+            "pdfs": [
+                {
+                    "label": "EVIDENCES",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        "faculty_development": {
+            "youtube_id": "https://youtu.be/Y2x3_Wj71HQ?si=MqEGk7vCKTWNZW5F",
+            "thumbnail": "",
+            "caption": "Faculty Development Narrative",
+            "pdf": "assets/uploads/pdfs/BSME_Narrative_Faculty_Dev_1783427448.pdf",
+            "pdf_label": "Faculty Development Narrative Document",
+            "pdfs": [
+                {
+                    "label": "EVIDENCES",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        "instruction": {
+            "youtube_id": "https://youtu.be/Tw-C9fJVKRA?si=OaeQDGBlgMItEdpF",
+            "thumbnail": "",
+            "caption": "Instruction Narrative",
+            "pdf": "assets/uploads/pdfs/BSME_Narrative_-_Curriculum_and_Instruction_1783427518.pdf",
+            "pdf_label": "Instruction Narrative Document",
+            "pdfs": [
+                {
+                    "label": "EVIDENCES",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        "library": {
+            "youtube_id": "https://youtu.be/M5ZYjWyWpF8?si=c0QdMccM4eWBlvNr",
+            "thumbnail": "",
+            "caption": "Library Services Narrative",
+            "pdf": "assets/uploads/pdfs/BSME_Final_Narrative_1783427598.pdf",
+            "pdf_label": "Library Narrative Document",
+            "pdfs": [
+                {
+                    "label": "EVIDENCES",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

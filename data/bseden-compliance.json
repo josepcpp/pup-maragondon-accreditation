@@ -1,0 +1,85 @@
+{
+    "hero": {
+        "eyebrow": "AACCUP ACCREDITATION SURVEY",
+        "title": "BSEDEN Compliance Report",
+        "subtitle": "Official Document Repository — Secondary Education Major in English Survey 2026"
+    },
+    "areas": [
+        {
+            "number": "01",
+            "title": "Area I: VMGO",
+            "description": "Vision, Mission, Goals, and Objectives alignment with institutional standards.",
+            "pdf": "assets/uploads/pdfs/Area-I_Compliance-Report_BSE-English__1___1__1787289991.pdf",
+            "pdf_label": "BSEDEN VMG Statement"
+        },
+        {
+            "number": "02",
+            "title": "Area II: Faculty",
+            "description": "Professional profiles, licenses, and teaching load documentation.",
+            "pdf": "assets/uploads/pdfs/Area_II_Compliance_Report_BSEd_docx__1780928816.pdf",
+            "pdf_label": "BSEDEN Faculty Profiles"
+        },
+        {
+            "number": "03",
+            "title": "Area III: Curriculum",
+            "description": "Syllabi, curriculum maps, and instructional material compliance.",
+            "pdf": "assets/uploads/pdfs/BSE_COMPLIANCE_CURRICULUM_1787290205.pdf",
+            "pdf_label": "BSEDEN Curriculum"
+        },
+        {
+            "number": "04",
+            "title": "Area IV: Students",
+            "description": "Support services, scholarship records, and guidance program data.",
+            "pdf": "assets/uploads/pdfs/BSE_-_Area_IV_1787361599.pdf",
+            "pdf_label": "BSEDEN Student Support"
+        },
+        {
+            "number": "05",
+            "title": "Area V: Research",
+            "description": "Faculty research, student capstones, and scholarly publications.",
+            "pdf": "assets/uploads/pdfs/Area_V_BSEd_RESEARCH_1787290247.pdf",
+            "pdf_label": "BSEDEN Research"
+        },
+        {
+            "number": "06",
+            "title": "Area VI: Extension",
+            "description": "Community engagement, outreach, and technology transfer reports.",
+            "pdf": "assets/uploads/pdfs/COMPLIANCE_BSE_1787290267.pdf",
+            "pdf_label": "BSEDEN Extension"
+        },
+        {
+            "number": "07",
+            "title": "Area VII: Library",
+            "description": "Book collections, e-resources, and learning facility records.",
+            "pdf": "assets/uploads/pdfs/BSED_Compliance_Level-III_1787290342.pdf",
+            "pdf_label": "BSEDEN Library"
+        },
+        {
+            "number": "08",
+            "title": "Area VIII: Plant",
+            "description": "Physical plant, maintenance logs, and infrastructure safety certs.",
+            "pdf": "assets/uploads/pdfs/VIII_-_Physical_Plant_and_Facilities_BSEd_1787290356.pdf",
+            "pdf_label": "BSEDEN Plant"
+        },
+        {
+            "number": "09",
+            "title": "Area IX: Labs",
+            "description": "Laboratory equipment inventory, manuals, and safety protocols.",
+            "pdf": "assets/uploads/pdfs/Area_IX_Compliance_Report_BSEd_1780929114.pdf",
+            "pdf_label": "BSEDEN Labs"
+        },
+        {
+            "number": "10",
+            "title": "Area X: Admin",
+            "description": "Governance structure, budget allocation, and administrative memos.",
+            "pdf": "assets/uploads/pdfs/Area_X_-_BSED__ADMINISTRATION_1787290379.pdf",
+            "pdf_label": "BSEDEN Admin"
+        }
+    ],
+    "recommendation": {
+        "title": "Recommendation",
+        "description": "Official recommendation documents from the AACCUP accreditation survey team.",
+        "pdf": "",
+        "pdf_label": "BSEDEN Recommendation"
+    }
+}

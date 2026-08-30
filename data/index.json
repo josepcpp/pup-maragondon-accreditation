@@ -1,0 +1,142 @@
+{
+    "hero": {
+        "badge": "Accreditation Survey AACCUP 2026",
+        "title": "PUP Maragondon Campus",
+        "subtitle": "Molding the next generation of leaders and professionals through high-quality and accessible education.",
+        "aaccup_pdf": "assets/uploads/pdfs/AACCUP_Level_II_Accreditation_2022_-_PUP-MB_1783336633.pdf"
+    },
+    "stats": [
+        {
+            "id": "programs",
+            "target": 5,
+            "suffix": "",
+            "label": "Programs Under Survey"
+        },
+        {
+            "id": "founded",
+            "target": "1987",
+            "suffix": "",
+            "label": "Year Founded"
+        },
+        {
+            "id": "faculty",
+            "target": "60",
+            "suffix": "",
+            "label": "Faculty Members"
+        },
+        {
+            "id": "students",
+            "target": "1910",
+            "suffix": "",
+            "label": "Students Enrolled"
+        }
+    ],
+    "director": {
+        "image": "assets/uploads/images/GONZAGA__AGNES_Y___3__1783577083.jpg",
+        "image_alt": "Campus Director",
+        "name": "Dr. Agnes Y. Gonzaga",
+        "title": "CAMPUS DIRECTOR",
+        "paragraphs": [
+            "Quality assurance through the process of accreditation knows no boundaries. It is a never-ending process of improvement. Accreditation is viewed as a process by which an institution at the tertiary level evaluates its educational activities, in whole or in part, and seeks an independent judgment to confirm that it substantially achieves its objectives, and is generally equal in quality comparable to other institutions.",
+            "We are honored and privileged because we are given a chance to be visited by the seasoned accreditors, educational leaders and most especially the guardians of quality and lovers of accreditation who will help us in ensuring that our institution provides the best educational experience to the generations to come.",
+            "Together, with all of the students, faculty members and employees of this Branch, I would like to extend my heartfelt gratitude to you, our dear accreditors, for sharing with us your valuable time and expertise and for joining us in creating meaningful history to PUP Maragondon."
+        ],
+        "image_position": "47% 92%",
+        "video_url": ""
+    },
+    "programs": [
+        {
+            "id": "bsee",
+            "number": "01",
+            "title": "BACHELOR OF SCIENCE IN\nELECTRICAL ENGINEERING",
+            "image": "assets/uploads/images/a7fd0782-f887-42b1-919e-d0628e10277c_1779033919.jpg",
+            "image_alt": "BSEE",
+            "link": "bsee-program.php"
+        },
+        {
+            "id": "bsme",
+            "number": "02",
+            "title": "BACHELOR OF SCIENCE IN\nMECHANICAL ENGINEERING",
+            "image": "assets/uploads/images/d7a843d3-d1ef-4359-bb6b-bcb06d331dca__1__1779033650.jpg",
+            "image_alt": "BSME",
+            "link": "bsme-program.php"
+        },
+        {
+            "id": "bsece",
+            "number": "03",
+            "title": "BACHELOR OF SCIENCE IN\nELECTRONICS ENGINEERING",
+            "image": "https://picsum.photos/400/300?random=3",
+            "image_alt": "BSECE",
+            "link": "bsece-program.php"
+        },
+        {
+            "id": "bseden",
+            "number": "04",
+            "title": "BACHELOR OF SECONDARY EDUCATION\nMAJOR IN ENGLISH",
+            "image": "https://picsum.photos/400/300?random=4",
+            "image_alt": "BSEDEN",
+            "link": "bseden-program.php"
+        },
+        {
+            "id": "bsbahr m",
+            "number": "05",
+            "title": "BS IN BUSINESS ADMINISTRATION\nMAJOR IN HRM",
+            "image": "https://picsum.photos/400/300?random=5",
+            "image_alt": "BSBA-HRM",
+            "link": "bsba-hrm-program.php"
+        }
+    ],
+    "facilities": [
+        {
+            "image": "assets/uploads/images/IMG_20260510_200438_013_1779072289.jpg",
+            "label": "LIBRARY",
+            "alt": "Library",
+            "image_position": "12% 51%"
+        },
+        {
+            "image": "assets/uploads/images/COMLAB_1__5__1779072377.jpg",
+            "label": "LABORATORY",
+            "alt": "Computer Laboratory",
+            "image_position": "8% 52%"
+        },
+        {
+            "image": "assets/uploads/images/IMG_20260505_200736_906_1779072771.jpeg",
+            "label": "GYMNASIUM",
+            "alt": "Gymnasium",
+            "image_position": "58% 61%"
+        },
+        {
+            "image": "assets/uploads/images/IMG_20260506_081431_659.jpeg",
+            "label": "STUDY SHED",
+            "alt": "Student Lounge",
+            "image_position": "54% 47%"
+        }
+    ],
+    "avp": [
+        {
+            "youtube_id": "",
+            "title": "BS Mechanical Engineering",
+            "description": "BSME · College of Engineering"
+        },
+        {
+            "youtube_id": "",
+            "title": "BS Electrical Engineering",
+            "description": "BSEE · College of Engineering"
+        },
+        {
+            "youtube_id": "",
+            "title": "BS Electronics Engineering",
+            "description": "BSECE · College of Engineering"
+        },
+        {
+            "youtube_id": "",
+            "title": "BS Education Major in English",
+            "description": "BSEDEN · College of Education"
+        },
+        {
+            "youtube_id": "",
+            "title": "BS Business Administration",
+            "description": "BSBA-HRM · College of Business"
+        }
+    ]
+}

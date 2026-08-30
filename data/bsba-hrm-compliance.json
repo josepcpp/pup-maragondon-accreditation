@@ -1,0 +1,86 @@
+{
+    "hero": {
+        "eyebrow": "AACCUP ACCREDITATION SURVEY",
+        "title": "BSBA-HRM Compliance Report",
+        "subtitle": "Official Document Repository — Business Administration (HRM) Program Survey 2026"
+    },
+    "areas": [
+        {
+            "number": "01",
+            "title": "Area I: VMGO",
+            "description": "Vision, Mission, Goals, and Objectives alignment with institutional standards.",
+            "pdf": "assets/uploads/pdfs/Compliance_Report_-_Area_I_1787327590.pdf",
+            "pdf_label": "BSBA-HRM VMG Statement",
+            "pdfs": []
+        },
+        {
+            "number": "02",
+            "title": "Area II: Faculty",
+            "description": "Professional profiles, licenses, and teaching load documentation.",
+            "pdf": "assets/uploads/pdfs/Compliance_Report_BSBA_docx__1779173145.pdf",
+            "pdf_label": "BSBA-HRM Faculty Profiles"
+        },
+        {
+            "number": "03",
+            "title": "Area III: Curriculum",
+            "description": "Syllabi, curriculum maps, and instructional material compliance.",
+            "pdf": "assets/uploads/pdfs/Compliance_Report_Business-Administration_-_CURRICULUM_AND_INSTRUCTION_1787485302.pdf",
+            "pdf_label": "BSBA-HRM Curriculum"
+        },
+        {
+            "number": "04",
+            "title": "Area IV: Students",
+            "description": "Support services, scholarship records, and guidance program data.",
+            "pdf": "assets/uploads/pdfs/Area_IV-_BSBA-HRM_Support_to_Students_1787327610.pdf",
+            "pdf_label": "BSBA-HRM Student Support"
+        },
+        {
+            "number": "05",
+            "title": "Area V: Research",
+            "description": "Faculty research, student capstones, and scholarly publications.",
+            "pdf": "assets/uploads/pdfs/Area_V__BSBA-HRM_RESEARCH_1787327620.pdf",
+            "pdf_label": "BSBA-HRM Research"
+        },
+        {
+            "number": "06",
+            "title": "Area VI: Extension",
+            "description": "Community engagement, outreach, and technology transfer reports.",
+            "pdf": "assets/uploads/pdfs/Area_6_1787327795.pdf",
+            "pdf_label": "BSBA-HRM Extension"
+        },
+        {
+            "number": "07",
+            "title": "Area VII: Library",
+            "description": "Book collections, e-resources, and learning facility records.",
+            "pdf": "assets/uploads/pdfs/BSBA_Compliance_Level-III_1787327811.pdf",
+            "pdf_label": "BSBA-HRM Library"
+        },
+        {
+            "number": "08",
+            "title": "Area VIII: Plant",
+            "description": "Physical plant, maintenance logs, and infrastructure safety certs.",
+            "pdf": "assets/uploads/pdfs/Area_8_1787327878.pdf",
+            "pdf_label": "BSBA-HRM Plant"
+        },
+        {
+            "number": "09",
+            "title": "Area IX: Labs",
+            "description": "Laboratory equipment inventory, manuals, and safety protocols.",
+            "pdf": "assets/uploads/pdfs/Area_9_1787327933.pdf",
+            "pdf_label": "BSBA-HRM Labs"
+        },
+        {
+            "number": "10",
+            "title": "Area X: Admin",
+            "description": "Governance structure, budget allocation, and administrative memos.",
+            "pdf": "assets/uploads/pdfs/Area_X_-_BSBA-HRM_ADMINISTRATION_1787327943.pdf",
+            "pdf_label": "BSBA-HRM Admin"
+        }
+    ],
+    "recommendation": {
+        "title": "Recommendation",
+        "description": "Official recommendation documents from the AACCUP accreditation survey team.",
+        "pdf": "",
+        "pdf_label": "BSBA-HRM Recommendation"
+    }
+}

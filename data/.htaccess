@@ -1,0 +1,13 @@
+# Content and operational data. Read server-side by cms-load.php and admin.php
+# only — nothing in here should ever be fetchable over HTTP. login-attempts.json
+# in particular records visitor IP addresses.
+
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>
+
+Options -Indexes

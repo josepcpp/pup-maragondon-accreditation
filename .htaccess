@@ -1,0 +1,31 @@
+# Upload limits. These php_value directives only take effect under mod_php; under
+# CGI/FastCGI/FPM they are ignored (and unguarded they raise a 500), so the guards
+# keep this portable. If PHP runs as FastCGI, set these in php.ini instead —
+# upload.php reports whichever ceiling is actually in force.
+<IfModule mod_php.c>
+    php_value upload_max_filesize 200M
+    php_value post_max_size 200M
+    php_value max_execution_time 300
+    php_value max_input_time 300
+</IfModule>
+<IfModule mod_php7.c>
+    php_value upload_max_filesize 200M
+    php_value post_max_size 200M
+    php_value max_execution_time 300
+    php_value max_input_time 300
+</IfModule>
+
+# No directory listings anywhere on the site.
+Options -Indexes
+
+# config.php holds the admin password. It is only ever require'd from PHP,
+# so it never needs to be reachable over HTTP.
+<FilesMatch "(?i)^config(\.sample)?\.php$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>

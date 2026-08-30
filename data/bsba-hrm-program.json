@@ -1,0 +1,263 @@
+{
+    "hero": {
+        "eyebrow": "PUP Maragondon — Program Under Survey",
+        "title_line1": "BS in Business",
+        "title_accent": "Administration",
+        "title_line2": "Major in HRM",
+        "subtitle": "BSBA-HRM · College of Business",
+        "description": "A dynamic, industry-responsive business program that produces competent and ethical business administrators specializing in human resource management — equipped to lead organizations, manage talent, and drive workplace excellence.",
+        "stats": [
+            {
+                "target": 4,
+                "label": "Years Program"
+            },
+            {
+                "target": 220,
+                "label": "Active Students"
+            },
+            {
+                "target": 10,
+                "label": "Faculty Members"
+            },
+            {
+                "target": 90,
+                "label": "% Employment Rate"
+            }
+        ]
+    },
+    "description": {
+        "paragraphs": [
+            "The Bachelor of Science in Business Administration Major in Human Resource Management (BSBA-HRM) at PUP Maragondon is a four-year degree program designed to develop business leaders with specialized expertise in managing the most important asset of any organization — its people.",
+            "Students receive rigorous training in business fundamentals — accounting, marketing, operations, finance, and strategy — combined with specialized HRM subjects such as labor relations, compensation and benefits, recruitment and selection, training and development, performance management, and organizational behavior.",
+            "The program leverages PUP Maragondon's connections with Cavite's thriving industrial and commercial sectors, providing students with immersive OJT placements, industry mentorships, and exposure to real-world HR practices in manufacturing plants, BPO companies, and government agencies.",
+            "Graduates are prepared for careers as HR practitioners, personnel officers, labor relations specialists, training managers, and business administrators across all industries in the Philippines and abroad."
+        ],
+        "details": [
+            {
+                "label": "Degree",
+                "value": "BS in Business Administration Major in HRM"
+            },
+            {
+                "label": "Duration",
+                "value": "4 Years (8 Semesters)"
+            },
+            {
+                "label": "Total Units",
+                "value": "160+ Academic Units"
+            },
+            {
+                "label": "Accreditation",
+                "value": "AACCUP Level II (Under Survey)"
+            },
+            {
+                "label": "Professional Path",
+                "value": "CHRP, Civil Service, MBA Programs"
+            },
+            {
+                "label": "College",
+                "value": "College of Business"
+            },
+            {
+                "label": "Campus",
+                "value": "PUP Maragondon, Cavite"
+            }
+        ]
+    },
+    "objectives": {
+        "intro": "The BSBA-HRM program is guided by defined Program Educational Objectives (PEOs) and Student Outcomes (SOs) aligned with CHED and industry standards.",
+        "peos": [
+            {
+                "code": "PEO1",
+                "text": "Practice as competent, ethical, and socially responsible HR and business professionals contributing to organizational and national development."
+            },
+            {
+                "code": "PEO2",
+                "text": "Demonstrate leadership and strategic thinking in managing human resources and organizational systems across diverse industries."
+            },
+            {
+                "code": "PEO3",
+                "text": "Pursue lifelong learning through continuing education, professional certifications, and active participation in business and HR organizations."
+            },
+            {
+                "code": "PEO4",
+                "text": "Engage in research, innovation, and entrepreneurship to advance HR management practice and contribute to business excellence."
+            }
+        ],
+        "sos": [
+            {
+                "code": "SO-a",
+                "text": "Apply knowledge of business principles, HR theory, and management concepts to real-world organizational challenges."
+            },
+            {
+                "code": "SO-b",
+                "text": "Design and implement effective HR programs for recruitment, training, compensation, performance, and labor relations."
+            },
+            {
+                "code": "SO-c",
+                "text": "Communicate professionally and persuasively in business contexts, both in written and oral forms."
+            },
+            {
+                "code": "SO-d",
+                "text": "Function effectively in multidisciplinary teams and demonstrate leadership, collaboration, and interpersonal skills."
+            },
+            {
+                "code": "SO-e",
+                "text": "Uphold professional ethics, corporate social responsibility, and legal compliance in all business and HR practices."
+            },
+            {
+                "code": "SO-f",
+                "text": "Recognize the need for continuous learning and engage in professional development throughout their careers."
+            }
+        ]
+    },
+    "chair": {
+        "image": "",
+        "image_alt": "Program Chair",
+        "name": "",
+        "title": "PROGRAM COORD",
+        "paragraphs": [
+            "Good day, students.\n\nAs part of our program’s accreditation process, we encourage everyone to actively participate and cooperate in all related activities and requirements. Accreditation is an important step in ensuring the quality of education, continuous improvement of our program, and the strengthening of our institution’s standards.\n\nYour support, professionalism, and participation will greatly contribute to the success of this undertaking. We ask everyone to maintain discipline, preparedness, and cooperation throughout the accreditation period.\n\nThank you for your continued support and commitment to excellence.\n\n— Program Chair"
+        ],
+        "image_position": "50% 20%",
+        "video_url": ""
+    },
+    "avp": {
+        "youtube_id": "",
+        "caption": "BSBA-HRM Audio-Visual Presentation · PUP Maragondon Campus · AY 2025-2026"
+    },
+    "gallery": [
+        {
+            "image": "assets/uploads/images/21c04c0b-bdb5-4181-a6a9-ac9b9b2b6daf_1779100022.jpg",
+            "alt": "Business Class",
+            "label": "Business Administration Classroom"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=400&q=80",
+            "alt": "HR Workshop",
+            "label": "HR Management Workshop"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=400&q=80",
+            "alt": "Students",
+            "label": "Student Activities & Events"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=300&q=80",
+            "alt": "Campus",
+            "label": "Campus Life"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=300&q=80",
+            "alt": "OJT",
+            "label": "On-the-Job Training"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1562774053-701939374585?w=600&q=80",
+            "alt": "PUP Campus",
+            "label": "PUP Maragondon Campus"
+        }
+    ],
+    "alumni": [
+        {
+            "name": "Ms. Keiko Mital",
+            "role": "Business Owner - Luminscence Tanza | Hydrofill Water Refilling Station",
+            "batch": "BSBA-HRM Batch 2020",
+            "quote": "The knowledge and discipline you built today will become your foundation tomorrow. I will always be proud to say that I came from PUP, a university that produces resilient, hardworking and passionate individuals who are ready to create meaningful impact in society.",
+            "photo": "",
+            "photo_alt": "Alumni",
+            "video_url": "https://youtu.be/AhVps0oyvA8?si=wAe4ASflMyVNN95m",
+            "video_title": "Alumni Testimonial - Ms. Mital"
+        },
+        {
+            "name": "Ms. Mezzina Soliven",
+            "role": "HR Professional - Clarvida Global Business Center",
+            "batch": "BSBA-HRM Batch 2019",
+            "quote": "My time at PUP shaped me not only as a professional but as a person.",
+            "photo": "",
+            "photo_alt": "Alumni",
+            "video_url": "https://youtu.be/_20GUFhNyv4?si=HWnjjcy4DilGrG6Q",
+            "video_title": "Alumni Testimonial - Ms. Soliven"
+        }
+    ],
+    "faculty": [
+        {
+            "name": "Dr. [Name]",
+            "title": "Program Chair · Associate Professor",
+            "specializations": [
+                "Human Resource Management",
+                "Labor Relations"
+            ]
+        },
+        {
+            "name": "Ms. [Name]",
+            "title": "Assistant Professor II",
+            "specializations": [
+                "Organizational Behavior",
+                "Leadership"
+            ]
+        },
+        {
+            "name": "Ms. [Name]",
+            "title": "Assistant Professor I",
+            "specializations": [
+                "Compensation & Benefits",
+                "Recruitment"
+            ]
+        },
+        {
+            "name": "Mr. [Name]",
+            "title": "Instructor II",
+            "specializations": [
+                "Business Law",
+                "Labor Code"
+            ]
+        },
+        {
+            "name": "Ms. [Name]",
+            "title": "Instructor I",
+            "specializations": [
+                "Marketing Management",
+                "Operations"
+            ]
+        },
+        {
+            "name": "Mr. [Name]",
+            "title": "Instructor I",
+            "specializations": [
+                "Business Research",
+                "Statistics"
+            ]
+        }
+    ],
+    "narratives": {
+        "extension": {
+            "youtube_id": "https://youtu.be/hVjQ70bsp3s?si=HyCnXJjnkPH0tXCs",
+            "thumbnail": "",
+            "caption": "Extension Program Narrative",
+            "pdf": "assets/uploads/pdfs/BSBA_Narrative_-_Extension_1787363968.pdf",
+            "pdf_label": "Extension Narrative Document",
+            "pdfs": []
+        },
+        "faculty_development": {
+            "youtube_id": "https://youtu.be/rimB6nynEoI?si=vCE0-1Zdp1ZBry24",
+            "thumbnail": "",
+            "caption": "Faculty Development Narrative",
+            "pdf": "assets/uploads/pdfs/BSBA_Narrative_Faculty-Development_1787370163.pdf",
+            "pdf_label": "Faculty Development Narrative Document"
+        },
+        "instruction": {
+            "youtube_id": "https://youtu.be/0Qr5v8eQ0hI?si=Z8o55qz2WOK35zoU",
+            "thumbnail": "",
+            "caption": "Instruction Narrative",
+            "pdf": "assets/uploads/pdfs/BSBA_Narrative_-_INSTRUCTIONS_1787364080.pdf",
+            "pdf_label": "Instruction Narrative Document"
+        },
+        "library": {
+            "youtube_id": "https://youtu.be/bqqdT3REXq8?si=u1VMiuoCf0qatoCP",
+            "thumbnail": "",
+            "caption": "Library Services Narrative",
+            "pdf": "assets/uploads/pdfs/NARRATIVE__BSBA__1787364220.pdf",
+            "pdf_label": "Library Narrative Document"
+        }
+    }
+}

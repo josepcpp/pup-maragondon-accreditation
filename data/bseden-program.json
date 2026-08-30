@@ -1,0 +1,282 @@
+{
+    "hero": {
+        "eyebrow": "PUP Maragondon — Program Under Survey",
+        "title_line1": "Bachelor of Secondary",
+        "title_accent": "Major in",
+        "title_line2": "English",
+        "subtitle": "BSEDEN · College of Education",
+        "description": "A dynamic, standards-aligned teacher education program that produces competent, compassionate, and innovative secondary school English teachers committed to fostering language literacy and lifelong learning among Filipino learners.",
+        "stats": [
+            {
+                "target": 4,
+                "label": "Years Program"
+            },
+            {
+                "target": 190,
+                "label": "Active Students"
+            },
+            {
+                "target": 9,
+                "label": "Faculty Members"
+            },
+            {
+                "target": 96,
+                "label": "% LET Pass Rate"
+            }
+        ]
+    },
+    "description": {
+        "paragraphs": [
+            "The Bachelor of Secondary Education Major in English (BSEDEN) at PUP Maragondon is a four-year degree program that prepares students for professional practice as secondary school teachers specializing in the English language. The curriculum is designed in accordance with CHED Memorandum Order No. 74, series of 2017, and aligns with the Philippine Professional Standards for Teachers (PPST).",
+            "Students gain comprehensive training in linguistics, literature, communication arts, research writing, pedagogy, and curriculum development. The program places strong emphasis on developing reflective and responsive educators who can effectively teach English in diverse learning environments across the Philippines.",
+            "The BSEDEN program incorporates student teaching internships in partner secondary schools throughout Cavite, giving aspiring educators hands-on classroom experience before graduation. Students are also trained in technology-integrated instruction and 21st-century teaching strategies.",
+            "Graduates are equipped to take the Licensure Examination for Teachers (LET) administered by the PRC, and are prepared for careers in secondary education, curriculum development, educational administration, and language instruction."
+        ],
+        "details": [
+            {
+                "label": "Degree",
+                "value": "Bachelor of Secondary Education Major in English"
+            },
+            {
+                "label": "Duration",
+                "value": "4 Years (8 Semesters)"
+            },
+            {
+                "label": "Total Units",
+                "value": "160+ Academic Units"
+            },
+            {
+                "label": "Accreditation",
+                "value": "AACCUP Level II (Under Survey)"
+            },
+            {
+                "label": "Licensure Exam",
+                "value": "Licensure Examination for Teachers (LET)"
+            },
+            {
+                "label": "College",
+                "value": "College of Education"
+            },
+            {
+                "label": "Campus",
+                "value": "PUP Maragondon, Cavite"
+            }
+        ]
+    },
+    "objectives": {
+        "intro": "The BSEDEN program is guided by defined Program Educational Objectives (PEOs) and Student Outcomes (SOs) aligned with CHED and PPST standards.",
+        "peos": [
+            {
+                "code": "PEO1",
+                "text": "Serve as competent, ethical, and reflective secondary school English teachers who are responsive to the diverse needs of Filipino learners."
+            },
+            {
+                "code": "PEO2",
+                "text": "Demonstrate leadership and innovation in language teaching, integrating technology and 21st-century pedagogical approaches in diverse classrooms."
+            },
+            {
+                "code": "PEO3",
+                "text": "Pursue lifelong learning through continuing education, professional development, and participation in educational organizations."
+            },
+            {
+                "code": "PEO4",
+                "text": "Engage in research, curriculum development, and community extension to advance the quality of English language education in the Philippines."
+            }
+        ],
+        "sos": [
+            {
+                "code": "SO-a",
+                "text": "Demonstrate deep content knowledge of the English language, linguistics, and literature appropriate for secondary education."
+            },
+            {
+                "code": "SO-b",
+                "text": "Apply sound pedagogical principles, instructional strategies, and assessment practices in English language teaching."
+            },
+            {
+                "code": "SO-c",
+                "text": "Design and implement curriculum-aligned lesson plans and instructional materials for diverse learners."
+            },
+            {
+                "code": "SO-d",
+                "text": "Communicate effectively and professionally in English, both in oral and written form, as models of language use."
+            },
+            {
+                "code": "SO-e",
+                "text": "Uphold professional and ethical standards, and demonstrate a commitment to the holistic development of students."
+            },
+            {
+                "code": "SO-f",
+                "text": "Engage in reflective practice and pursue continuous professional growth to remain current in the field of education."
+            }
+        ]
+    },
+    "chair": {
+        "image": "",
+        "image_alt": "Program Chair",
+        "name": "",
+        "title": "PROGRAM CHAIR",
+        "paragraphs": [
+            "Good day, students.\n\nAs part of our program’s accreditation process, we encourage everyone to actively participate and cooperate in all related activities and requirements. Accreditation is an important step in ensuring the quality of education, continuous improvement of our program, and the strengthening of our institution’s standards.\n\nYour support, professionalism, and participation will greatly contribute to the success of this undertaking. We ask everyone to maintain discipline, preparedness, and cooperation throughout the accreditation period.\n\nThank you for your continued support and commitment to excellence.\n\n— Program Chair\n"
+        ],
+        "image_position": "50% 20%",
+        "video_url": ""
+    },
+    "avp": {
+        "youtube_id": "",
+        "caption": "BSEDEN Audio-Visual Presentation · PUP Maragondon Campus · AY 2025-2026"
+    },
+    "gallery": [
+        {
+            "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80",
+            "alt": "Classroom",
+            "label": "Modern Classroom Instruction"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=400&q=80",
+            "alt": "Student Teaching",
+            "label": "Student Teaching Internship"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=400&q=80",
+            "alt": "Students",
+            "label": "Student Activities & Events"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=300&q=80",
+            "alt": "Campus",
+            "label": "Campus Life"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=300&q=80",
+            "alt": "Research",
+            "label": "Action Research & Capstone Projects"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1562774053-701939374585?w=600&q=80",
+            "alt": "PUP Campus",
+            "label": "PUP Maragondon Campus"
+        }
+    ],
+    "alumni": [
+        {
+            "name": "Ms. Alshaya Fatimah Lucero Corpuz",
+            "role": "Teacher",
+            "batch": "Batch 1998",
+            "quote": "PUP Maragondon shaped me into the educator I am. The student teaching experience and excellent faculty prepared me for real classroom challenges.",
+            "photo": "",
+            "photo_alt": "Alumni",
+            "video_url": "https://youtu.be/4EnvlrgIlzk?si=4tryxWeTWHTk_ckJ",
+            "video_title": "Alumni Testimonial - Ms. Corpuz"
+        },
+        {
+            "name": "Mr. Juan Carlos Malimban",
+            "role": "Teacher — US-Based",
+            "batch": "",
+            "quote": "The linguistics and literature training at PUP gave me a deep mastery of English that I share with my students every day.",
+            "photo": "",
+            "photo_alt": "Alumni",
+            "video_url": "https://youtu.be/UuzAT_BTykM?si=RZs-kNSzbxP-LkIF",
+            "video_title": "Alumni Testimonial - Mr. Malimban"
+        },
+        {
+            "name": "Ms. Maracal A. Plantilla",
+            "role": "Teacher II — Amaya School of Home Industries",
+            "batch": "Batch 2006",
+            "quote": "The program's focus on reflective teaching and 21st-century skills gave me the confidence and tools to thrive in any classroom.",
+            "photo": "",
+            "photo_alt": "Alumni",
+            "video_url": "https://youtu.be/S3BsS5sBZzY?si=rw5n9tS5xmmbbpGd",
+            "video_title": "Alumni Testimonial - Ms. Plantilla"
+        },
+        {
+            "name": "Ms. Jay Anne F. Salles-Villareal",
+            "role": "Assistant Professor — CVSU Bacoor City Campus",
+            "batch": "Batch 2014",
+            "quote": "",
+            "photo": "",
+            "photo_alt": "Alumni",
+            "video_url": "https://youtu.be/CcilCNyaa7A?si=-OS-jPMNtzO5-nhF",
+            "video_title": "Alumni Testimonial - Ms. Salles-Villareal"
+        }
+    ],
+    "faculty": [
+        {
+            "name": "Dr. [Name], LPT",
+            "title": "Program Chair · Associate Professor",
+            "specializations": [
+                "Linguistics",
+                "Literature"
+            ]
+        },
+        {
+            "name": "Ms. [Name], LPT",
+            "title": "Assistant Professor II",
+            "specializations": [
+                "Language Teaching",
+                "Pedagogy"
+            ]
+        },
+        {
+            "name": "Ms. [Name], LPT",
+            "title": "Assistant Professor I",
+            "specializations": [
+                "Research Writing",
+                "Academic Discourse"
+            ]
+        },
+        {
+            "name": "Mr. [Name], LPT",
+            "title": "Instructor II",
+            "specializations": [
+                "Speech & Drama",
+                "Oral Communication"
+            ]
+        },
+        {
+            "name": "Ms. [Name], LPT",
+            "title": "Instructor I",
+            "specializations": [
+                "Curriculum Development",
+                "Assessment"
+            ]
+        },
+        {
+            "name": "Mr. [Name], LPT",
+            "title": "Instructor I",
+            "specializations": [
+                "World Literature",
+                "Cultural Studies"
+            ]
+        }
+    ],
+    "narratives": {
+        "extension": {
+            "youtube_id": "https://youtu.be/bRCDFgkQM9Y?si=e7l4zjrGEGsrQV29",
+            "thumbnail": "",
+            "caption": "Extension Program Narrative",
+            "pdf": "assets/uploads/pdfs/NARRATIVE-EXTENSION-BSE_1787362594.pdf",
+            "pdf_label": "Extension Narrative Document"
+        },
+        "faculty_development": {
+            "youtube_id": "https://youtu.be/8i64w5OThCE?si=iGgSEbm6gn8T_HOZ",
+            "thumbnail": "",
+            "caption": "Faculty Development Narrative",
+            "pdf": "assets/uploads/pdfs/BSED_Narrative_Faculty_Development_1787362654.pdf",
+            "pdf_label": "Faculty Development Narrative Document"
+        },
+        "instruction": {
+            "youtube_id": "https://youtu.be/jZV-2hbjw-8?si=_Ro47gydAv95JODD",
+            "thumbnail": "",
+            "caption": "Instruction Narrative",
+            "pdf": "assets/uploads/pdfs/BSE_Narrative_-_Instruction_-__final_copy__1787362770.pdf",
+            "pdf_label": "Instruction Narrative Document"
+        },
+        "library": {
+            "youtube_id": "https://youtu.be/5aKMpChUwyM?si=yi_2SmcUAeTLlAqH",
+            "thumbnail": "",
+            "caption": "Licensure",
+            "pdf": "assets/uploads/pdfs/NARRATIVE__BSEd__1787362820.pdf",
+            "pdf_label": "Licensure Narrative Document"
+        }
+    }
+}

@@ -1,0 +1,171 @@
+{
+    "history": {
+        "image_main": "assets/uploads/images/taiwan_pic_1779023459.jpg",
+        "image_accent": "assets/uploads/images/fa853e1a-15cf-4f4a-ae1b-b94f77e83bf2_1779019295.jpg",
+        "image_main_alt": "PUP Maragondon Campus",
+        "image_accent_alt": "PUP Campus History",
+        "badge_years": "39",
+        "paragraphs": [
+            "The establishment of the Polytechnic University of the Philippines Maragondon Campus was made possible through the vision of Dr. Nemesio E. Prudente and Mayor Teodorico C. Ramirez, who aimed to provide accessible and quality higher education to the people of Maragondon and nearby municipalities. The campus was officially established through a groundbreaking ceremony on January 29, 1987, and the buildings were formally turned over on July 6, 1987, marking the beginning of PUP-Maragondon Extension.",
+            "Since then, Polytechnic University of the Philippines Maragondon Campus has expanded its academic programs, facilities, and community services. The campus became known for producing board passers in Accountancy, Engineering, and Education, while students also excelled in academic, cultural, entrepreneurial, and sports competitions. Partnerships with local government units, private organizations, and alumni helped improve classrooms, laboratories, and other campus facilities.",
+            "Under the leadership of various campus directors, the institution strengthened its research culture, international linkages, and community extension programs. It also gained recognition from Commission on Higher Education for supporting internationalization initiatives, including participation in the Global Undergraduate Exchange Program through the Fulbright Commission. Today, PUP Maragondon continues to provide community-oriented and globally responsive education while producing competent professionals and responsible citizens."
+        ],
+        "image_main_position": "42% 44%",
+        "image_accent_position": "87% 40%",
+        "video_url": "QAgZ56UwehY"
+    },
+    "vmv": {
+        "vision": "A Leading Comprehensive Polytechnic University in Asia",
+        "mission": "Advance an inclusive, equitable, and globally relevant polytechnic education towards national development",
+        "core_values_brief": [
+            "Integrity and Accountability",
+            "Nationalism",
+            "Sense of Service",
+            "Passion for Learning and Innovation",
+            "Inclusivity",
+            "Respect for Human Rights and the Environment",
+            "Excellence",
+            "Democracy"
+        ]
+    },
+    "timeline": [
+        {
+            "year": "1987",
+            "event": "PUP Maragondon Campus established as an extension of the Polytechnic University of the Philippines system.",
+            "detail": "The groundbreaking ceremony held on January 29, 1987 formally marked the establishment of the institution. On July 6, 1987, the buildings were officially turned over to PUP Maragondon Campus (then known as PUP-Maragondon Extension), signifying the start of its operations.\n",
+            "image": "assets/uploads/images/6cbaed7c-837a-43c9-a269-6a66550ae135_1779032533.jpg",
+            "image_alt": "PUP Maragondon Campus 1987 founding",
+            "image_position": "0% 48%"
+        },
+        {
+            "year": "1990",
+            "event": "Prof. Herman Zerwit was appointed as the First Director of PUP Maragondon Extension",
+            "detail": "During his administration, the institution achieved notable milestones, including Melissa Manalo placing 12th in the CPA Board Examinations. It also launched its first outreach initiative, the Cattle Dispersal Program for the economically handicapped families of Maragondon, and released its official newsletter, The Apothegm.",
+            "image": "assets/uploads/images/10fe766d-de96-4ad7-a6e4-a5e8751f49d9_1779028902.jpg",
+            "image_alt": ""
+        },
+        {
+            "year": "2000",
+            "event": "Prof. Ronette D. Jornacion served as the 5th Director of PUP Maragondon",
+            "detail": "Foreign exchange students from Japan and South Korea visited PUP-ME for intercultural exchange, while Peace Corps volunteers collaborated with students in various outreach programs in Maragondon. The Artist’s Society was also established, while the Kaunlaran Dance Artist (KDA) showcased their talents in WOW Philippines programs. ",
+            "image": "assets/uploads/images/42d3b202-905d-45a1-af19-6f2b8552cd5c_1779032777.jpg",
+            "image_alt": "PUPMC infrastructure expansion 2005",
+            "image_position": "0% 74%"
+        },
+        {
+            "year": "2008",
+            "event": "Engr. Pacifico A. Hintay was appointed as Director ",
+            "detail": " He was able to secure a one-million-peso donation from Cavite 3rd District Congressman Hon. Crispin “Boying” Remulla, which was used to construct a new building intended for additional classrooms.",
+            "image": "assets/uploads/images/6e06e004-384d-4f13-ade6-22e5dd511ebd_1779067792.jpg",
+            "image_alt": "Engr. Pacifico A. Hintay was appointed as Director "
+        },
+        {
+            "year": "2015",
+            "event": "Appointment of Direk Denise A. Abril",
+            "detail": "The COVID-19 pandemic in 2020 prompted an unprecedented shift in how PUP Maragondon Campus delivers education. The campus responded swiftly by launching a digital transformation initiative, establishing robust online learning infrastructure and equipping faculty with the tools and training needed for remote instruction. Despite the challenges, PUPMC ensured continuity of learning and maintained academic quality, demonstrating institutional resilience and adaptability.",
+            "image": "",
+            "image_alt": "PUPMC digital transformation 2020"
+        },
+        {
+            "year": "2021",
+            "event": "Appointment of Dr. Agnes Y. Gonzaga",
+            "detail": "The AACCUP Level II Accreditation Survey in 2026 stands as one of the most significant milestones in the history of PUP Maragondon Campus. This rigorous evaluation assesses the campus across ten accreditation areas, from faculty and curriculum to research and physical facilities. Achieving Level II accreditation would affirm the campus's sustained commitment to quality, continuous improvement, and its mission of providing excellent polytechnic education to the communities it serves.",
+            "image": "",
+            "image_alt": "AACCUP Level II Accreditation Survey 2026"
+        }
+    ],
+    "org_chart_url": "assets/uploads/pdfs/OrgChart.pdf",
+    "leadership": [
+        {
+            "name": "Dr. Agnes Y. Gonzaga",
+            "title": "Campus Director",
+            "image": "assets/uploads/images/GONZAGA__AGNES_Y___3__1783577083.jpg",
+            "image_alt": "Campus Director",
+            "image_position": "64% 53%"
+        },
+        {
+            "name": "Assoc. Prof. Jimmy V. Panganiban",
+            "title": "Administrative Officer/Property Custodian",
+            "image": "assets/uploads/images/PANGANIBAN__JIMMY_V___1__1783577927.jpg",
+            "image_alt": "Administrative Officer/Property Custodian",
+            "image_position": "47% 69%"
+        },
+        {
+            "name": "Assoc. Prof. Ayreenlee E. Resus",
+            "title": "Academic Program Head",
+            "image": "assets/uploads/images/RESUS__AYREENLEE_E__1783578023.jpg",
+            "image_alt": "Academic Program Head",
+            "image_position": "25% 59%"
+        },
+        {
+            "name": "Engr. Loida T. Nuera",
+            "title": "Collecting and Disbursing Officer",
+            "image": "assets/uploads/images/NUERA__LOIDA_T___3__1783578069.jpg",
+            "image_alt": "Collecting and Disbursing Officer",
+            "image_position": "42% 52%"
+        },
+        {
+            "name": "Engr. Rico H. Balderama",
+            "title": "Head,Student Services, OJT Coordinator, Alumni & Publications Office",
+            "image": "assets/uploads/images/BALDERAMA__RICO_H___3__1783578128.jpg",
+            "image_alt": "Dean of Education",
+            "image_position": "12% 55%"
+        },
+        {
+            "name": "Dr. Eric A. Joya",
+            "title": "Registration Officer",
+            "image": "assets/uploads/images/JOYA__ERIC_1783578169.jpg",
+            "image_alt": "Registration Officer",
+            "image_position": "21% 68%"
+        },
+        {
+            "name": "Asst. Prof. Minerva C. Piedad",
+            "title": "Research, Extension, & Student Scholarship Coordinator",
+            "image": "assets/uploads/images/PIEDAD__MINERVA_C___3__1783578199.jpg",
+            "image_alt": "Research, Extension, & Student Scholarship Coordinator",
+            "image_position": "25% 50%"
+        },
+        {
+            "name": "Dtr. Carmelita M. Cauli",
+            "title": "Admission Officer/GAD Focal Person",
+            "image": "assets/uploads/images/CAULI__CARMELITA_M___3__1783578239.jpg",
+            "image_alt": "Admission Officer/GAD Focal Person",
+            "image_position": "28% 49%"
+        },
+        {
+            "name": "Inst. Sherylyn T. Trinidad",
+            "title": "Cultural Affairs Officer/TBI Coordinator/QMS Head",
+            "image": "assets/uploads/images/TRINIDAD__SHERYLYN_T___4__1783578274.jpg",
+            "image_alt": "Cultural Affairs Officer/TBI Coordinator/QMS Head",
+            "image_position": "28% 56%"
+        },
+        {
+            "name": "Inst. Mary Emilee M. Quezon",
+            "title": "Campus Records Officer/ Quality Assurance Coordinator",
+            "image": "assets/uploads/images/db9edada-521a-4d36-9166-0fe7a9b808d2.jpg",
+            "image_alt": "Campus Records Officer/ Quality Assurance Coordinator",
+            "image_position": "100% 48%"
+        },
+        {
+            "name": "Inst. Michael Angelo D. Nati",
+            "title": "Facility Management Officer/IT Coordinator",
+            "image": "assets/uploads/images/NATI__MICHAEL_ANGELO_D___2__1783578688.jpg",
+            "image_alt": "Facility Management Officer/IT Coordinator",
+            "image_position": "28% 56%"
+        },
+        {
+            "name": "Engr. Lev L. Abril",
+            "title": "Laboratory Head/BSEE Coordinator",
+            "image": "assets/uploads/images/ABRIL__LEV_L__1783578839.jpg",
+            "image_alt": "Laboratory Head/BSEE Coordinator",
+            "image_position": "16% 68%"
+        }
+    ],
+    "affiliations": [
+        {
+            "name": "",
+            "image": "assets/uploads/images/b5e402be-2f33-43f7-94df-e7fd4a044a78__1__1779134470.jpg",
+            "image_alt": ""
+        }
+    ]
+}

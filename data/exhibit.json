@@ -1,0 +1,1089 @@
+{
+    "npc_spotlight": {
+        "registration_no": "PIC-000-848-2026",
+        "valid_until": "22 January 2027",
+        "description": "The Polytechnic University of the Philippines has duly complied with the registration requirements of the Data Privacy Act of 2012, its Implementing Rules and Regulations, and all related issuances.",
+        "certificate_image": "assets/exhibit/npccor-preview.jpg",
+        "certificate_pdf": "assets/exhibit/npccor.pdf"
+    },
+    "stats": [
+        {
+            "target": 9,
+            "label": "Exhibit Documents"
+        },
+        {
+            "target": 5,
+            "label": "Programs Surveyed"
+        },
+        {
+            "target": 2026,
+            "label": "Survey Year"
+        },
+        {
+            "target": 120,
+            "label": "Faculty Members"
+        }
+    ],
+    "cards": [
+        {
+            "id": "npc-card",
+            "badge": "01",
+            "title": "NPC Certificate of Regsitration",
+            "description": "Official recognition from the National Privacy Commission confirming compliance with the Data Privacy Act of 2012.",
+            "pdf": "assets/exhibit/NPC Certificate of Registration.pdf",
+            "pdf_label": "Certificate of Authenticity"
+        },
+        {
+            "id": "charter",
+            "badge": "02",
+            "title": "Citizen's Charter",
+            "description": "A guide outlining the services offered by the university to its clients, including procedures, requirements, and processing times.",
+            "pdf": "assets/exhibit/Citizens-Charter.pdf",
+            "pdf_label": "Citizen's Charter"
+        },
+        {
+            "id": "privacy",
+            "badge": "03",
+            "title": "Data Privacy Manual",
+            "description": "The comprehensive manual establishing PUP's policies and procedures for the protection of personal data in accordance with Philippine law.",
+            "pdf": "assets/exhibit/PUP Data Privacy Manual.pdf",
+            "pdf_label": "Data Privacy Manual"
+        },
+        {
+            "id": "handbook",
+            "badge": "04",
+            "title": "PUP Student Handbook",
+            "description": "The official guide for all PUP students covering university policies, academic regulations, student rights and responsibilities.",
+            "pdf": "assets/exhibit/PUP Student Handbook.pdf",
+            "pdf_label": "PUP Student Handbook"
+        },
+        {
+            "id": "brand",
+            "badge": "05",
+            "title": "PUP Brand Guidelines",
+            "description": "Standards and specifications for the proper use of PUP's visual identity, including logos, colors, typography, and design elements.",
+            "pdf": "assets/exhibit/The PUP Branding and Style Guideline.pdf",
+            "pdf_label": "PUP Brand Guidelines"
+        },
+        {
+            "id": "devplan",
+            "badge": "06",
+            "title": "University Development Plan",
+            "description": "The strategic roadmap outlining PUP's institutional goals, development targets, and key initiatives for academic excellence.",
+            "pdf": "assets/exhibit/UDP 2024-2028 edited (1).pdf",
+            "pdf_label": "University Development Plan"
+        },
+        {
+            "id": "panunumpa",
+            "badge": "07",
+            "title": "Panunumpa ng Lingkod Bayan",
+            "description": "The oath of commitment taken by PUP faculty and staff, embodying the spirit of public service and dedication to the Filipino people.",
+            "pdf": "assets/uploads/pdfs/Lingkod_Bayan_Panunumpa_1779114135.pdf",
+            "pdf_label": "Panunumpa ng Lingkod Bayan"
+        },
+        {
+            "id": "mission",
+            "badge": "08",
+            "title": "Mission & Vision",
+            "description": "The formal statement of PUP's institutional vision, mission, and core values that guide all academic and administrative endeavors.",
+            "pdf": "assets/uploads/pdfs/Vision_and_Mission_docx_1779113723.pdf",
+            "pdf_label": "Mission & Vision"
+        },
+        {
+            "id": "logo",
+            "badge": "09",
+            "title": "PUP Logo",
+            "description": "The official PUP seal and logo guidelines, symbolizing 120 years of academic heritage, service, and Polytechnic excellence.",
+            "pdf": "assets/exhibit/PUP Logo.pdf",
+            "pdf_label": "PUP Logo"
+        },
+        {
+            "id": "logo",
+            "badge": "10",
+            "title": "Instructional Materials",
+            "description": "The oath of commitment taken by PUP faculty and staff, embodying the spirit of public service and dedication to the Filipino people.",
+            "pdf": "assets/exhibit/PUP Logo.pdf",
+            "pdf_label": "Instructional Materials",
+            "pdfs": [
+                {
+                    "label": "BSEE Instructional Materials 1st Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "CWTS10012",
+                            "file": "assets/uploads/pdfs/CWTS10013_Civic-Welfare-Training-Service-1_1779125785.pdf"
+                        },
+                        {
+                            "label": "Physical Education and Activity",
+                            "file": "assets/uploads/pdfs/DELGADO-FULL-IM-PHED-10012_FROM_CHK_1779125835.pdf"
+                        },
+                        {
+                            "label": "ENSC-20011",
+                            "file": "assets/uploads/pdfs/IM_in__ENSC-20011-COMPIUTER_AIDED_DRAFTING-NATI__ayg_1779125890.pdf"
+                        },
+                        {
+                            "label": "CHEM-03BC",
+                            "file": "assets/uploads/pdfs/IM_in_CHEM-03BC-GENERAL_CHEMISTRY-ELARDO__rpp_1779125915.pdf"
+                        },
+                        {
+                            "label": "CHEM-20024",
+                            "file": "assets/uploads/pdfs/IM_in_CHEM-20024-CHEMISTRY-FOR-ENGINEERS-ELARDO__ayg_1779125934.pdf"
+                        },
+                        {
+                            "label": "ELEN-30012",
+                            "file": "assets/uploads/pdfs/IM_in_ELEN-30012-EE-SHOP-PRACTICE-with-ELECTRICAL-CODE-BALDERMA__ayg_1779125949.pdf"
+                        },
+                        {
+                            "label": "GEED-10023",
+                            "file": "assets/uploads/pdfs/IM_in_GEED_10023-UNDERSTANDING_THE_SELF-ABRIL-CUAJUNCO-ELARDO__cea_1779125975.pdf"
+                        },
+                        {
+                            "label": "GEED-10083",
+                            "file": "assets/uploads/pdfs/IM_in_GEED-10083-SCIENCE__TECHNOLOGY_AND_SOCIETY-TAPAT-BALDERAMA__ayg_1779125986.pdf"
+                        },
+                        {
+                            "label": "GEED-10103",
+                            "file": "assets/uploads/pdfs/IM_in_GEED-10103-FILIPINOLOHIYA-MALIMBAN__cea_1779126009.pdf"
+                        },
+                        {
+                            "label": "MATH-06BC",
+                            "file": "assets/uploads/pdfs/IM_in_MATH-06BC-BASIC_CALCULUS-_TAPAT-ABRIL__ayg_1779126025.pdf"
+                        },
+                        {
+                            "label": "MATH-10053",
+                            "file": "assets/uploads/pdfs/IM_in_MATH-10053-MATH-IN-THE-MODERN-WORLD_-_ANGELES-QUEREMIT__cea_1779126039.pdf"
+                        },
+                        {
+                            "label": "MATH-10053",
+                            "file": "assets/uploads/pdfs/IM_in_MATH-10053-MATH-IN-THE-MODERN-WORLD-_ANGELES-QUEREMIT__ayg_1779126057.pdf"
+                        },
+                        {
+                            "label": "MATH-20043",
+                            "file": "assets/uploads/pdfs/IM_in_MATH-20043-CALCULUS_1-NARVAEZ-PANGANIBAN__rpp_1779126083.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSEE Instructional Materials 2nd Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "PHED-10042",
+                            "file": "assets/uploads/pdfs/FERNANDEZ_PHED_10042_Racket_Games_CHK-pdf-file_FINAL_1779126279.pdf"
+                        },
+                        {
+                            "label": "GEED-20033",
+                            "file": "assets/uploads/pdfs/GEED-20033-POLITICS_GOVERNANCE_AND_CITIZENSHIP-VERANO__rpp_1779126292.pdf"
+                        },
+                        {
+                            "label": "ELEN-30034",
+                            "file": "assets/uploads/pdfs/IM_in_ELEN-30034-ELECTRICAL_CIRCUITS-BALDERAMA__ayg_1779126305.pdf"
+                        },
+                        {
+                            "label": "ENSC-20143",
+                            "file": "assets/uploads/pdfs/IM_in_ENSC-20143-ENGINEERING_MECHANICS-PAITON__mcp_1779126319.pdf"
+                        },
+                        {
+                            "label": "GEED10013",
+                            "file": "assets/uploads/pdfs/IM_in_GEED-10013_LIFE-AND-WORKS-OF-JOSE-RIZAL-MERCADO-DEGRANO__aer_1779126333.pdf"
+                        },
+                        {
+                            "label": "GEED-20033",
+                            "file": "assets/uploads/pdfs/IM_in_GEED-20033-POLITICS_GOVERNANCE_AND_CITIZENSHIP-VERANO__rpp_1779126347.pdf"
+                        },
+                        {
+                            "label": "MATH-20023",
+                            "file": "assets/uploads/pdfs/IM_in_MATH-20023-ENGINEERING_DATA_ANALYSIS-LANSAK__cea_1779126364.pdf"
+                        },
+                        {
+                            "label": "MATH-20063",
+                            "file": "assets/uploads/pdfs/IM_in_MATH-20063-DIFFERENTIAL_EQUATION-LANSAK__rpp_1779126378.pdf"
+                        },
+                        {
+                            "label": "GEED-10073",
+                            "file": "assets/uploads/pdfs/IM_in_RESUS-GEED-10073-ART-APPRECIATION-RESUS__ayg_1779126397.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSEE Instructional Materials 3rd Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "ECEN-20074",
+                            "file": "assets/uploads/pdfs/IM in ECEN-20074-INDUSTRIAL ELECTRONICS-PINLAC.pdf"
+                        },
+                        {
+                            "label": "ELEN-30073",
+                            "file": "assets/uploads/pdfs/IM in ELEN-30073-NUMERICAL-METHOD-AND-ANALYSIS-TAPAT.pdf"
+                        },
+                        {
+                            "label": "ELEN-30083",
+                            "file": "assets/uploads/pdfs/IM in ELEN-30083-ELECTRICAL MACHINES-PALUSTRE.pdf"
+                        },
+                        {
+                            "label": "ENSC-20093",
+                            "file": "assets/uploads/pdfs/IM in ENSC-20093-ENGINEERING-ECONOMICS-TAPAT.pdf"
+                        },
+                        {
+                            "label": "GEED-10093",
+                            "file": "assets/uploads/pdfs/IM in GEED-10093-ETHICS-RESUS-ALEJANDRINO-CUAJUNCO.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSEE Instructional Materials 4th Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                },
+                {
+                    "label": "BSME Instructional Materials 1st Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "CWTS10013",
+                            "file": "assets/uploads/pdfs/CWTS10013_Civic-Welfare-Training-Service-1_1783499447.pdf"
+                        },
+                        {
+                            "label": "PHED-10012",
+                            "file": "assets/uploads/pdfs/DELGADO-FULL-IM-PHED-10012_FROM_CHK_1783499586.pdf"
+                        },
+                        {
+                            "label": "CHEM-03BC",
+                            "file": "assets/uploads/pdfs/IM_in_CHEM-03BC-GENERAL_CHEMISTRY-ELARDO__rpp_1783499635.pdf"
+                        },
+                        {
+                            "label": "CHEM-20024",
+                            "file": "assets/uploads/pdfs/IM_in_CHEM-20024-CHEMISTRY-FOR-ENGINEERS-ELARDO__ayg_1783499727.pdf"
+                        },
+                        {
+                            "label": "ENSC-20051",
+                            "file": "assets/uploads/pdfs/IM_in_ENSC-20051-ENGINEERING_DRAWING-PANGANIBAN__ayg_1783499754.pdf"
+                        },
+                        {
+                            "label": "GEED-10043",
+                            "file": "assets/uploads/pdfs/IM_in_GEED-10043_CONTEMPORARY-WORLD-PIEDADM__cea_1783499791.pdf"
+                        },
+                        {
+                            "label": "GEED-10103",
+                            "file": "assets/uploads/pdfs/IM_in_GEED-10103-FILIPINOLOHIYA-MALIMBAN__cea_1783499821.pdf"
+                        },
+                        {
+                            "label": "MATH-06BC",
+                            "file": "assets/uploads/pdfs/IM_in_MATH-06BC-BASIC_CALCULUS-_TAPAT-ABRIL__ayg_1783499936.pdf"
+                        },
+                        {
+                            "label": "MATH-10053",
+                            "file": "assets/uploads/pdfs/IM_in_MATH-10053-MATH-IN-THE-MODERN-WORLD-_ANGELES-QUEREMIT__ayg_1783500094.pdf"
+                        },
+                        {
+                            "label": "MATH-20043",
+                            "file": "assets/uploads/pdfs/IM_in_MATH-20043-CALCULUS_1-NARVAEZ-PANGANIBAN__rpp_1783500061.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSME Instructional Materials 2nd Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "PHED-10042",
+                            "file": "assets/uploads/pdfs/FERNANDEZ_PHED_10042_Racket_Games_CHK-pdf-file_FINAL_1783500291.pdf"
+                        },
+                        {
+                            "label": "CMPE-20011",
+                            "file": "assets/uploads/pdfs/IM_in_CMPE-20011-COMPUTER_FUNDAMENTALS_PROGRAMMING_BSME-CUAJUNCO__rpp_1783500330.pdf"
+                        },
+                        {
+                            "label": "ENSC-20043",
+                            "file": "assets/uploads/pdfs/IM_in_ENSC-20043_STATICS_OF_RIGID_BODIES-FLORES__ayg_1783500588.pdf"
+                        },
+                        {
+                            "label": "GEED-10133",
+                            "file": "assets/uploads/pdfs/IM_in_GEED_10133-PANITIKANG-PILIPINO-SANTOS-PIEDAD__mcp_1783500625.pdf"
+                        },
+                        {
+                            "label": "GEED-10013",
+                            "file": "assets/uploads/pdfs/IM_in_GEED-10013_LIFE-AND-WORKS-OF-JOSE-RIZAL-MERCADO-DEGRANO__aer_1783500688.pdf"
+                        },
+                        {
+                            "label": "GEED-10033",
+                            "file": "assets/uploads/pdfs/IM_in_GEED-10033_READINGS-IN-PHILIPPINE-HISTORY-BSE-MERCADO__cea_1783500714.pdf"
+                        },
+                        {
+                            "label": "MATH-20063",
+                            "file": "assets/uploads/pdfs/IM_in_MATH-20063-DIFFERENTIAL_EQUATION-LANSAK__rpp_1783500882.pdf"
+                        },
+                        {
+                            "label": "MEEN-30024",
+                            "file": "assets/uploads/pdfs/IM_in_MEEN-30024-THERMODYNAMICS-1-CRUZAT__ayg_1783500910.pdf"
+                        },
+                        {
+                            "label": "MEEN-30032",
+                            "file": "assets/uploads/pdfs/IM_in_MEEN-30032_WORKSHOP_THEORY_AND_PRACTICE-FLORES__ayg_1783500970.pdf"
+                        },
+                        {
+                            "label": "MEEN-30052",
+                            "file": "assets/uploads/pdfs/MEEN_30052_-_RAC_Instructional_Materials_from_Taguig_1783501013.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSME Instructional Materials 3rd Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "ENCS-20083",
+                            "file": "assets/uploads/pdfs/IM_in_ENCS-20083-MECHANICS_OF_DEFORMABLE_BODIES-_TAPAT__ayg_1783501417.pdf"
+                        },
+                        {
+                            "label": "GEED-10093",
+                            "file": "assets/uploads/pdfs/IM_in_GEED-10093-ETHICS-RESUS-ALEJANDRINO-CUAJUNCO__aer_1783501448.pdf"
+                        },
+                        {
+                            "label": "MEEN-30133",
+                            "file": "assets/uploads/pdfs/IM_in_MEEN-30133_MACHINE_ELEMENTS-FLORES__cea_1783501503.pdf"
+                        },
+                        {
+                            "label": "MEEN-30142",
+                            "file": "assets/uploads/pdfs/IM_in_MEEN-30142-VIBRATION_ENGINEERING-FLORES__rpp_1783501606.pdf"
+                        },
+                        {
+                            "label": "MEEN-40013",
+                            "file": "assets/uploads/pdfs/IM_in_MEEN-40013_-ME-SHOP_PRACTICE-FLORES__mcp_1783501651.pdf"
+                        },
+                        {
+                            "label": "MEEN-30112",
+                            "file": "assets/uploads/pdfs/INSTRUCTIONAL_MATERIAL_FOR_MEEN_30112_HEAT__TRANSFER_-_Taguig_1783501736.pdf"
+                        },
+                        {
+                            "label": "MEEN-30162",
+                            "file": "assets/uploads/pdfs/MEEN_30162_-_SMAW_Instructional_Materials_from_Taguig_1783501792.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSME Instructional Materials 4th Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                },
+                {
+                    "label": "BSECE Instructional Materials 1st Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "CWTS10013",
+                            "file": "assets/uploads/pdfs/CWTS10013_Civic-Welfare-Training-Service-1__1__1783502342.pdf"
+                        },
+                        {
+                            "label": "PHED-10012",
+                            "file": "assets/uploads/pdfs/DELGADO-FULL-IM-PHED-10012_FROM_CHK__1__1783502395.pdf"
+                        },
+                        {
+                            "label": "ENSC-20011",
+                            "file": "assets/uploads/pdfs/IM_in__ENSC-20011-COMPIUTER_AIDED_DRAFTING-NATI__ayg_1783502441.pdf"
+                        },
+                        {
+                            "label": "CHEM-20024",
+                            "file": "assets/uploads/pdfs/IM_in_CHEM-20024-CHEMISTRY-FOR-ENGINEERS-ELARDO__ayg__1__1783502513.pdf"
+                        },
+                        {
+                            "label": "ECEN-20012",
+                            "file": "assets/uploads/pdfs/IM_in_ECEN20012-BASIC_ELECTRONICS-1-NUERA__ayg_1783502586.pdf"
+                        },
+                        {
+                            "label": "GEED-10023",
+                            "file": "assets/uploads/pdfs/IM_in_GEED_10023-UNDERSTANDING_THE_SELF-ABRIL-CUAJUNCO-ELARDO__cea_1783502626.pdf"
+                        },
+                        {
+                            "label": "GEED-10103",
+                            "file": "assets/uploads/pdfs/IM_in_GEED-10103-FILIPINOLOHIYA-MALIMBAN__cea__1__1783502659.pdf"
+                        },
+                        {
+                            "label": "MATH-06BC",
+                            "file": "assets/uploads/pdfs/IM_in_MATH-06BC-BASIC_CALCULUS-_TAPAT-ABRIL__ayg__1__1783502748.pdf"
+                        },
+                        {
+                            "label": "MATH-10053",
+                            "file": "assets/uploads/pdfs/IM_in_MATH-10053-MATH-IN-THE-MODERN-WORLD-_ANGELES-QUEREMIT__ayg__1__1783502808.pdf"
+                        },
+                        {
+                            "label": "MATH-20023",
+                            "file": "assets/uploads/pdfs/IM_in_MATH-20023-ENGINEERING_DATA_ANALYSIS-LANSAK__cea_1783502863.pdf"
+                        },
+                        {
+                            "label": "MATH-20043",
+                            "file": "assets/uploads/pdfs/IM_in_MATH-20043-CALCULUS_1-NARVAEZ-PANGANIBAN__rpp__1__1783502896.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSECE Instructional Materials 2nd Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "PHED-10042",
+                            "file": "assets/uploads/pdfs/FERNANDEZ_PHED_10042_Racket_Games_CHK-pdf-file_FINAL__1__1783503430.pdf"
+                        },
+                        {
+                            "label": "GEED-20033",
+                            "file": "assets/uploads/pdfs/GEED-20033-POLITICS_GOVERNANCE_AND_CITIZENSHIP-VERANO__rpp_1783503696.pdf"
+                        },
+                        {
+                            "label": "CMPE-20022",
+                            "file": "assets/uploads/pdfs/IM_in_CMPE-20022-COMPUTER-PROGRAMMING-CUAJUNCO__ayg_1783505664.pdf"
+                        },
+                        {
+                            "label": "GEED-10013",
+                            "file": "assets/uploads/pdfs/IM_in_GEED-10013_LIFE-AND-WORKS-OF-JOSE-RIZAL-MERCADO-DEGRANO__aer__1__1783505767.pdf"
+                        },
+                        {
+                            "label": "GEED-10073",
+                            "file": "assets/uploads/pdfs/IM_in_GEED-10073-ART-APPRECIATION-RESUS__ayg_1783505840.pdf"
+                        },
+                        {
+                            "label": "GEED-10093",
+                            "file": "assets/uploads/pdfs/IM_in_GEED-10093-ETHICS-RESUS-ALEJANDRINO-CUAJUNCO__aer__1__1783505900.pdf"
+                        },
+                        {
+                            "label": "MATH-20063",
+                            "file": "assets/uploads/pdfs/IM_in_MATH-20063-DIFFERENTIAL_EQUATION-LANSAK__rpp__1__1783505947.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSECE Instructional Materials 3rd Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "ECEN-30064",
+                            "file": "assets/uploads/pdfs/IM_in_ECEN-30064-DIGITAL_ELECTRONICS_1_LOGIC_CIRCUITS_AND_SWITCHING_THEORY-PAITON__rpp_1783506229.pdf"
+                        },
+                        {
+                            "label": "ECEN-30104",
+                            "file": "assets/uploads/pdfs/IM_in_ECEN-30104-ELECTROMAGNETICS-PINLAC__cea_1783506286.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSECE Instructional Materials 4th Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                },
+                {
+                    "label": "BSECE Instructional Materials 1st Yr 2nd Semester",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                },
+                {
+                    "label": "BSECE Instructional Materials 2nd Yr 2nd Semester",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                },
+                {
+                    "label": "BSECE Instructional Materials 3rd Yr 2nd Semester",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                },
+                {
+                    "label": "BSECE Instructional Materials 4th Yr 2nd Semester",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "logo",
+            "badge": "11",
+            "title": "Syllabus",
+            "description": "The oath of commitment taken by PUP faculty and staff, embodying the spirit of public service and dedication to the Filipino people.",
+            "pdf": "assets/exhibit/PUP Logo.pdf",
+            "pdf_label": "Syllabus",
+            "pdfs": [
+                {
+                    "label": "BSEE Syllabus 1st Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "CHEM 015",
+                            "file": "assets/uploads/pdfs/CHEM 015 Chemistry for Engineers.pdf"
+                        },
+                        {
+                            "label": "ELEN 101",
+                            "file": "assets/uploads/pdfs/ELEN 101 EE SHOP AND PRACTICES.pdf"
+                        },
+                        {
+                            "label": "ENSC 014",
+                            "file": "assets/uploads/pdfs/ENSC014 COMPUTER AIDED DRAFTING.pdf"
+                        },
+                        {
+                            "label": "GEED 001",
+                            "file": "assets/uploads/pdfs/GEED 001 UNDERSTANDING THE SELF.pdf"
+                        },
+                        {
+                            "label": "GEED 018",
+                            "file": "assets/uploads/pdfs/GEED 018 Gender and Society.pdf"
+                        },
+                        {
+                            "label": "MATH 101",
+                            "file": "assets/uploads/pdfs/MATH 101 Calculus 1.pdf"
+                        },
+                        {
+                            "label": "NSTP 001",
+                            "file": "assets/uploads/pdfs/NSTP 001 National Service Training Program 1.pdf"
+                        },
+                        {
+                            "label": "PATHFIT 1",
+                            "file": "assets/uploads/pdfs/PATHFIT 1 Physical Activity Towards Health and Fitness 1.pdf"
+                        },
+                        {
+                            "label": "GEED 004",
+                            "file": "assets/uploads/pdfs/SYLLABUS-MATH-IN-THE-MODER-WORLD-2022.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSEE Syllabus 2nd Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "MATH 209",
+                            "file": "assets/uploads/pdfs/DIFFERENTIAL_EQUATIONS_1779129097.pdf"
+                        },
+                        {
+                            "label": "ELEN 201",
+                            "file": "assets/uploads/pdfs/ELECTRICAL_CIRCUITS_1779129132.pdf"
+                        },
+                        {
+                            "label": "STAT 012",
+                            "file": "assets/uploads/pdfs/ENGINEERING_DATA_AND_ANALYSIS_1779129151.pdf"
+                        },
+                        {
+                            "label": "ENSC 018 ",
+                            "file": "assets/uploads/pdfs/ENGINEERING_MECHANICS_1779129194.pdf"
+                        },
+                        {
+                            "label": "GEED 020",
+                            "file": "assets/uploads/pdfs/GEED_020-_POLITICS__GOVERNANCE_AND_CITIZENSHIP_1779129213.pdf"
+                        },
+                        {
+                            "label": "GEED 008",
+                            "file": "assets/uploads/pdfs/GEED008_ETHICS_1779129223.pdf"
+                        },
+                        {
+                            "label": "ELEN 202 ",
+                            "file": "assets/uploads/pdfs/MECHATRONICS_1779129235.pdf"
+                        },
+                        {
+                            "label": "MEEN001",
+                            "file": "assets/uploads/pdfs/MEEN001_BASIC_THERMODYNAMICS_1779129261.pdf"
+                        },
+                        {
+                            "label": "PHED 10012 ",
+                            "file": "assets/uploads/pdfs/PE3_1779129279.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSEE Syllabus 3rd Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "ELEN 303",
+                            "file": "assets/uploads/pdfs/ELECTRICAL_APPARATUS_AND_DEVICES_1779129440.pdf"
+                        },
+                        {
+                            "label": "ELEN 302",
+                            "file": "assets/uploads/pdfs/ELECTRICAL_MACHINES_1_1779129455.pdf"
+                        },
+                        {
+                            "label": "ECEN 014",
+                            "file": "assets/uploads/pdfs/FUNDAMENTALS_OF_ELECTRONIC_COMMUNICATIONS_1779129471.pdf"
+                        },
+                        {
+                            "label": "GEED 006",
+                            "file": "assets/uploads/pdfs/GEED_006_ART_APPRECIATION_1779129490.pdf"
+                        },
+                        {
+                            "label": "GEED 037",
+                            "file": "assets/uploads/pdfs/GEED_037_LIFE_AND_WORKS_OF_JOSE_RIZAL_1779129500.pdf"
+                        },
+                        {
+                            "label": "ECEN 013",
+                            "file": "assets/uploads/pdfs/INDUSTRIAL_ELECTRONICS_1779129512.pdf"
+                        },
+                        {
+                            "label": "ECEN 30064 ",
+                            "file": "assets/uploads/pdfs/Logic_Circuits_and_Witching_Theory_1779129530.pdf"
+                        },
+                        {
+                            "label": "ELEN 301",
+                            "file": "assets/uploads/pdfs/NUMERICAL_METHODS_AND_ANALYSIS_1779129548.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSEE Syllabus 4th Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "ELEC EE-E1  ",
+                            "file": "assets/uploads/pdfs/S ELECTRICAL ENGINEERING ELECTIVE 1.pdf"
+                        },
+                        {
+                            "label": "ELEC EE- E2",
+                            "file": "assets/uploads/pdfs/S Electrical Engineering Elective 2.pdf"
+                        },
+                        {
+                            "label": " ELEN 401 ",
+                            "file": "assets/uploads/pdfs/S ELECTRICAL SYSTEM AND ILLUMINCATION DESIGN.pdf"
+                        },
+                        {
+                            "label": "ELEN 30131",
+                            "file": "assets/uploads/pdfs/S ELEN 30131 Electrical Standards and Practices-.pdf"
+                        },
+                        {
+                            "label": "ELEN  408",
+                            "file": "assets/uploads/pdfs/S Instrumentation-and-Control.pdf"
+                        },
+                        {
+                            "label": "ELEN  411",
+                            "file": "assets/uploads/pdfs/S Management-of-Engineering-Projects.pdf"
+                        },
+                        {
+                            "label": "ENSC 028",
+                            "file": "assets/uploads/pdfs/S MATERIAL SCIENCE AND ENGINEERING.pdf"
+                        },
+                        {
+                            "label": "ELEN 402  ",
+                            "file": "assets/uploads/pdfs/S RESEARCH METHODS.pdf"
+                        },
+                        {
+                            "label": "ENSC 029 ",
+                            "file": "assets/uploads/pdfs/S TECHNOPRENEURSHIP 101.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSME Syllabus 1st Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "CHEM 015",
+                            "file": "assets/uploads/pdfs/CHEM_015_Syllabus-ME_1783510733.pdf"
+                        },
+                        {
+                            "label": "MEEN 101",
+                            "file": "assets/uploads/pdfs/MEEN_101_-_Mechanical_Engineering_Orientation_1783510822.pdf"
+                        },
+                        {
+                            "label": "GEED 004",
+                            "file": "assets/uploads/pdfs/OBE_-_GEED_004_Mathematics_in_the_Modern_World_for_ME_1__1st_Sem_AY_2425__Pinlac_040825__1783510902.pdf"
+                        },
+                        {
+                            "label": "ENSC 111",
+                            "file": "assets/uploads/pdfs/Syllabus-ENSC_111-Engineering_drawing_-_BSME_1_1783510958.pdf"
+                        },
+                        {
+                            "label": "MATH 101",
+                            "file": "assets/uploads/pdfs/Syllabus-MATH101_Calculus_I_-_BSME_1_1783511225.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSME Syllabus 2nd Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "MEEN 201",
+                            "file": "assets/uploads/pdfs/MEEN_201_Thermodynamics_1_1783511188.pdf"
+                        },
+                        {
+                            "label": "MEEN 203",
+                            "file": "assets/uploads/pdfs/MEEN_203_-_Auto_Engine_Rebuilding_1_2_1783511255.pdf"
+                        },
+                        {
+                            "label": "MEEN 202",
+                            "file": "assets/uploads/pdfs/MEEN-202_Workshop_Theory_and_Practice_1783511279.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSME Syllabus 3rd Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "MEEN 351",
+                            "file": "assets/uploads/pdfs/ELEC_ME-E1-MEEN_351-Mechanical_Engineering_Elective_1_1783511554.pdf"
+                        },
+                        {
+                            "label": "MEEN 305",
+                            "file": "assets/uploads/pdfs/MEEN_305_-_Vibration_Engineering_1783511538.pdf"
+                        },
+                        {
+                            "label": "MEEN 306",
+                            "file": "assets/uploads/pdfs/MEEN_306_-_Computer_Applications_for_ME_1783511605.pdf"
+                        },
+                        {
+                            "label": "MEEN 301",
+                            "file": "assets/uploads/pdfs/MEEN-301_DC_and_AC_Machineries_1783511620.pdf"
+                        },
+                        {
+                            "label": "MEEN 302",
+                            "file": "assets/uploads/pdfs/MEEN-302_HEAT_TRANSFER_1783511634.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSME Syllabus 4th Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "ENSC 20103",
+                            "file": "assets/uploads/pdfs/ENSC_20103_-_Technopreneurship_101_1783511749.pdf"
+                        },
+                        {
+                            "label": "MEEN 30274",
+                            "file": "assets/uploads/pdfs/MEEN_30274_-_Airconditioning_and_Ventilation_1783511790.pdf"
+                        },
+                        {
+                            "label": "MEEN 30291",
+                            "file": "assets/uploads/pdfs/MEEN_30291_Control_Engineering_Laboratory_1783511807.pdf"
+                        },
+                        {
+                            "label": "MEEN 30322",
+                            "file": "assets/uploads/pdfs/MEEN_30322_-_Mechanical_Engineering_Lab_2_1783511828.pdf"
+                        },
+                        {
+                            "label": "MEEN 30282",
+                            "file": "assets/uploads/pdfs/MEEN-30282_CONTROL_ENGINEERING_1783511843.pdf"
+                        },
+                        {
+                            "label": "MEEN 40053",
+                            "file": "assets/uploads/pdfs/MEEN-40053_SOLAR_AND_WIND_ENERGY_UTILIZATION_1783511855.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSECE Syllabus 1st Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "GEED 004",
+                            "file": "assets/uploads/pdfs/GEED_004_Mathematics_in_the_Modern_World_1783513444.pdf"
+                        },
+                        {
+                            "label": "STAT 012",
+                            "file": "assets/uploads/pdfs/OBE_-_STAT_012_Engineering_Data_Analysis_for_ECE_1__1st_Sem_AY_2425__Pinlac_040825__1783513503.pdf"
+                        },
+                        {
+                            "label": "MATH 003",
+                            "file": "assets/uploads/pdfs/MATH003_Basic_Calculus_1783513551.pdf"
+                        },
+                        {
+                            "label": "MATH 101",
+                            "file": "assets/uploads/pdfs/MATH101_Calculus_I_1783513571.pdf"
+                        },
+                        {
+                            "label": "CWTS 1",
+                            "file": "assets/uploads/pdfs/CWTS_1_SYLLABUS_1783514313.pdf"
+                        },
+                        {
+                            "label": "PATHFIT 1",
+                            "file": "assets/uploads/pdfs/PATHFIT_1_SYLLABUS_1783514376.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSECE Syllabus 2nd Yr 1st semester",
+                    "children": [
+                        {
+                            "label": "ECEN 201",
+                            "file": "assets/uploads/pdfs/ECEN_201_Electronics_1_Electronic_Devices_and_Circuits_Theory_1st_sem_2024-2025_Revised_1783513648.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSECE Syllabus 3rd Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "ECEN 306",
+                            "file": "assets/uploads/pdfs/ECEN_306_Methods_of_Research__1st_sem_2024-2025_BSECE_3_Revised_1783513806.pdf"
+                        },
+                        {
+                            "label": "ECEN 30124",
+                            "file": "assets/uploads/pdfs/ECEN_30124_Communications_4-_Transmission_Media_and_Antenna_System___Design_1st_sem_2024-25_Revised_1783513838.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSECE Syllabus 4th Yr 1st Semester",
+                    "children": [
+                        {
+                            "label": "ECEN 306",
+                            "file": "assets/uploads/pdfs/ECEN_306_Methods_of_Research__1st_sem_2024-2025_BSECE_4_Revised_1783513925.pdf"
+                        },
+                        {
+                            "label": "ECEN 30231",
+                            "file": "assets/uploads/pdfs/ECEN_30231_Design_1_-_Capstone_Project_1_1st_sem_2024-2025_Revised_1783513946.pdf"
+                        },
+                        {
+                            "label": "ECEN 40084",
+                            "file": "assets/uploads/pdfs/ECEN_40084_Advanced_Power_Supply_System_Revised_1st_sem_2024-2025_Revised_1783513983.pdf"
+                        },
+                        {
+                            "label": "ENSC 20093",
+                            "file": "assets/uploads/pdfs/OBE_-_ENSC_20093_Engg_Econ__BSECE_4__1st_Sem_AY_2425__040825_Pinlac__1783513993.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSECE Syllabus 1st Yr 2nd Semester",
+                    "children": [
+                        {
+                            "label": "PHYS 013",
+                            "file": "assets/uploads/pdfs/OBE_-_PHYS_013_Physics_for_Engineers__ECE_1__2nd_Sem_AY_2425__UPDATED_040825__1783515024.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSECE Syllabus 2nd Yr 2nd Semester",
+                    "children": [
+                        {
+                            "label": "ECEN 205",
+                            "file": "assets/uploads/pdfs/ECEN_205_Digital_Electronics_1_Logic_Circuits_and_Switching_Theory_2nd_sem_2024-2025_Revised_1783515099.pdf"
+                        },
+                        {
+                            "label": "ECEN 204",
+                            "file": "assets/uploads/pdfs/OBE_-_ECEN_204_Electronics_2_-_Electronics_Circuits_Analysis_and_Design__ECE_2__2nd_Sem_AY_2425__UPDATED_040825__1783515110.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSECE Syllabus 3rd Yr 2nd Semester",
+                    "children": [
+                        {
+                            "label": "ECEN 307",
+                            "file": "assets/uploads/pdfs/ECEN_307_Design_1_-_Capstone_Project_1_2nd_sem_2024-2025_Revised_1783515187.pdf"
+                        },
+                        {
+                            "label": "ECEN 309",
+                            "file": "assets/uploads/pdfs/ECEN_309_Digital_Electronics_2-_Microprocessor__Microcontroller_Systems_and_Design_2nd_Sem_2024-2025_Revised_1783515199.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSECE Syllabus 4th Yr 2nd Semester",
+                    "children": [
+                        {
+                            "label": "ECEN 30221",
+                            "file": "assets/uploads/pdfs/ECEN_30221_Seminars-Colloquium_2nd_Sem_2024-25_Revised__1783515304.pdf"
+                        },
+                        {
+                            "label": "ECEN 30231",
+                            "file": "assets/uploads/pdfs/ECEN_30231_Design_2_-_Capstone_Project_2_2nd_Sem_2024-25_Revised_1783515314.pdf"
+                        },
+                        {
+                            "label": "ECEN 30243",
+                            "file": "assets/uploads/pdfs/ECEN_30243_Emerging_Technologies_2nd_Sem_2024-2025_Revised_1783515323.pdf"
+                        },
+                        {
+                            "label": "ECEN 20033",
+                            "file": "assets/uploads/pdfs/OBE_-_ECEN_20033_Technopreneurship_101__ECE_4__2nd_Sem_AY_2425__UPDATED_040825__1783515331.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSEE Syllabus 1st Yr 2nd Semester",
+                    "children": [
+                        {
+                            "label": "PATHFIT 2",
+                            "file": "assets/uploads/pdfs/PATHFIT_2_SYLLABUS_-_BSEE_1-1__1__1783515672.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSEE Syllabus 2nd Yr 2nd Semester",
+                    "children": [
+                        {
+                            "label": "ELEN 203",
+                            "file": "assets/uploads/pdfs/ELEN203_Engineering_Mathematics_for_EE_1783515745.pdf"
+                        },
+                        {
+                            "label": "ECEN 012",
+                            "file": "assets/uploads/pdfs/OBE_-_ECEN_012_Electronic_Circuits__BSEE_2__2nd_Sem_AY_2425__Pinlac_040825__1783515757.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSEE Syllabus 3rd Yr 2nd Semester",
+                    "children": [
+                        {
+                            "label": "STS EE ",
+                            "file": "assets/uploads/pdfs/BSEE_SYLLABUS_-_SCIENCE__TECHNOLOGY__AND_SOCIETY_1783515922.pdf"
+                        },
+                        {
+                            "label": "ELEN 306",
+                            "file": "assets/uploads/pdfs/ELEN_306_Feedback_Control_System_1783515982.pdf"
+                        },
+                        {
+                            "label": "ELEN 304",
+                            "file": "assets/uploads/pdfs/ELEN304_EE_Standards_and_Practices_1783516003.pdf"
+                        },
+                        {
+                            "label": "ELEN 305",
+                            "file": "assets/uploads/pdfs/ELEN305_Electrical_Machines_2_1783516019.pdf"
+                        },
+                        {
+                            "label": "ELEN 307",
+                            "file": "assets/uploads/pdfs/ELEN307_Integrative_Course_1_1783516037.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSEE Syllabus 4th Yr 2nd Semester",
+                    "children": [
+                        {
+                            "label": "EE ELEC2",
+                            "file": "assets/uploads/pdfs/EE-ELEC2_ELECTIVE_2_1783516135.pdf"
+                        },
+                        {
+                            "label": "ELEN 407",
+                            "file": "assets/uploads/pdfs/ELEN_407_Distribution_System_and_Substation_Design__1783516161.pdf"
+                        },
+                        {
+                            "label": "ELEN 411",
+                            "file": "assets/uploads/pdfs/ELEN_411_Management_of_Engineering_Projects_1783516176.pdf"
+                        },
+                        {
+                            "label": "ELEN 404",
+                            "file": "assets/uploads/pdfs/ELEN404_Integrative_Course_3_1783516192.pdf"
+                        },
+                        {
+                            "label": "ELEN 406",
+                            "file": "assets/uploads/pdfs/ELEN406_Fundamentals_of_Power_Plant_Engineering_Design_1783516208.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSME Syllabus 1st Yr 2nd Semester",
+                    "children": [
+                        {
+                            "label": "PHYSICS ME",
+                            "file": "assets/uploads/pdfs/Syllabus-Physics-ME_1783516767.pdf"
+                        },
+                        {
+                            "label": "CAD",
+                            "file": "assets/uploads/pdfs/Computer-Aided_Drafting-Syllabus-2nd-Sem-2024-2025_1783516973.pdf"
+                        },
+                        {
+                            "label": "MATH 103",
+                            "file": "assets/uploads/pdfs/Syllabus-MATH103_Calculus_2_-_BSME_1_1783517012.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSME Syllabus 2nd Yr 2nd Semester",
+                    "children": [
+                        {
+                            "label": "MEEN 204",
+                            "file": "assets/uploads/pdfs/MEEN_204_Thermodynamics_2_1783517088.pdf"
+                        },
+                        {
+                            "label": "MEEN 205",
+                            "file": "assets/uploads/pdfs/MEEN_205_MACHINE_SHOP_THEORY__1__1783517106.pdf"
+                        },
+                        {
+                            "label": "MEEN 207",
+                            "file": "assets/uploads/pdfs/MEEN_207_-_Refrigeration_and_Airconditioning_Servicing_1_2_1783517125.pdf"
+                        },
+                        {
+                            "label": "ECEN 016",
+                            "file": "assets/uploads/pdfs/OBE_-_ECEN_016_Basic_Electronics__BSME_2__2nd_Sem_AY_2425__Pinlac_040825__1783517139.pdf"
+                        },
+                        {
+                            "label": "STAT 012",
+                            "file": "assets/uploads/pdfs/STAT_012_Syllabus-ME_1783517154.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSME Syllabus 3rd Yr 2nd Semester",
+                    "children": [
+                        {
+                            "label": "ELEC ME-E2",
+                            "file": "assets/uploads/pdfs/ELEC_ME-E2_SOLAR_AND_WIND_ENERGY_UTILIZATION_1783517266.pdf"
+                        },
+                        {
+                            "label": "MEEN 307",
+                            "file": "assets/uploads/pdfs/MEEN_307_-_Methods_of_Research_for_ME_1783517302.pdf"
+                        },
+                        {
+                            "label": "MEEN 309",
+                            "file": "assets/uploads/pdfs/MEEN_309_FLUID_MACHINERIES_1783517336.pdf"
+                        },
+                        {
+                            "label": "MEEN 310",
+                            "file": "assets/uploads/pdfs/MEEN_310_-_Combustion_Engineering_1783517359.pdf"
+                        },
+                        {
+                            "label": "MEEN 314",
+                            "file": "assets/uploads/pdfs/MEEN_314_Shield_Metal_Arc_Welding_1783517381.pdf"
+                        },
+                        {
+                            "label": "MEEN 312",
+                            "file": "assets/uploads/pdfs/MEEN-312_Mechanical_Engineering_Laboratory_1_1783517396.pdf"
+                        },
+                        {
+                            "label": "MEEN 321",
+                            "file": "assets/uploads/pdfs/REMA_321_-_Railway_Engineering_1783517414.pdf"
+                        },
+                        {
+                            "label": "AUTODESK INVENTORS",
+                            "file": "assets/uploads/pdfs/Autodesk_Inventors-Syllabus-2nd-Sem-2024-2025_1783517438.pdf"
+                        }
+                    ]
+                },
+                {
+                    "label": "BSME Syllabus 4th Yr 2nd Semester",
+                    "children": [
+                        {
+                            "label": "MEEN 30334",
+                            "file": "assets/uploads/pdfs/MEEN_30334_Industrial_Plant_Engineering_1783517538.pdf"
+                        },
+                        {
+                            "label": "MEEN 30372",
+                            "file": "assets/uploads/pdfs/MEEN_30372_-_Manufacturing_and_Industrial_Process_1783517550.pdf"
+                        },
+                        {
+                            "label": "MEEN 30382",
+                            "file": "assets/uploads/pdfs/MEEN_30382_-_Mechanical_Engineering_Laboratory_3_1783517565.pdf"
+                        },
+                        {
+                            "label": "MEEN 30404",
+                            "file": "assets/uploads/pdfs/MEEN_30404_-_ME_Integrative_Course_1783517577.pdf"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "logo",
+            "badge": "12",
+            "title": "Faculty Manual",
+            "description": "The oath of commitment taken by PUP faculty and staff, embodying the spirit of public service and dedication to the Filipino people.",
+            "pdf": "assets/exhibit/PUP Logo.pdf",
+            "pdf_label": "Faculty Manual"
+        }
+    ]
+}

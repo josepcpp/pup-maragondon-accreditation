@@ -1,0 +1,309 @@
+{
+    "hero": {
+        "eyebrow": "PUP Maragondon — Program Under Survey",
+        "title_line1": "Bachelor of Science",
+        "title_accent": "Electronics",
+        "title_line2": "Engineering",
+        "subtitle": "BSECE · College of Engineering",
+        "description": "A forward-looking, industry-aligned engineering program that produces globally competent electronics and communications engineers equipped with the knowledge, skills, and values to innovate for the digital advancement of Philippine industry.",
+        "stats": [
+            {
+                "target": "4",
+                "label": "Years Program"
+            },
+            {
+                "target": "206",
+                "label": "Active Students"
+            },
+            {
+                "target": "8",
+                "label": "Faculty Members"
+            },
+            {
+                "target": "89.13",
+                "label": "% Board Pass Rate"
+            }
+        ]
+    },
+    "description": {
+        "paragraphs": [
+            "The Bachelor of Science in Electronics Engineering (BSECE) is a four-year engineering program that prepares students for professional practice in the areas of electronics, telecommunications, information and communications technology, embedded systems, automation, instrumentation, robotics, microelectronics, and signal processing. The program develops competencies in the design, analysis, development, testing, installation, and maintenance of electronic systems and communication networks.",
+            "The program is offered in accordance with CHED Memorandum Order (CMO) No. 101, series of 2017 entitled “Policies, Standards and Guidelines for the Bachelor of Science in Electronics Engineering (BSECE) Program,” effective Academic Year 2018–2019. The curriculum adopts Outcomes-Based Education (OBE) and typology-based quality assurance systems prescribed under CHED policies.",
+            "The curriculum covers courses in electronic circuits, communications systems, computer programming, microprocessors, digital systems, instrumentation and control, signal processing, data communications, industrial electronics, and emerging technologies. Students are also trained through laboratory activities, industry immersion, research, and capstone projects to develop innovation and problem-solving skills.",
+            "Graduates of the program are eligible to take the Electronics Engineer Licensure Examination and Electronics Technician Licensure Examination administered by the PRC. Employment opportunities include electronics engineer, telecommunications engineer, systems engineer, network engineer, automation specialist, instrumentation engineer, broadcast engineer, semiconductor engineer, ICT specialist, and research and development practitioner in various industries locally and internationally."
+        ],
+        "details": [
+            {
+                "label": "Degree",
+                "value": "Bachelor of Science in Electronics Engineering"
+            },
+            {
+                "label": "Duration",
+                "value": "4 Years (8 Semesters)"
+            },
+            {
+                "label": "Total Units",
+                "value": "206 Academic Units"
+            },
+            {
+                "label": "Accreditation",
+                "value": "AACCUP Level II (Under Survey)"
+            },
+            {
+                "label": "Licensure Exam",
+                "value": "Electronics Engineer Licensure Exam (ECLE)"
+            },
+            {
+                "label": "College",
+                "value": ""
+            },
+            {
+                "label": "Campus",
+                "value": "PUP Maragondon, Cavite"
+            }
+        ]
+    },
+    "objectives": {
+        "intro": "The BSECE program is guided by defined Program Educational Objectives (PEOs) and Student Outcomes (SOs) aligned with ABET and CHED standards.",
+        "peos": [
+            {
+                "code": "PEO1",
+                "text": "Practice as competent and ethical Electronics Engineers, contributing to the digital and communications advancement of Philippine industry."
+            },
+            {
+                "code": "PEO2",
+                "text": "Demonstrate leadership in electronics and communications environments, applying ECE principles to solve complex real-world problems."
+            },
+            {
+                "code": "PEO3",
+                "text": "Pursue lifelong learning through continuing education, research, and participation in professional engineering organizations."
+            },
+            {
+                "code": "PEO4",
+                "text": "Engage in research, innovation, and entrepreneurship to advance electronics engineering and contribute to national development."
+            }
+        ],
+        "sos": [
+            {
+                "code": "SO-a",
+                "text": "Apply knowledge of mathematics, science, and engineering fundamentals to electronics and communications problems."
+            },
+            {
+                "code": "SO-b",
+                "text": "Design and conduct experiments, analyze and interpret data in electronic systems and circuits."
+            },
+            {
+                "code": "SO-c",
+                "text": "Design electronic systems, components, or processes to meet desired specifications within realistic constraints."
+            },
+            {
+                "code": "SO-d",
+                "text": "Function effectively on multidisciplinary teams and communicate technical information professionally."
+            },
+            {
+                "code": "SO-e",
+                "text": "Understand professional and ethical responsibility, and the societal impact of electronics engineering."
+            },
+            {
+                "code": "SO-f",
+                "text": "Recognize the need for lifelong learning and engage in continuous professional development."
+            }
+        ]
+    },
+    "chair": {
+        "image": "",
+        "image_alt": "Program Chair",
+        "name": "",
+        "title": "PROGRAM CHAIR",
+        "paragraphs": [
+            "Good day, students.\n\nAs part of our continuous pursuit of academic excellence and program development, we encourage everyone to actively participate in all academic and institutional activities. Your engagement plays a vital role in strengthening the quality of education and ensuring that our program meets the highest standards.\n\nLet us all remain committed to discipline, responsibility, and collaboration as we work together toward achieving our shared goals. Your dedication and professionalism contribute greatly to the success of our program.\n\nThank you for your continued support and cooperation.\n\n- Engr. Geoffrey T. Salvador"
+        ],
+        "image_position": "50% 20%",
+        "video_url": ""
+    },
+    "avp": {
+        "youtube_id": "",
+        "caption": "BSECE Audio-Visual Presentation · PUP Maragondon Campus · AY 2025-2026"
+    },
+    "gallery": [
+        {
+            "image": "assets/uploads/images/c408ef11-d19d-4e8b-9d08-ea0dbf13e317_1779076549.jpg",
+            "alt": "Electronics Lab",
+            "label": "Electronics and Communications Lab"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=400&q=80",
+            "alt": "Digital Systems",
+            "label": "Digital Systems Laboratory"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=400&q=80",
+            "alt": "Students",
+            "label": "Student Project Presentations"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=300&q=80",
+            "alt": "Campus",
+            "label": "Campus Life"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=300&q=80",
+            "alt": "Capstone Projects",
+            "label": "Capstone Engineering Projects"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1562774053-701939374585?w=600&q=80",
+            "alt": "PUP Campus",
+            "label": "PUP Maragondon Campus"
+        }
+    ],
+    "alumni": [
+        {
+            "name": "Engr. Emanuel S. Gabriel",
+            "role": "Logistics Excellence Manager — Nutri-Asia Inc.",
+            "batch": "Batch 2008 - 2013",
+            "quote": "The BSECE program's strong emphasis on communications systems prepared me perfectly for my career in the telecom industry.",
+            "photo": "",
+            "photo_alt": "Alumni",
+            "video_url": "https://youtu.be/jTWzIn9PopE?si=u8h6OvLCxRgvOVWC",
+            "video_title": "Alumni Testimonial - Engr. Gabriel"
+        },
+        {
+            "name": "Engr. Mark Janzell Ril",
+            "role": "Test Product Engineering Manager — Analog Devices Incorporated",
+            "batch": "Batch 2010",
+            "quote": "From microprocessor labs to real embedded systems work — PUP BSECE gave me exactly the skills the industry demands.",
+            "photo": "",
+            "photo_alt": "Alumni",
+            "video_url": "https://youtu.be/BK--fXZOiGs?si=tC474PqISys2e0KA",
+            "video_title": "Alumni Testimonial - Engr. Ril"
+        },
+        {
+            "name": "Engr. Emerson T. Salvador",
+            "role": "Former IT Manager — Smart Communication Inc.",
+            "batch": "Batch 1993",
+            "quote": "PUP Maragondon shaped me into a confident engineer. The practical lab training and dedicated professors made all the difference.",
+            "photo": "",
+            "photo_alt": "Alumni",
+            "video_url": "https://youtu.be/JTOG1m03W0A?si=J9CyO3P3SkqQbICq",
+            "video_title": "Alumni Testimonial - Engr. Salvador"
+        }
+    ],
+    "faculty": [
+        {
+            "name": "Engr. Geoffrey T. Salvador",
+            "title": "Program Coordinator",
+            "specializations": [
+                "Digital Electronics",
+                "Signal Processing"
+            ]
+        },
+        {
+            "name": "Engr. Loida T. Nuera",
+            "title": "Engineer",
+            "specializations": [
+                ""
+            ],
+            "photo": "assets/uploads/images/d3249372-5af3-4eef-9e80-010ff72bd2ec_1779065729.jpg",
+            "photo_position": "51% 38%"
+        },
+        {
+            "name": "Engr. Raymond A. Paiton",
+            "title": "Assistant Professor I",
+            "specializations": [
+                "Microprocessors",
+                "Embedded Systems"
+            ]
+        },
+        {
+            "name": "Engr. Joshua D. Pitong",
+            "title": "Instructor II",
+            "specializations": [
+                "Electronic Circuits",
+                "PCB Design"
+            ]
+        },
+        {
+            "name": "Dr. Francisco B. Malit ",
+            "title": "",
+            "specializations": [
+                "Wireless Communications",
+                "IoT"
+            ]
+        }
+    ],
+    "narratives": {
+        "extension": {
+            "youtube_id": "https://youtu.be/6PknSCPfGvI?si=UXqhai1omoI8z5er",
+            "thumbnail": "",
+            "caption": "Extension Program Narrative",
+            "pdf": "assets/uploads/pdfs/NARRATIVES-_EXTENSION-COMMUNITY_SERVICE_1783426973.pdf",
+            "pdf_label": "Extension Narrative Document",
+            "pdfs": [
+                {
+                    "label": "EVIDENCES",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        "faculty_development": {
+            "youtube_id": "https://youtu.be/Tm8R_XAkzMs",
+            "thumbnail": "",
+            "caption": "Faculty Development Narrative",
+            "pdf": "assets/uploads/pdfs/BSECE_Narrative_Faculty_Dev_1783426945.pdf",
+            "pdf_label": "Faculty Development Narrative Document",
+            "pdfs": [
+                {
+                    "label": "EVIDENCES",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        "instruction": {
+            "youtube_id": "https://youtu.be/jhQbDo2_8w8?si=JRERQ74cpLBED36U",
+            "thumbnail": "",
+            "caption": "Instruction Narrative",
+            "pdf": "assets/uploads/pdfs/Narrative_-_Instruction_BSECE_2026_1783426892.pdf",
+            "pdf_label": "Instruction Narrative Document",
+            "pdfs": [
+                {
+                    "label": "EVIDENCES",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        "library": {
+            "youtube_id": "https://youtu.be/M5ZYjWyWpF8?si=c0QdMccM4eWBlvNr",
+            "thumbnail": "",
+            "caption": "Library Services Narrative",
+            "pdf": "assets/uploads/pdfs/BSECE_NARRATIVE_1783426997.pdf",
+            "pdf_label": "Library Narrative Document",
+            "pdfs": [
+                {
+                    "label": "EVIDENCES",
+                    "children": [
+                        {
+                            "label": "",
+                            "file": ""
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

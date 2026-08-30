@@ -1,0 +1,31 @@
+# Local configuration — contains the admin password.
+config.php
+
+# Media assets are excluded: large binaries (PDFs run to hundreds of MB) do not
+# belong in git, and the originals are sensitive. The .htaccess files in these
+# folders are security configuration and ARE tracked.
+assets/*
+!assets/uploads
+assets/uploads/*
+!assets/uploads/.htaccess
+!assets/uploads/recycle
+assets/uploads/recycle/*
+!assets/uploads/recycle/.htaccess
+
+# Operational state, not content. login-attempts.json records visitor IPs.
+data/login-attempts.json
+data/archive-meta.json
+
+# Atomic-write leftovers from cms-save.php
+*.tmp
+data/*.json.tmp
+
+# OS and editor noise
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/

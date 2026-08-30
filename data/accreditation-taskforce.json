@@ -1,0 +1,202 @@
+{
+    "hero": {
+        "eyebrow": "AACCUP Accreditation Survey 2026",
+        "title": "Accreditation Taskforce",
+        "subtitle": "Meet the dedicated team committed to achieving and sustaining the highest standards of academic quality for the AACCUP Level II Accreditation Survey."
+    },
+    "survey": {
+        "body": "AACCUP",
+        "level": "Level II",
+        "year": "2026",
+        "description": "The Accreditation Agency of Chartered Colleges and Universities in the Philippines (AACCUP) conducts a rigorous institutional review evaluating the quality, relevance, and efficiency of academic programs. PUP Maragondon Campus has assembled a dedicated taskforce to ensure the highest level of preparedness across all accreditation areas."
+    },
+    "committees": [
+        {
+            "id": "steering",
+            "icon": "fa-star",
+            "title": "Overall Steering Committee",
+            "description": "Provides strategic direction and oversight for the entire accreditation preparation process.",
+            "members": [
+                {
+                    "name": "Dr. [Firstname L. Lastname]",
+                    "position": "Chairperson",
+                    "dept": "Office of the Branch Director",
+                    "image": "",
+                    "image_alt": "Chairperson"
+                },
+                {
+                    "name": "Dr. [Firstname L. Lastname]",
+                    "position": "Vice Chairperson",
+                    "dept": "Office of the Branch Director",
+                    "image": "",
+                    "image_alt": "Vice Chairperson"
+                },
+                {
+                    "name": "",
+                    "position": "Web Developer",
+                    "dept": "Infornation Tehcnology",
+                    "image": "",
+                    "image_alt": "",
+                    "image_position": "50% 41%"
+                }
+            ]
+        },
+        {
+            "id": "area1",
+            "icon": "fa-bullseye",
+            "title": "Area 1: Vision, Mission, Goals & Objectives",
+            "description": "Ensures alignment of institutional programs and activities with the university's Vision, Mission, Goals, and Objectives.",
+            "members": [
+                {
+                    "name": "[Firstname L. Lastname]",
+                    "position": "Area Head",
+                    "dept": "",
+                    "image": "",
+                    "image_alt": "Area 1 Head"
+                },
+                {
+                    "name": "[Firstname L. Lastname]",
+                    "position": "Member",
+                    "dept": "",
+                    "image": "",
+                    "image_alt": "Member"
+                }
+            ]
+        },
+        {
+            "id": "area2",
+            "icon": "fa-chalkboard-user",
+            "title": "Area 2: Faculty",
+            "description": "Manages documentation of faculty qualifications, professional development, and loading.",
+            "members": [
+                {
+                    "name": "[Firstname L. Lastname]",
+                    "position": "Area Head",
+                    "dept": "",
+                    "image": "",
+                    "image_alt": "Area 2 Head"
+                }
+            ]
+        },
+        {
+            "id": "area3",
+            "icon": "fa-book",
+            "title": "Area 3: Curriculum and Instruction",
+            "description": "Oversees curriculum compliance, instructional strategies, and program outcomes assessment.",
+            "members": [
+                {
+                    "name": "[Firstname L. Lastname]",
+                    "position": "Area Head",
+                    "dept": "",
+                    "image": "",
+                    "image_alt": "Area 3 Head"
+                }
+            ]
+        },
+        {
+            "id": "area4",
+            "icon": "fa-users",
+            "title": "Area 4: Support to Students",
+            "description": "Coordinates student services, guidance, scholarships, and co-curricular documentation.",
+            "members": [
+                {
+                    "name": "[Firstname L. Lastname]",
+                    "position": "Area Head",
+                    "dept": "",
+                    "image": "",
+                    "image_alt": "Area 4 Head"
+                }
+            ]
+        },
+        {
+            "id": "area5",
+            "icon": "fa-flask",
+            "title": "Area 5: Research",
+            "description": "Compiles and documents research activities, publications, and institutional research programs.",
+            "members": [
+                {
+                    "name": "[Firstname L. Lastname]",
+                    "position": "Area Head",
+                    "dept": "",
+                    "image": "",
+                    "image_alt": "Area 5 Head"
+                }
+            ]
+        },
+        {
+            "id": "area6",
+            "icon": "fa-handshake",
+            "title": "Area 6: Extension and Community Involvement",
+            "description": "Documents outreach programs, community partnerships, and extension activities.",
+            "members": [
+                {
+                    "name": "[Firstname L. Lastname]",
+                    "position": "Area Head",
+                    "dept": "",
+                    "image": "",
+                    "image_alt": "Area 6 Head"
+                }
+            ]
+        },
+        {
+            "id": "area7",
+            "icon": "fa-book-open",
+            "title": "Area 7: Library",
+            "description": "Prepares library resources documentation, collection adequacy, and access reports.",
+            "members": [
+                {
+                    "name": "[Firstname L. Lastname]",
+                    "position": "Area Head",
+                    "dept": "",
+                    "image": "",
+                    "image_alt": "Area 7 Head"
+                }
+            ]
+        },
+        {
+            "id": "area8",
+            "icon": "fa-building-columns",
+            "title": "Area 8: Physical Plant and Facilities",
+            "description": "Documents campus infrastructure, classrooms, offices, and general physical facilities.",
+            "members": [
+                {
+                    "name": "[Firstname L. Lastname]",
+                    "position": "Area Head",
+                    "dept": "",
+                    "image": "",
+                    "image_alt": "Area 8 Head"
+                }
+            ]
+        },
+        {
+            "id": "area9",
+            "icon": "fa-microscope",
+            "title": "Area 9: Laboratories",
+            "description": "Manages documentation of laboratory equipment, safety protocols, and utilization records.",
+            "members": [
+                {
+                    "name": "[Firstname L. Lastname]",
+                    "position": "Area Head",
+                    "dept": "",
+                    "image": "",
+                    "image_alt": "Area 9 Head"
+                }
+            ]
+        },
+        {
+            "id": "area10",
+            "icon": "fa-briefcase",
+            "title": "Area 10: Administration",
+            "description": "Coordinates administrative processes, governance records, and institutional compliance documentation.",
+            "members": [
+                {
+                    "name": "[Firstname L. Lastname]",
+                    "position": "Area Head",
+                    "dept": "",
+                    "image": "",
+                    "image_alt": "Area 10 Head"
+                }
+            ]
+        }
+    ]
+}
