@@ -256,9 +256,7 @@ to the account the site runs as.
 **Schedule it.** On Windows, once a day at 2am:
 
 ```
-schtasks /create /tn "PUP CMS backup" /tr "C:
-mpp\php\php.exe C:
-mpp\htdocs\pup-maragondon-accreditation-noassets\backup.php" /sc daily /st 02:00
+schtasks /create /tn "PUP CMS backup" /tr "C:\xampp\php\php.exe C:\xampp\htdocs\pup-maragondon-accreditation-noassets\backup.php" /sc daily /st 02:00
 ```
 
 On Linux, the cron equivalent:
