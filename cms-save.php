@@ -1,19 +1,25 @@
 <?php
 /**
  * cms-save.php
- * Receives a POST request from the admin panel and saves JSON data to the correct file.
+ * Receives a POST request from the admin panel and saves page content.
  *
  * POST body (JSON):
- *   { "page": "index", "token": "...", "data": { ... } }
+ *   { "page": "index", "version": 3, "data": { ... } }
  *
  * Security:
- *   - Validates the session token set during admin login.
+ *   - Validates the session and a CSRF token.
  *   - Only allows whitelisted page keys.
- *   - Writes atomically using a temp file + rename.
+ *
+ * Concurrency:
+ *   The update only applies if the row still carries the version the editor
+ *   loaded. If someone else saved in the meantime the update matches no rows and
+ *   the editor is told, instead of silently overwriting their colleague's work.
  */
 
 session_start();
 header('Content-Type: application/json');
+
+require_once __DIR__ . '/db.php';
 
 // ── Auth check ────────────────────────────────────────────────────────────────
 if (empty($_SESSION['cms_auth'])) {
@@ -31,7 +37,7 @@ if (empty($csrfHeader) || !hash_equals((string) ($_SESSION['csrf_token'] ?? ''),
 }
 
 // ── Parse request ─────────────────────────────────────────────────────────────
-$raw = file_get_contents('php://input');
+$raw  = file_get_contents('php://input');
 $body = json_decode($raw, true);
 
 if (!$body || !isset($body['page'], $body['data'])) {
@@ -68,7 +74,6 @@ if (!in_array($page, $allowed, true)) {
     exit;
 }
 
-// ── Sanitize / validate data (basic) ─────────────────────────────────────────
 $data = $body['data'];
 
 if (!is_array($data)) {
@@ -77,12 +82,14 @@ if (!is_array($data)) {
     exit;
 }
 
-// ── Write atomically ──────────────────────────────────────────────────────────
-$dir      = __DIR__ . '/data/';
-$filePath = $dir . $page . '.json';
-$tmpPath  = $filePath . '.tmp';
+if (!isset($body['version']) || !is_numeric($body['version'])) {
+    http_response_code(400);
+    echo json_encode(['ok' => false, 'error' => 'Missing version — reload the page and try again']);
+    exit;
+}
+$clientVersion = (int) $body['version'];
 
-$json = json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+$json = json_encode($data, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
 
 if ($json === false) {
     http_response_code(500);
@@ -90,17 +97,96 @@ if ($json === false) {
     exit;
 }
 
-if (file_put_contents($tmpPath, $json) === false) {
-    http_response_code(500);
-    echo json_encode(['ok' => false, 'error' => 'Could not write temp file — check folder permissions']);
+$who = (string) ($_SESSION['cms_user'] ?? 'admin');
+
+try {
+    $pdo = cms_db();
+} catch (Throwable $e) {
+    error_log('cms-save: ' . $e->getMessage());
+    http_response_code(503);
+    echo json_encode(['ok' => false, 'error' => 'Database unavailable — your changes were not saved']);
     exit;
 }
 
-if (!rename($tmpPath, $filePath)) {
+try {
+    $pdo->beginTransaction();
+
+    $cur = $pdo->prepare('SELECT version FROM pages WHERE page_key = ? FOR UPDATE');
+    $cur->execute([$page]);
+    $dbVersion = $cur->fetchColumn();
+
+    if ($dbVersion === false) {
+        // First ever save for this page.
+        $newVersion = 1;
+        $ins = $pdo->prepare(
+            'INSERT INTO pages (page_key, content, version, updated_at, updated_by)
+             VALUES (?, ?, ?, NOW(), ?)'
+        );
+        $ins->execute([$page, $json, $newVersion, $who]);
+    } else {
+        if ((int) $dbVersion !== $clientVersion) {
+            $pdo->rollBack();
+            http_response_code(409);
+            echo json_encode([
+                'ok'            => false,
+                'conflict'      => true,
+                'yourVersion'   => $clientVersion,
+                'serverVersion' => (int) $dbVersion,
+                'error'         => 'This page was changed by someone else while you were editing. '
+                                 . 'Reload to get their changes — saving now would overwrite them.',
+            ]);
+            exit;
+        }
+
+        $newVersion = $clientVersion + 1;
+        $upd = $pdo->prepare(
+            'UPDATE pages SET content = ?, version = ?, updated_at = NOW(), updated_by = ?
+             WHERE page_key = ? AND version = ?'
+        );
+        $upd->execute([$json, $newVersion, $who, $page, $clientVersion]);
+
+        if ($upd->rowCount() === 0) {
+            $pdo->rollBack();
+            http_response_code(409);
+            echo json_encode([
+                'ok'       => false,
+                'conflict' => true,
+                'error'    => 'Save conflict — reload the page and try again.',
+            ]);
+            exit;
+        }
+    }
+
+    $rev = $pdo->prepare(
+        'INSERT INTO content_revisions (page_key, content, version, saved_at, saved_by)
+         VALUES (?, ?, ?, NOW(), ?)'
+    );
+    $rev->execute([$page, $json, $newVersion, $who]);
+
+    $pdo->commit();
+} catch (Throwable $e) {
+    if ($pdo->inTransaction()) $pdo->rollBack();
+    error_log('cms-save: ' . $e->getMessage());
+    http_response_code(500);
+    echo json_encode(['ok' => false, 'error' => 'Could not save — the database rejected the change']);
+    exit;
+}
+
+// Mirror to data/*.json as a disaster-recovery copy and as the fallback
+// cms_load() uses when the database is unreachable. Best effort: the save has
+// already been committed, so a failure here must not report the save as failed.
+$filePath = __DIR__ . '/data/' . $page . '.json';
+$tmpPath  = $filePath . '.tmp';
+$pretty   = json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+
+if ($pretty !== false && file_put_contents($tmpPath, $pretty) !== false) {
+    if (!@rename($tmpPath, $filePath)) {
+        @unlink($tmpPath);
+        error_log('cms-save: could not refresh JSON mirror for ' . $page);
+    }
+} else {
     @unlink($tmpPath);
-    http_response_code(500);
-    echo json_encode(['ok' => false, 'error' => 'Could not rename temp file']);
-    exit;
+    error_log('cms-save: could not write JSON mirror for ' . $page);
 }
 
-echo json_encode(['ok' => true, 'saved' => $page]);
+echo json_encode(['ok' => true, 'saved' => $page, 'version' => $newVersion]);

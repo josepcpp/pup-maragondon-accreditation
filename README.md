@@ -10,6 +10,10 @@ your-project/
 ├── admin.php             ← Hidden admin panel (secret URL, password login)
 ├── config.sample.php     ← Template for config.php (committed)
 ├── hash-password.php     ← CLI tool: generates the bcrypt hash for config.php
+│
+├── db.php                ← PDO connection to the content database
+├── schema.sql            ← Table definitions (pages, content_revisions)
+├── migrate.php           ← CLI tool: imports data/*.json into the database
 ├── config.php            ← Admin password — NOT committed, create on each server
 │
 ├── upload.php            ← Media upload endpoint (MIME-validated)
@@ -17,7 +21,7 @@ your-project/
 ├── rename.php            ← Renames a media file
 ├── archive.php           ← Recycle bin: archive / restore / delete
 │
-├── data/                 ← All editable content stored as JSON
+├── data/                 ← JSON mirror of the content (fallback + backup)
 │   ├── index.json
 │   ├── about.json
 │   ├── exhibit.json
@@ -77,7 +81,27 @@ Never commit `config.php`, and never put a real hash in `config.sample.php`.
 
 To change the password later, run `hash-password.php` again and replace the line.
 
-### 4. Access the admin panel
+### 4. Set up the content database
+Page content lives in MySQL/MariaDB. Create the schema and a limited account:
+
+```sql
+CREATE DATABASE pup_maragondon CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE USER 'pupcms'@'localhost' IDENTIFIED BY 'a-strong-password';
+GRANT SELECT, INSERT, UPDATE, DELETE ON pup_maragondon.* TO 'pupcms'@'localhost';
+```
+
+The account deliberately has no CREATE or DROP rights — the application never
+needs them. Then create the tables and import the existing content:
+
+```bash
+mysql -u root pup_maragondon < schema.sql
+php migrate.php
+```
+
+Put the same credentials in `config.php` (`DB_HOST`, `DB_NAME`, `DB_USER`,
+`DB_PASS`). Check the result with `php migrate.php --status`.
+
+### 5. Access the admin panel
 Go to: `https://yoursite.com/admin.php`
 
 This URL is not linked anywhere on the public site — it is hidden by URL only.
@@ -130,6 +154,11 @@ To add another program:
   so the check does not leak information through timing
 - `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy` and
   `Permissions-Policy` are set site-wide in `.htaccess`
+- The database account is limited to SELECT/INSERT/UPDATE/DELETE on one schema
+- Every save is wrapped in a transaction and recorded in `content_revisions`,
+  giving a full audit trail of who changed what and when
+- Saves use optimistic locking: if the page changed since you loaded it, the
+  save is refused rather than silently overwriting the other editor's work
 - **Never commit `config.php`** — it is in `.gitignore` and must be created
   separately on each server
 
@@ -150,4 +179,7 @@ those limits in `php.ini` instead.
 | Login not working | Regenerate the hash with `php hash-password.php` and update `config.php` |
 | Upload rejected as too large | `upload.php` caps uploads at 100 MB; host larger PDFs externally |
 | Changes not appearing | Clear browser cache, or check JSON was saved correctly |
+| "Database unavailable" when saving | Start MySQL. Public pages keep working from the `data/` mirror, but saving requires the database |
+| "This page was changed by someone else" | Another editor saved while you were editing. Reload, redo your change, save again |
+| Want to see edit history | `SELECT version, saved_at, saved_by FROM content_revisions WHERE page_key='exhibit' ORDER BY version;` |
 | Images not showing | Verify the image path is correct relative to the site root |

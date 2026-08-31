@@ -1,14 +1,33 @@
 <?php
 /**
  * cms-load.php
- * Reads a JSON data file from the /data/ directory and returns it as a PHP array.
- * Usage: $d = cms_load('index');  // loads data/index.json
+ * Reads page content and returns it as a PHP array.
+ * Usage: $d = cms_load('index');
  */
+require_once __DIR__ . '/db.php';
+
 function cms_load(string $key): array {
+    // index.php loads several program pages in a loop, so cache per request.
+    static $cache = [];
+    if (isset($cache[$key])) return $cache[$key];
+
+    // The database is the source of truth. If it is unreachable the public site
+    // falls back to the JSON mirror in data/ so a database hiccup does not take
+    // the whole site down. Writes never fall back — they fail loudly instead.
+    try {
+        $st = cms_db()->prepare('SELECT content FROM pages WHERE page_key = ?');
+        $st->execute([$key]);
+        $raw = $st->fetchColumn();
+        if ($raw !== false) {
+            return $cache[$key] = (json_decode($raw, true) ?? []);
+        }
+    } catch (Throwable $e) {
+        error_log('cms_load: database unavailable, using JSON fallback — ' . $e->getMessage());
+    }
+
     $path = __DIR__ . '/data/' . $key . '.json';
-    if (!file_exists($path)) return [];
-    $raw = file_get_contents($path);
-    return json_decode($raw, true) ?? [];
+    if (!is_file($path)) return $cache[$key] = [];
+    return $cache[$key] = (json_decode(file_get_contents($path), true) ?? []);
 }
 
 /**

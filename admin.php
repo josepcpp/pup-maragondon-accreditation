@@ -17,6 +17,7 @@ if (!file_exists($configFile)) {
     exit('Missing config.php — copy config.sample.php to config.php and run: php hash-password.php');
 }
 require_once $configFile;
+require_once __DIR__ . '/db.php';
 
 if (!defined('CMS_PASSWORD_HASH') || CMS_PASSWORD_HASH === '' || !str_starts_with(CMS_PASSWORD_HASH, '$2y$')) {
     http_response_code(500);
@@ -128,9 +129,33 @@ if (isset($_GET['logout'])) {
 $isAuth = !empty($_SESSION['cms_auth']);
 
 function loadJson(string $key): array {
+    // Database first; the JSON mirror in data/ is only a fallback for when the
+    // database is unreachable, so the panel still opens instead of erroring.
+    try {
+        $st = cms_db()->prepare('SELECT content FROM pages WHERE page_key = ?');
+        $st->execute([$key]);
+        $raw = $st->fetchColumn();
+        if ($raw !== false) return json_decode($raw, true) ?? [];
+    } catch (Throwable $e) {
+        error_log('admin loadJson: ' . $e->getMessage());
+    }
     $path = CMS_DATA_DIR . $key . '.json';
     if (!file_exists($path)) return [];
     return json_decode(file_get_contents($path), true) ?? [];
+}
+
+/** Current version of every page, so a save can detect a concurrent edit. */
+function loadVersions(): array {
+    try {
+        $out = [];
+        foreach (cms_db()->query('SELECT page_key, version FROM pages') as $r) {
+            $out[$r['page_key']] = (int) $r['version'];
+        }
+        return $out;
+    } catch (Throwable $e) {
+        error_log('admin loadVersions: ' . $e->getMessage());
+        return [];
+    }
 }
 
 ?><!DOCTYPE html>
@@ -803,6 +828,10 @@ const allData = <?php
   echo json_encode($out, JSON_HEX_TAG | JSON_UNESCAPED_UNICODE);
 ?>;
 
+// Version each page was loaded at. Sent back on save so the server can reject
+// a write that would overwrite someone else's newer changes.
+const pageVersions = <?= json_encode(loadVersions(), JSON_HEX_TAG) ?>;
+
 const pageLinks = {
   'index':                   'index.php',
   'about':                   'about.php',
@@ -1186,13 +1215,16 @@ async function saveCurrentPage() {
     const res  = await fetch('cms-save.php', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': CSRF_TOKEN },
-      body: JSON.stringify({ page: currentPage, data: pageData }),
+      body: JSON.stringify({ page: currentPage, version: pageVersions[currentPage] ?? 0, data: pageData }),
     });
     const json = await res.json();
     if (json.ok) {
+      pageVersions[currentPage] = json.version;
       allData[currentPage] = JSON.parse(JSON.stringify(pageData));
       logChange(currentPage, pageTitles[currentPage] || currentPage);
       showSavePopup(pageTitles[currentPage] || currentPage);
+    } else if (json.conflict) {
+      showToast(json.error, 'error');
     } else {
       showToast('Error: ' + json.error, 'error');
     }
@@ -1986,10 +2018,11 @@ async function saveRecommendation(progKey, label, btn) {
     const res  = await fetch('cms-save.php', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': CSRF_TOKEN },
-      body: JSON.stringify({ page: progKey, data }),
+      body: JSON.stringify({ page: progKey, version: pageVersions[progKey] ?? 0, data }),
     });
     const json = await res.json();
     if (json.ok) {
+      pageVersions[progKey] = json.version;
       allData[progKey] = data;
       btn.innerHTML = '<i class="fa-solid fa-check"></i> Saved!';
     } else {

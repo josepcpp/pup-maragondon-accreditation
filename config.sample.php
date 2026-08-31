@@ -14,3 +14,9 @@
 // bcrypt hash of the admin password — generate it with hash-password.php.
 // The plaintext password is never stored on disk.
 define('CMS_PASSWORD_HASH', '');
+
+// Content database. Create the schema and user with:  php migrate.php --setup
+define('DB_HOST', 'localhost');
+define('DB_NAME', 'pup_maragondon');
+define('DB_USER', 'pupcms');
+define('DB_PASS', '');
