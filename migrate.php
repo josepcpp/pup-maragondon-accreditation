@@ -25,16 +25,7 @@ $force  = in_array('--force', $argv, true);
 $status = in_array('--status', $argv, true);
 
 // The same whitelist cms-save.php enforces.
-$pages = [
-    'index', 'about', 'good-governance', 'accreditation-taskforce', 'exhibit',
-    'certificate',
-    'bsme-program',    'bsme-compliance',
-    'bsee-program',    'bsee-compliance',
-    'bsece-program',   'bsece-compliance',
-    'bseden-program',  'bseden-compliance',
-    'bsba-hrm-program', 'bsba-hrm-compliance',
-    'footer',
-];
+$pages = cms_pages();
 
 try {
     $pdo = cms_db();

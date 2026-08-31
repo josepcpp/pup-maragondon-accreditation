@@ -14,6 +14,7 @@ your-project/
 ├── db.php                ← PDO connection to the content database
 ├── schema.sql            ← Table definitions (pages, content_revisions)
 ├── migrate.php           ← CLI tool: imports data/*.json into the database
+├── revisions.php         ← API endpoint: list, view and restore past versions
 ├── config.php            ← Admin password — NOT committed, create on each server
 │
 ├── upload.php            ← Media upload endpoint (MIME-validated)
@@ -118,6 +119,16 @@ Log in with the password you set above.
 5. Click **Save Changes** — the JSON file is updated immediately
 6. Click **Preview** to see the live page in a new tab
 
+### Undoing a change
+Every save is recorded. Click **History** in the top bar to see all past versions
+of the current page with their timestamp and author.
+
+- **View** shows the exact content of that version
+- **Restore** puts that version back
+
+Restoring does not erase anything: the restored content is written as a *new*
+version, so the restore itself appears in the history and you can undo it in turn.
+
 ### Adding/Removing Items
 - **Exhibit cards** — You can add and remove cards freely
 - **Alumni** — Add/remove alumni on the program page
@@ -181,5 +192,6 @@ those limits in `php.ini` instead.
 | Changes not appearing | Clear browser cache, or check JSON was saved correctly |
 | "Database unavailable" when saving | Start MySQL. Public pages keep working from the `data/` mirror, but saving requires the database |
 | "This page was changed by someone else" | Another editor saved while you were editing. Reload, redo your change, save again |
-| Want to see edit history | `SELECT version, saved_at, saved_by FROM content_revisions WHERE page_key='exhibit' ORDER BY version;` |
+| Want to see edit history | Click **History** in the admin top bar, or query `content_revisions` directly |
+| Restored the wrong version | Open History again and restore the one you wanted — nothing is ever deleted |
 | Images not showing | Verify the image path is correct relative to the site root |

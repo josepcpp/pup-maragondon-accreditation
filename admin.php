@@ -517,6 +517,34 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
 .ml-list-meta { font-size:.68rem; color:var(--text-muted); flex-shrink:0; width:70px; text-align:right; }
 .ml-list-actions { display:flex; gap:5px; flex-shrink:0; }
 
+/* ── Revision history ─────────────────────────────────────── */
+.hist-btn { display: inline-flex; align-items: center; gap: 7px; padding: 9px 15px; border: 1px solid var(--maroon); background: #fff; color: var(--maroon); border-radius: 8px; font-size: 0.83rem; font-weight: 600; cursor: pointer; font-family: inherit; }
+.hist-btn:hover { background: #fdf2f2; }
+#history-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 10001; display: flex; align-items: center; justify-content: center; padding: 20px; opacity: 0; visibility: hidden; transition: opacity .2s, visibility .2s; backdrop-filter: blur(4px); }
+#history-overlay.open { opacity: 1; visibility: visible; }
+.history-panel { background: #fff; border-radius: 14px; width: min(760px, 100%); max-height: 84vh; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,0.3); }
+.history-hd { display: flex; align-items: center; gap: 10px; padding: 16px 20px; background: var(--maroon); color: #fff; }
+.history-hd h3 { font-size: 1rem; font-weight: 600; flex: 1; }
+.history-close { background: rgba(255,255,255,0.15); border: 0; color: #fff; width: 30px; height: 30px; border-radius: 7px; cursor: pointer; font-size: 0.9rem; }
+.history-close:hover { background: rgba(255,255,255,0.3); }
+.history-body { overflow-y: auto; padding: 8px; }
+.hist-row { display: flex; align-items: center; gap: 14px; padding: 12px 14px; border-radius: 9px; border: 1px solid #eee; margin-bottom: 7px; }
+.hist-row.current { border-color: var(--maroon); background: #fdf7f7; }
+.hist-v { font-weight: 700; color: var(--maroon); min-width: 78px; font-size: 0.9rem; }
+.hist-badge { display: block; font-size: 0.62rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: #fff; background: var(--maroon); border-radius: 4px; padding: 1px 5px; margin-top: 3px; width: fit-content; }
+.hist-meta { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.hist-meta strong { font-size: 0.84rem; color: #222; font-weight: 600; }
+.hist-meta span { font-size: 0.76rem; color: #777; }
+.hist-meta em { font-size: 0.74rem; color: #999; font-style: italic; }
+.hist-actions { display: flex; gap: 6px; flex-shrink: 0; }
+.hist-actions button { padding: 6px 11px; border-radius: 7px; border: 1px solid #ddd; background: #fff; cursor: pointer; font-size: 0.76rem; font-family: inherit; color: #444; display: inline-flex; align-items: center; gap: 5px; }
+.hist-actions button:hover { background: #f4f4f4; }
+.hist-actions .hist-restore { border-color: var(--maroon); color: var(--maroon); font-weight: 600; }
+.hist-actions .hist-restore:hover { background: var(--maroon); color: #fff; }
+.hist-empty { padding: 34px; text-align: center; color: #888; font-size: 0.85rem; }
+.hist-json { margin: 0; padding: 14px; background: #1e1e1e; color: #d4d4d4; font-size: 0.74rem; line-height: 1.5; border-radius: 9px; overflow: auto; max-height: 56vh; white-space: pre-wrap; word-break: break-word; }
+.hist-back { margin: 0 0 10px; padding: 7px 12px; border-radius: 7px; border: 1px solid #ddd; background: #fff; cursor: pointer; font-size: 0.78rem; font-family: inherit; }
+
 /* ── Preview modal ────────────────────────────────────────── */
 #ml-preview { position:fixed; inset:0; z-index:9100; background:rgba(0,0,0,0.92); backdrop-filter:blur(10px); display:flex; align-items:center; justify-content:center; padding:20px; opacity:0; visibility:hidden; transition:opacity .25s,visibility .25s; }
 #ml-preview.open { opacity:1; visibility:visible; }
@@ -753,6 +781,9 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
       <h2 id="topbar-title">Dashboard</h2>
       <div class="admin-topbar-actions">
         <a href="index.php" id="preview-link" class="preview-btn" target="_blank"><i class="fa-solid fa-eye"></i> <span>Preview</span></a>
+        <button class="hist-btn" id="hist-btn" onclick="openHistory()" style="display:none" title="Revision history">
+          <i class="fa-solid fa-clock-rotate-left"></i> <span>History</span>
+        </button>
         <button class="save-btn" id="save-btn" onclick="saveCurrentPage()" style="display:none">
           <i class="fa-solid fa-floppy-disk"></i> <span>Save Changes</span>
         </button>
@@ -777,6 +808,18 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
 </div>
 
 <!-- MEDIA PICKER MODAL -->
+<!-- REVISION HISTORY -->
+<div id="history-overlay" onclick="if(event.target===this)closeHistory()">
+  <div class="history-panel">
+    <div class="history-hd">
+      <i class="fa-solid fa-clock-rotate-left" style="color:#FFD700"></i>
+      <h3 id="history-title">Revision History</h3>
+      <button class="history-close" onclick="closeHistory()"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="history-body" id="history-body"></div>
+  </div>
+</div>
+
 <div id="media-picker-overlay" onclick="if(event.target===this)closeMediaPicker()">
   <div class="media-picker">
     <div class="media-picker-hd">
@@ -903,6 +946,8 @@ function loadPage(page) {
     pageData = JSON.parse(JSON.stringify(allData[page] || {}));
     renderPage(page);
   }
+  // History is offered wherever Save is.
+  document.getElementById('hist-btn').style.display = saveBtn.style.display;
 }
 
 // ── Dashboard ─────────────────────────────────────────────────────────────────
@@ -1233,6 +1278,100 @@ async function saveCurrentPage() {
   } finally {
     btn.classList.remove('loading');
     btn.innerHTML = '<i class="fa-solid fa-floppy-disk"></i> <span>Save Changes</span>';
+  }
+}
+
+// ── Revision history ──────────────────────────────────────────────────────────
+let historyPage = null;
+
+function openHistory() {
+  if (!currentPage || currentPage === 'dashboard') return;
+  historyPage = currentPage;
+  document.getElementById('history-title').textContent =
+    'Revision History — ' + (pageTitles[historyPage] || historyPage);
+  document.getElementById('history-overlay').classList.add('open');
+  loadHistory();
+}
+
+function closeHistory() {
+  document.getElementById('history-overlay').classList.remove('open');
+}
+
+async function revisionsApi(action, extra = {}) {
+  const fd = new FormData();
+  fd.append('action', action);
+  fd.append('page', historyPage);
+  fd.append('_csrf', CSRF_TOKEN);
+  for (const [k, v] of Object.entries(extra)) fd.append(k, v);
+  const res = await fetch('revisions.php', { method: 'POST', body: fd });
+  return res.json();
+}
+
+async function loadHistory() {
+  const body = document.getElementById('history-body');
+  body.innerHTML = '<div class="hist-empty"><i class="fa-solid fa-spinner fa-spin"></i> Loading…</div>';
+  try {
+    const json = await revisionsApi('list');
+    if (!json.ok) { body.innerHTML = '<div class="hist-empty">' + esc(json.error) + '</div>'; return; }
+    if (!json.items.length) { body.innerHTML = '<div class="hist-empty">No history recorded yet.</div>'; return; }
+
+    body.innerHTML = json.items.map(function (r) {
+      const isCurrent = Number(r.version) === Number(json.current);
+      return '<div class="hist-row' + (isCurrent ? ' current' : '') + '">' +
+        '<div class="hist-v">v' + esc(r.version) +
+          (isCurrent ? '<span class="hist-badge">current</span>' : '') + '</div>' +
+        '<div class="hist-meta">' +
+          '<strong>' + esc(r.saved_at) + '</strong>' +
+          '<span>by ' + esc(r.saved_by || 'unknown') + ' · ' + Number(r.size).toLocaleString() + ' bytes</span>' +
+          (r.note ? '<em>' + esc(r.note) + '</em>' : '') +
+        '</div>' +
+        '<div class="hist-actions">' +
+          '<button onclick="viewRevision(' + Number(r.version) + ')"><i class="fa-solid fa-eye"></i> View</button>' +
+          (isCurrent ? '' :
+            '<button class="hist-restore" onclick="restoreRevision(' + Number(r.version) + ')">' +
+            '<i class="fa-solid fa-rotate-left"></i> Restore</button>') +
+        '</div>' +
+      '</div>';
+    }).join('');
+  } catch (e) {
+    body.innerHTML = '<div class="hist-empty">Network error</div>';
+  }
+}
+
+async function viewRevision(version) {
+  const body = document.getElementById('history-body');
+  body.innerHTML = '<div class="hist-empty"><i class="fa-solid fa-spinner fa-spin"></i> Loading…</div>';
+  try {
+    const json = await revisionsApi('get', { version: version });
+    if (!json.ok) { body.innerHTML = '<div class="hist-empty">' + esc(json.error) + '</div>'; return; }
+    body.innerHTML =
+      '<button class="hist-back" onclick="loadHistory()"><i class="fa-solid fa-arrow-left"></i> Back to history</button>' +
+      '<pre class="hist-json">' + esc(JSON.stringify(json.data, null, 2)) + '</pre>';
+  } catch (e) {
+    body.innerHTML = '<div class="hist-empty">Network error</div>';
+  }
+}
+
+async function restoreRevision(version) {
+  if (!confirm('Restore version ' + version + '?\n\nThe current content becomes a new version, so nothing in the history is lost.')) return;
+  try {
+    const json = await revisionsApi('restore', { version: version });
+    if (!json.ok) { showToast('Restore failed: ' + (json.error || 'unknown'), 'error'); return; }
+
+    pageVersions[historyPage] = json.version;
+    allData[historyPage]      = json.data;
+
+    // If the restored page is the one on screen, reload the editor so the
+    // fields show the restored values rather than the ones being replaced.
+    if (currentPage === historyPage) {
+      pageData = JSON.parse(JSON.stringify(json.data));
+      renderPage(currentPage);
+    }
+
+    showToast('Restored version ' + json.restoredFrom + ' as v' + json.version, 'success');
+    loadHistory();
+  } catch (e) {
+    showToast('Network error', 'error');
   }
 }
 

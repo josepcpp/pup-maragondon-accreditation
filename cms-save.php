@@ -47,24 +47,7 @@ if (!$body || !isset($body['page'], $body['data'])) {
 }
 
 // ── Whitelist allowed page keys ───────────────────────────────────────────────
-$allowed = [
-    'index',
-    'about',
-    'good-governance',
-    'accreditation-taskforce',
-    'exhibit',
-    'certificate',
-    'bsme-program',
-    'bsme-compliance',
-    'bsee-program',
-    'bsee-compliance',
-    'bsece-program',
-    'bsece-compliance',
-    'bseden-program',
-    'bseden-compliance',
-    'bsba-hrm-program',
-    'bsba-hrm-compliance',
-];
+$allowed = cms_pages();
 
 $page = $body['page'];
 
@@ -172,21 +155,7 @@ try {
     exit;
 }
 
-// Mirror to data/*.json as a disaster-recovery copy and as the fallback
-// cms_load() uses when the database is unreachable. Best effort: the save has
-// already been committed, so a failure here must not report the save as failed.
-$filePath = __DIR__ . '/data/' . $page . '.json';
-$tmpPath  = $filePath . '.tmp';
-$pretty   = json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
-
-if ($pretty !== false && file_put_contents($tmpPath, $pretty) !== false) {
-    if (!@rename($tmpPath, $filePath)) {
-        @unlink($tmpPath);
-        error_log('cms-save: could not refresh JSON mirror for ' . $page);
-    }
-} else {
-    @unlink($tmpPath);
-    error_log('cms-save: could not write JSON mirror for ' . $page);
-}
+// Keep the data/*.json fallback in step with what was just committed.
+cms_write_mirror($page, $data);
 
 echo json_encode(['ok' => true, 'saved' => $page, 'version' => $newVersion]);

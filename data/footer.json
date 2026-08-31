@@ -1,16 +1,16 @@
 {
-  "description": "The Polytechnic University of the Philippines Maragondon Branch is committed to providing high-quality and accessible education, molding the next generation of leaders.",
-  "social": {
-    "facebook": "#",
-    "twitter": "#",
-    "youtube": "#",
-    "linkedin": "#"
-  },
-  "contact": {
-    "address_line1": "Gov. Drive, Brgy. Bucal,",
-    "address_line2": "Maragondon, Cavite",
-    "phone": "(046) 412-0348",
-    "email": "pupmaragondon@pup.edu.ph"
-  },
-  "copyright": "2026 Polytechnic University of the Philippines. All Rights Reserved."
+    "description": "The Polytechnic University of the Philippines Maragondon Branch is committed to providing high-quality and accessible education, molding the next generation of leaders.",
+    "social": {
+        "facebook": "#",
+        "twitter": "#",
+        "youtube": "#",
+        "linkedin": "#"
+    },
+    "contact": {
+        "address_line1": "Gov. Drive, Brgy. Bucal,",
+        "address_line2": "Maragondon, Cavite",
+        "phone": "(046) 412-0348",
+        "email": "pupmaragondon@pup.edu.ph"
+    },
+    "copyright": "2026 Polytechnic University of the Philippines. All Rights Reserved."
 }
