@@ -12,6 +12,11 @@ assets/uploads/*
 assets/uploads/recycle/*
 !assets/uploads/recycle/.htaccess
 
+# Database dumps. These contain all site content and the full revision history,
+# and are rotated by backup.php — they do not belong in git.
+backups/*
+!backups/.htaccess
+
 # Operational state, not content. login-attempts.json records visitor IPs.
 data/login-attempts.json
 data/archive-meta.json

@@ -18,10 +18,10 @@
 # No directory listings anywhere on the site.
 Options -Indexes
 
-# config.php holds the admin password hash and hash-password.php generates it.
-# Both are only ever used server-side or from the command line, so neither needs
-# to be reachable over HTTP.
-<FilesMatch "(?i)^(config(\.sample)?|hash-password)\.php$">
+# config.php holds the admin password hash and database credentials; the other
+# three are command-line tools. None is ever meant to be reached over HTTP.
+# Each CLI script also refuses to run under a web SAPI; this is belt and braces.
+<FilesMatch "(?i)^(config(\.sample)?|hash-password|migrate|backup)\.php$">
     <IfModule mod_authz_core.c>
         Require all denied
     </IfModule>

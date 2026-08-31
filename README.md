@@ -15,6 +15,9 @@ your-project/
 ├── schema.sql            ← Table definitions (pages, content_revisions)
 ├── migrate.php           ← CLI tool: imports data/*.json into the database
 ├── revisions.php         ← API endpoint: list, view and restore past versions
+├── backup.php            ← CLI tool: dump, restore and prune the database
+│
+├── backups/              ← Gzipped database dumps — NOT committed
 ├── config.php            ← Admin password — NOT committed, create on each server
 │
 ├── upload.php            ← Media upload endpoint (MIME-validated)
@@ -173,6 +176,48 @@ To add another program:
 - **Never commit `config.php`** — it is in `.gitignore` and must be created
   separately on each server
 
+### Backups
+`data/*.json` only mirrors the *current* content. The revision history lives
+solely in the database, so it needs its own backup:
+
+```bash
+php backup.php                       # dump to backups/, keeping the last 14
+php backup.php --keep=30             # keep 30 instead
+php backup.php --list                # show what you have
+php backup.php --restore <file>      # restore one (asks to confirm)
+```
+
+Dumps use `--single-transaction`, so they are consistent and do not lock the
+site. Restoring recreates the tables and therefore needs an administrative
+database account — `backup.php` asks for one rather than granting DROP rights
+to the account the site runs as.
+
+**Schedule it.** On Windows, once a day at 2am:
+
+```
+schtasks /create /tn "PUP CMS backup" /tr "C:
+mpp\php\php.exe C:
+mpp\htdocs\pup-maragondon-accreditation-noassets\backup.php" /sc daily /st 02:00
+```
+
+On Linux, the cron equivalent:
+
+```
+0 2 * * * /usr/bin/php /path/to/site/backup.php
+```
+
+The `backups/` folder is blocked from HTTP access and excluded from git.
+
+### Pruning revision history
+Every save stores a full copy of the page, so history grows steadily — the
+largest page here is about 67 KB per version. To cap it:
+
+```bash
+php backup.php --prune-revisions=20   # keep the newest 20 versions per page
+```
+
+The version a page currently sits on is always kept, whatever the limit.
+
 ### Deployment note
 `Options -Indexes` in `.htaccess` needs `AllowOverride Options` (or `All`) on the
 server. If the site returns HTTP 500 after deploying, check that first. The
@@ -194,4 +239,6 @@ those limits in `php.ini` instead.
 | "This page was changed by someone else" | Another editor saved while you were editing. Reload, redo your change, save again |
 | Want to see edit history | Click **History** in the admin top bar, or query `content_revisions` directly |
 | Restored the wrong version | Open History again and restore the one you wanted — nothing is ever deleted |
+| Lost the database entirely | `php backup.php --list`, then `php backup.php --restore <file>` |
+| Restore says "DROP command denied" | Enter an admin account (usually `root`) at the prompt, not the site's own database user |
 | Images not showing | Verify the image path is correct relative to the site root |
