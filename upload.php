@@ -4,7 +4,8 @@
  * POST multipart/form-data  field: "file"
  * Returns JSON: { ok, path, name, type, size } | { ok: false, error }
  */
-session_start();
+require_once __DIR__ . '/session.php';
+cms_session_start();
 header('Content-Type: application/json');
 
 require_once __DIR__ . '/db.php';

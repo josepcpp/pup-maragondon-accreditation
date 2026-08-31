@@ -277,6 +277,50 @@ php backup.php --prune-revisions=20   # keep the newest 20 versions per page
 
 The version a page currently sits on is always kept, whatever the limit.
 
+### Before hosting this publicly
+
+The application side is hardened, but XAMPP's defaults are chosen for local
+development. Work through this before exposing the site to the internet.
+
+**1. Serve over HTTPS.** Without it the admin password and the session cookie
+travel in plaintext. Once a certificate is in place, the session cookie marks
+itself `Secure` automatically (see `session.php`) — then add HSTS to `.htaccess`:
+
+```apache
+Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+```
+
+Do not add that line before HTTPS works, or browsers will refuse the site.
+
+**2. Turn off error display.** In `php.ini`:
+
+```ini
+display_errors = Off
+log_errors = On
+expose_php = Off
+```
+
+A visible stack trace exposes filesystem paths and query structure.
+
+**3. Set a MySQL root password.** The site itself connects as `pupcms`, which is
+limited to this one schema, so this is about the server rather than the app:
+
+```sql
+ALTER USER 'root'@'localhost' IDENTIFIED BY 'a-strong-password';
+```
+
+**4. Trim the server banner.** In `httpd.conf` (not settable from `.htaccess`):
+
+```apache
+ServerTokens Prod
+```
+
+**5. Consider a Content-Security-Policy.** Left off deliberately: the pages load
+Google Fonts and use inline scripts, so a strict policy silently breaks the admin
+panel unless it is tested first.
+
+**6. Restrict or remove phpMyAdmin**, which XAMPP ships and which should never be
+reachable from the internet.
 ### Deployment note
 `Options -Indexes` in `.htaccess` needs `AllowOverride Options` (or `All`) on the
 server. If the site returns HTTP 500 after deploying, check that first. The

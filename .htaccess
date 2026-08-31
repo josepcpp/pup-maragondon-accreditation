@@ -40,7 +40,17 @@ Options -Indexes
     Header always set Referrer-Policy "strict-origin-when-cross-origin"
     # This site needs none of these device APIs.
     Header always set Permissions-Policy "geolocation=(), microphone=(), camera=(), payment=()"
+    # Version banners are free reconnaissance for anyone matching known CVEs.
+    # ServerTokens would trim the Server header too, but it is server-config
+    # only and cannot be set here — set it in httpd.conf when deploying.
+    # Plain unset, not "always": PHP adds this header on successful responses,
+    # which "always" (the error-headers table) does not reach.
+    Header unset X-Powered-By
+
     # No Content-Security-Policy yet: the pages use Google Fonts and inline
     # scripts, so a strict policy needs testing rather than a blind add.
     # No HSTS yet either — only add it once the site is served over HTTPS.
 </IfModule>
+
+# Do not append the server version to error pages and directory listings.
+ServerSignature Off

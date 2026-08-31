@@ -8,7 +8,8 @@
  * rather than data/archive-meta.json, so it is transactional and stays
  * consistent with the rest of the media library.
  */
-session_start();
+require_once __DIR__ . '/session.php';
+cms_session_start();
 header('Content-Type: application/json');
 
 require_once __DIR__ . '/db.php';

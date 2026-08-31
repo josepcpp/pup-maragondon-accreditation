@@ -16,7 +16,8 @@
  *   the editor is told, instead of silently overwriting their colleague's work.
  */
 
-session_start();
+require_once __DIR__ . '/session.php';
+cms_session_start();
 header('Content-Type: application/json');
 
 require_once __DIR__ . '/db.php';

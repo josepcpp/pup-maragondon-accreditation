@@ -4,10 +4,8 @@
  */
 
 // ── Secure session settings ───────────────────────────────────────────────────
-ini_set('session.cookie_httponly', 1);
-ini_set('session.cookie_samesite', 'Lax');
-ini_set('session.use_strict_mode', 1);
-session_start();
+require_once __DIR__ . '/session.php';
+cms_session_start();
 
 // The password lives in config.php, which is excluded from version control.
 // Copy config.sample.php to config.php and set it there.
