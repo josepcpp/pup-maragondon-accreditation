@@ -6,6 +6,7 @@
  *   php migrate.php            import pages that are not in the database yet
  *   php migrate.php --force    re-import every page, overwriting the database
  *   php migrate.php --status   show what is in the database vs on disk
+ *   php migrate.php --media    reconcile the media table with assets/uploads/
  *
  * The schema must exist first (see schema.sql):
  *   mysql -u root pup_maragondon < schema.sql
@@ -41,6 +42,55 @@ if (!$have) {
     exit(1);
 }
 
+// ── Reconcile the media table with what is actually on disk ───────────────────
+if (in_array('--media', $argv, true)) {
+    $base    = __DIR__ . '/assets/uploads/';
+    $added   = $gone = 0;
+
+    foreach (['images', 'pdfs', 'videos'] as $type) {
+        $dir = $base . $type . '/';
+        if (!is_dir($dir)) continue;
+
+        foreach (glob($dir . '*') as $fp) {
+            if (!is_file($fp)) continue;
+            $rel = 'assets/uploads/' . $type . '/' . basename($fp);
+
+            $st = $pdo->prepare('SELECT id FROM media WHERE path = ?');
+            $st->execute([$rel]);
+            if ($st->fetchColumn() !== false) continue;
+
+            $pdo->prepare(
+                'INSERT INTO media (path, filename, type, mime, size_bytes, uploaded_at, uploaded_by)
+                 VALUES (?, ?, ?, ?, ?, FROM_UNIXTIME(?), ?)'
+            )->execute([
+                $rel,
+                basename($fp),
+                $type,
+                @mime_content_type($fp) ?: null,
+                (int) filesize($fp),
+                (int) filemtime($fp),   // best guess: no upload record exists
+                'migrate.php',
+            ]);
+            echo "  registered: $rel\n";
+            $added++;
+        }
+    }
+
+    // Rows whose file has disappeared are reported, not deleted: the row may
+    // carry the only record of who uploaded it and when.
+    foreach ($pdo->query('SELECT id, path FROM media WHERE archived_at IS NULL')->fetchAll() as $row) {
+        if (!is_file(__DIR__ . '/' . $row['path'])) {
+            echo "  MISSING on disk: {$row['path']}\n";
+            $gone++;
+        }
+    }
+
+    echo "\nregistered: $added   missing from disk: $gone\n";
+    if ($gone > 0) {
+        echo "Missing rows were left in place. Remove them from the media library if the files are gone for good.\n";
+    }
+    exit(0);
+}
 if ($status) {
     printf("%-28s %-10s %-9s %s\n", 'PAGE', 'IN DB', 'VERSION', 'UPDATED');
     foreach ($pages as $key) {

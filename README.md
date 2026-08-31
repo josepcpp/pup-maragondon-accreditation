@@ -21,10 +21,12 @@ your-project/
 ├── backups/              ← Gzipped database dumps — NOT committed
 ├── config.php            ← Admin password — NOT committed, create on each server
 │
-├── upload.php            ← Media upload endpoint (MIME-validated)
+├── upload.php            ← Media upload endpoint (MIME-validated, registers in DB)
 ├── media-list.php        ← Lists uploaded media for the admin panel
 ├── rename.php            ← Renames a media file
 ├── archive.php           ← Recycle bin: archive / restore / delete
+│
+├── assets/uploads/       ← The media files themselves (not committed)
 │
 ├── data/                 ← JSON mirror of the content (fallback + backup)
 │   ├── index.json
@@ -100,7 +102,8 @@ needs them. Then create the tables and import the existing content:
 
 ```bash
 mysql -u root pup_maragondon < schema.sql
-php migrate.php
+php migrate.php          # page content
+php migrate.php --media  # register any files already in assets/uploads/
 ```
 
 Put the same credentials in `config.php` (`DB_HOST`, `DB_NAME`, `DB_USER`,
@@ -207,6 +210,32 @@ To add another program:
   save is refused rather than silently overwriting the other editor's work
 - **Never commit `config.php`** — it is in `.gitignore` and must be created
   separately on each server
+
+### Media
+Uploaded files live on disk under `assets/uploads/`; only their metadata is in
+the database. Large binaries do not belong in a database — see the note below.
+
+The `media` table records the type, size, original filename, who uploaded it and
+when, plus recycle-bin state. If files are ever added or removed outside the CMS,
+reconcile with:
+
+```bash
+php migrate.php --media
+```
+
+It registers files it finds that have no row, and reports rows whose file has
+gone missing without deleting them — the row may hold the only record of who
+uploaded it. The media library also reports a `missing` count for the same reason.
+
+Deleting from the media library moves the file to `assets/uploads/recycle/` and
+marks the row archived. It is purged automatically after 30 days.
+
+### Why files are not stored in the database
+A 300 MB PDF as a `LONGBLOB` would need `max_allowed_packet` raised to match, and
+PHP would have to hold the whole file in memory to insert or serve it. Serving
+through PHP also loses HTTP range requests, so opening page 2 of a large PDF would
+download the entire file. Files on disk let Apache serve them directly, with range
+support, while the database keeps the metadata it is good at.
 
 ### Backups
 `data/*.json` only mirrors the *current* content. The revision history lives

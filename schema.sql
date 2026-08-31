@@ -63,3 +63,29 @@ CREATE TABLE IF NOT EXISTS login_attempts (
     KEY idx_attempts_ip   (ip, attempted_at),
     KEY idx_attempts_user (username, attempted_at)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Uploaded media. The files themselves stay on disk; only their metadata lives
+-- here. Replaces globbing assets/uploads/ on every request and the recycle-bin
+-- state that was kept in data/archive-meta.json.
+CREATE TABLE IF NOT EXISTS media (
+    id            BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+    -- Where the file is right now: under assets/uploads/<type>/ when live, or
+    -- under assets/uploads/recycle/ once archived.
+    path          VARCHAR(255) NOT NULL,
+    filename      VARCHAR(255) NOT NULL,
+    original_name VARCHAR(255) NULL,          -- the name the uploader's file had
+    type          VARCHAR(16)  NOT NULL,      -- images | pdfs | videos
+    mime          VARCHAR(128) NULL,
+    size_bytes    BIGINT UNSIGNED NOT NULL DEFAULT 0,
+    uploaded_at   DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    uploaded_by   VARCHAR(64)  NULL,
+    -- Non-null means the file is in the recycle bin. original_path records where
+    -- a restore should put it back.
+    archived_at   DATETIME     NULL,
+    archived_by   VARCHAR(64)  NULL,
+    original_path VARCHAR(255) NULL,
+    PRIMARY KEY (id),
+    UNIQUE KEY uq_media_path (path),
+    KEY idx_media_live     (archived_at, type),
+    KEY idx_media_filename (filename)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

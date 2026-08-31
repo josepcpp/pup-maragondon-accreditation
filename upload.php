@@ -7,6 +7,8 @@
 session_start();
 header('Content-Type: application/json');
 
+require_once __DIR__ . '/db.php';
+
 if (empty($_SESSION['cms_auth'])) {
     http_response_code(401);
     echo json_encode(['ok' => false, 'error' => 'Unauthorized']);
@@ -125,9 +127,35 @@ if (!move_uploaded_file($f['tmp_name'], $dest)) {
     exit;
 }
 
+$relPath = 'assets/uploads/' . $subdir . '/' . $filename;
+
+// Register the file. If this fails the file is removed again: the media library
+// lists from the database, so a file on disk with no row is invisible and
+// unusable. A clean failure the user can retry beats a silent orphan.
+try {
+    cms_db()->prepare(
+        'INSERT INTO media (path, filename, original_name, type, mime, size_bytes, uploaded_by)
+         VALUES (?, ?, ?, ?, ?, ?, ?)'
+    )->execute([
+        $relPath,
+        $filename,
+        mb_substr((string) $f['name'], 0, 255),
+        $subdir,
+        $mime,
+        (int) $f['size'],
+        (string) ($_SESSION['cms_user'] ?? 'admin'),
+    ]);
+} catch (Throwable $e) {
+    @unlink($dest);
+    error_log('upload: could not register ' . $relPath . ' — ' . $e->getMessage());
+    http_response_code(503);
+    echo json_encode(['ok' => false, 'error' => 'Could not record the upload — please try again']);
+    exit;
+}
+
 echo json_encode([
     'ok'   => true,
-    'path' => 'assets/uploads/' . $subdir . '/' . $filename,
+    'path' => $relPath,
     'name' => $f['name'],
     'type' => $subdir,
     'size' => $f['size'],

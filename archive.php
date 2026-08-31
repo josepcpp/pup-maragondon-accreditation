@@ -2,10 +2,16 @@
 /**
  * archive.php — Recycle Bin backend for the CMS Media Library.
  * Handles: archive, restore, delete (permanent), list.
- * Auto-purges files archived more than 30 days ago on every request.
+ * Auto-purges entries archived more than 30 days ago on every request.
+ *
+ * State lives in the media table (archived_at / archived_by / original_path)
+ * rather than data/archive-meta.json, so it is transactional and stays
+ * consistent with the rest of the media library.
  */
 session_start();
 header('Content-Type: application/json');
+
+require_once __DIR__ . '/db.php';
 
 if (empty($_SESSION['cms_auth'])) {
     http_response_code(401);
@@ -14,9 +20,19 @@ if (empty($_SESSION['cms_auth'])) {
 }
 
 define('RECYCLE_DIR', __DIR__ . '/assets/uploads/recycle/');
-define('META_FILE',   __DIR__ . '/data/archive-meta.json');
+define('RECYCLE_REL', 'assets/uploads/recycle/');
+define('RETENTION_DAYS', 30);
 
 if (!is_dir(RECYCLE_DIR)) mkdir(RECYCLE_DIR, 0755, true);
+
+try {
+    $pdo = cms_db();
+} catch (Throwable $e) {
+    error_log('archive: ' . $e->getMessage());
+    http_response_code(503);
+    echo json_encode(['ok' => false, 'error' => 'Database unavailable']);
+    exit;
+}
 
 // ── CSRF validation ───────────────────────────────────────────────────────────
 function requireCsrf(): void {
@@ -44,34 +60,25 @@ function validateFilename(string $filename): bool {
         && preg_match('#^[^/\\\\]+$#', $filename);
 }
 
-// ── Metadata helpers ──────────────────────────────────────────────────────────
-function loadMeta(): array {
-    if (!file_exists(META_FILE)) return [];
-    return json_decode(file_get_contents(META_FILE), true) ?? [];
-}
+// ── Auto-cleanup: permanently delete entries past the retention window ────────
+function autoCleanup(PDO $pdo): void {
+    $st = $pdo->query(
+        'SELECT id, filename FROM media
+         WHERE archived_at IS NOT NULL
+           AND archived_at < (NOW() - INTERVAL ' . RETENTION_DAYS . ' DAY)'
+    );
 
-function saveMeta(array $meta): void {
-    file_put_contents(META_FILE, json_encode(array_values($meta), JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE));
-}
-
-// ── Auto-cleanup: permanently delete entries older than 30 days ───────────────
-function autoCleanup(): void {
-    $meta    = loadMeta();
-    $changed = false;
-    foreach ($meta as $k => $entry) {
-        if (time() - strtotime($entry['archived_at']) > 30 * 86400) {
-            $fp = RECYCLE_DIR . $entry['filename'];
-            if (file_exists($fp)) unlink($fp);
-            unset($meta[$k]);
-            $changed = true;
-        }
+    foreach ($st->fetchAll() as $row) {
+        $fp = RECYCLE_DIR . $row['filename'];
+        if (is_file($fp)) @unlink($fp);
+        $pdo->prepare('DELETE FROM media WHERE id = ?')->execute([$row['id']]);
     }
-    if ($changed) saveMeta($meta);
 }
 
-autoCleanup();
+autoCleanup($pdo);
 
 $action = $_POST['action'] ?? ($_GET['action'] ?? '');
+$who    = (string) ($_SESSION['cms_user'] ?? 'admin');
 
 switch ($action) {
 
@@ -82,29 +89,59 @@ switch ($action) {
             echo json_encode(['ok' => false, 'error' => 'Invalid file path.']);
             exit;
         }
+
         $fullPath = __DIR__ . '/' . $path;
         if (!file_exists($fullPath)) {
             echo json_encode(['ok' => false, 'error' => 'File not found.']);
             exit;
         }
+
         $filename    = basename($path);
         $recyclePath = RECYCLE_DIR . $filename;
         if (file_exists($recyclePath)) {
-            $filename    = pathinfo($filename, PATHINFO_FILENAME) . '_' . uniqid() . '.' . pathinfo($filename, PATHINFO_EXTENSION);
+            $filename    = pathinfo($filename, PATHINFO_FILENAME) . '_' . uniqid()
+                         . '.' . pathinfo($filename, PATHINFO_EXTENSION);
             $recyclePath = RECYCLE_DIR . $filename;
         }
+
         if (!rename($fullPath, $recyclePath)) {
             echo json_encode(['ok' => false, 'error' => 'Could not move file to recycle bin.']);
             exit;
         }
-        $meta   = loadMeta();
-        $meta[] = [
-            'original_path' => $path,
-            'filename'      => $filename,
-            'archived_at'   => date('c'),
-            'expires_at'    => date('c', strtotime('+30 days')),
-        ];
-        saveMeta($meta);
+
+        try {
+            $upd = $pdo->prepare(
+                'UPDATE media
+                 SET path = ?, filename = ?, archived_at = NOW(), archived_by = ?, original_path = ?
+                 WHERE path = ? AND archived_at IS NULL'
+            );
+            $upd->execute([RECYCLE_REL . $filename, $filename, $who, $path, $path]);
+
+            // A file that predates the media table has no row yet. Record it now
+            // rather than refusing to archive it.
+            if ($upd->rowCount() === 0) {
+                preg_match('#^assets/uploads/([a-z]+)/#', $path, $m);
+                $pdo->prepare(
+                    'INSERT INTO media (path, filename, type, size_bytes, archived_at, archived_by, original_path)
+                     VALUES (?, ?, ?, ?, NOW(), ?, ?)'
+                )->execute([
+                    RECYCLE_REL . $filename,
+                    $filename,
+                    $m[1] ?? 'images',
+                    is_file($recyclePath) ? (int) filesize($recyclePath) : 0,
+                    $who,
+                    $path,
+                ]);
+            }
+        } catch (Throwable $e) {
+            // Put the file back so disk and table cannot disagree.
+            @rename($recyclePath, $fullPath);
+            error_log('archive: ' . $e->getMessage());
+            http_response_code(503);
+            echo json_encode(['ok' => false, 'error' => 'Could not record the archive — the file was left in place.']);
+            exit;
+        }
+
         echo json_encode(['ok' => true]);
         break;
 
@@ -115,30 +152,55 @@ switch ($action) {
             echo json_encode(['ok' => false, 'error' => 'Invalid filename.']);
             exit;
         }
-        $meta  = loadMeta();
-        $entry = null;
-        $idx   = null;
-        foreach ($meta as $i => $m) {
-            if ($m['filename'] === $filename) { $entry = $m; $idx = $i; break; }
-        }
-        if ($entry === null) {
+
+        $st = $pdo->prepare(
+            'SELECT id, original_path FROM media
+             WHERE filename = ? AND archived_at IS NOT NULL LIMIT 1'
+        );
+        $st->execute([$filename]);
+        $entry = $st->fetch();
+
+        if (!$entry) {
             echo json_encode(['ok' => false, 'error' => 'Not found in recycle bin.']);
             exit;
         }
+
         $recyclePath  = RECYCLE_DIR . $filename;
-        $originalFull = __DIR__ . '/' . ltrim($entry['original_path'], '/');
-        $dir = dirname($originalFull);
+        $originalRel  = ltrim((string) $entry['original_path'], '/');
+        $originalFull = __DIR__ . '/' . $originalRel;
+        $dir          = dirname($originalFull);
+
         if (!is_dir($dir)) mkdir($dir, 0755, true);
+
         if (file_exists($originalFull)) {
-            // Avoid overwriting an existing file with the same name
-            $originalFull = $dir . '/' . pathinfo(basename($originalFull), PATHINFO_FILENAME)
-                          . '_restored_' . uniqid() . '.' . pathinfo(basename($originalFull), PATHINFO_EXTENSION);
-            $entry['original_path'] = 'assets/uploads/' . basename($dir) . '/' . basename($originalFull);
+            // Something already occupies the original name; restore alongside it.
+            $base         = pathinfo(basename($originalFull), PATHINFO_FILENAME);
+            $ext          = pathinfo(basename($originalFull), PATHINFO_EXTENSION);
+            $newName      = $base . '_restored_' . uniqid() . '.' . $ext;
+            $originalFull = $dir . '/' . $newName;
+            $originalRel  = 'assets/uploads/' . basename($dir) . '/' . $newName;
         }
-        rename($recyclePath, $originalFull);
-        unset($meta[$idx]);
-        saveMeta($meta);
-        echo json_encode(['ok' => true, 'path' => $entry['original_path']]);
+
+        if (!rename($recyclePath, $originalFull)) {
+            echo json_encode(['ok' => false, 'error' => 'Could not move the file back.']);
+            exit;
+        }
+
+        try {
+            $pdo->prepare(
+                'UPDATE media
+                 SET path = ?, filename = ?, archived_at = NULL, archived_by = NULL, original_path = NULL
+                 WHERE id = ?'
+            )->execute([$originalRel, basename($originalFull), $entry['id']]);
+        } catch (Throwable $e) {
+            @rename($originalFull, $recyclePath);
+            error_log('restore: ' . $e->getMessage());
+            http_response_code(503);
+            echo json_encode(['ok' => false, 'error' => 'Could not record the restore — the file stayed in the recycle bin.']);
+            exit;
+        }
+
+        echo json_encode(['ok' => true, 'path' => $originalRel]);
         break;
 
     case 'delete':
@@ -148,26 +210,42 @@ switch ($action) {
             echo json_encode(['ok' => false, 'error' => 'Invalid filename.']);
             exit;
         }
-        $meta = loadMeta();
-        $idx  = null;
-        foreach ($meta as $i => $m) {
-            if ($m['filename'] === $filename) { $idx = $i; break; }
-        }
-        if ($idx === null) {
+
+        $st = $pdo->prepare('SELECT id FROM media WHERE filename = ? AND archived_at IS NOT NULL LIMIT 1');
+        $st->execute([$filename]);
+        $id = $st->fetchColumn();
+
+        if ($id === false) {
             echo json_encode(['ok' => false, 'error' => 'Not found in recycle bin.']);
             exit;
         }
+
         $fp = RECYCLE_DIR . $filename;
-        if (file_exists($fp)) unlink($fp);
-        unset($meta[$idx]);
-        saveMeta($meta);
+        if (is_file($fp)) @unlink($fp);
+        $pdo->prepare('DELETE FROM media WHERE id = ?')->execute([$id]);
+
         echo json_encode(['ok' => true]);
         break;
 
     case 'list':
         // GET — no state-changing operation, CSRF not required
-        $meta = loadMeta();
-        echo json_encode(['ok' => true, 'files' => $meta]);
+        $rows = $pdo->query(
+            'SELECT filename, original_path, archived_at, archived_by,
+                    DATE_ADD(archived_at, INTERVAL ' . RETENTION_DAYS . ' DAY) AS expires_at
+             FROM media
+             WHERE archived_at IS NOT NULL
+             ORDER BY archived_at DESC'
+        )->fetchAll();
+
+        // The admin panel parses these as dates, so hand back ISO-8601 exactly
+        // as the JSON file used to.
+        foreach ($rows as &$r) {
+            $r['archived_at'] = date('c', strtotime($r['archived_at']));
+            $r['expires_at']  = date('c', strtotime($r['expires_at']));
+        }
+        unset($r);
+
+        echo json_encode(['ok' => true, 'files' => $rows]);
         break;
 
     default:

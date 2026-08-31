@@ -5,6 +5,8 @@
 session_start();
 header('Content-Type: application/json');
 
+require_once __DIR__ . '/db.php';
+
 if (empty($_SESSION['cms_auth'])) {
     http_response_code(401);
     echo json_encode(['ok' => false, 'error' => 'Unauthorized']);
@@ -67,9 +69,24 @@ if (file_exists($newFull)) {
     exit;
 }
 
-if (rename($oldFull, $newFull)) {
-    $newPath = dirname($oldPath) . '/' . $newName;
-    echo json_encode(['ok' => true, 'new_path' => $newPath, 'new_name' => $newName]);
-} else {
+if (!rename($oldFull, $newFull)) {
     echo json_encode(['ok' => false, 'error' => 'Rename failed — check file permissions']);
+    exit;
 }
+
+$newPath = dirname($oldPath) . '/' . $newName;
+
+// Keep the media row in step. If the update fails, put the file back so the
+// table and the disk cannot disagree about where it lives.
+try {
+    cms_db()->prepare('UPDATE media SET path = ?, filename = ? WHERE path = ?')
+            ->execute([$newPath, $newName, $oldPath]);
+} catch (Throwable $e) {
+    @rename($newFull, $oldFull);
+    error_log('rename: could not update media row for ' . $oldPath . ' — ' . $e->getMessage());
+    http_response_code(503);
+    echo json_encode(['ok' => false, 'error' => 'Could not record the rename — the file was left unchanged']);
+    exit;
+}
+
+echo json_encode(['ok' => true, 'new_path' => $newPath, 'new_name' => $newName]);
