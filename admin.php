@@ -19,10 +19,17 @@ if (!file_exists($configFile)) {
 require_once $configFile;
 require_once __DIR__ . '/db.php';
 
-if (!defined('CMS_PASSWORD_HASH') || CMS_PASSWORD_HASH === '' || !str_starts_with(CMS_PASSWORD_HASH, '$2y$')) {
+// Accounts live in the users table now. config.php only needs the database
+// credentials; CMS_PASSWORD_HASH is no longer consulted at login.
+if (!defined('DB_NAME')) {
     http_response_code(500);
-    exit('CMS_PASSWORD_HASH is not set in config.php — run: php hash-password.php');
+    exit('Database settings are missing from config.php.');
 }
+
+// A valid bcrypt hash of a random string, never matched by any real password.
+// Used so a login attempt for a non-existent username still performs the same
+// work as one for a real account.
+define('DUMMY_HASH', '$2y$10$j1iK12dLTevn5xNefXYfFu/YIvliiWuZsYwk2VpENOg0EOxNKJFlG');
 
 define('CMS_DATA_DIR', __DIR__ . '/data/');
 define('SESSION_TIMEOUT', 1800); // 30 minutes
@@ -45,38 +52,30 @@ if (empty($_SESSION['csrf_token'])) {
 $csrfToken = $_SESSION['csrf_token'];
 
 // ── Login rate limiting ───────────────────────────────────────────────────────
-function _loginAttemptsFile(): string { return CMS_DATA_DIR . 'login-attempts.json'; }
-
-function _loadAttempts(): array {
-    $f = _loginAttemptsFile();
-    return file_exists($f) ? (json_decode(file_get_contents($f), true) ?? []) : [];
+// Was data/login-attempts.json, which was rewritten in full on every failed
+// login and kept visitor IP addresses inside the web root.
+function isRateLimited(PDO $pdo, string $ip): bool {
+    $st = $pdo->prepare(
+        'SELECT COUNT(*) FROM login_attempts
+         WHERE ip = ? AND success = 0 AND attempted_at > (NOW() - INTERVAL 5 MINUTE)'
+    );
+    $st->execute([$ip]);
+    return (int) $st->fetchColumn() >= 5;
 }
 
-function _saveAttempts(array $data): void {
-    file_put_contents(_loginAttemptsFile(), json_encode($data));
-}
+function recordAttempt(PDO $pdo, string $ip, ?string $username, bool $success): void {
+    $pdo->prepare('INSERT INTO login_attempts (ip, username, success) VALUES (?, ?, ?)')
+        ->execute([$ip, $username, $success ? 1 : 0]);
 
-function isRateLimited(string $ip): bool {
-    $data    = _loadAttempts();
-    $entries = $data[$ip] ?? [];
-    $recent  = array_filter($entries, fn($t) => time() - $t < 300); // within 5 min
-    return count($recent) >= 5;
-}
-
-function recordAttempt(string $ip, bool $success): void {
-    $data = _loadAttempts();
     if ($success) {
-        unset($data[$ip]);
-    } else {
-        $data[$ip]   = array_values(array_filter($data[$ip] ?? [], fn($t) => time() - $t < 300));
-        $data[$ip][] = time();
+        // A correct password clears the failure streak for that address.
+        $pdo->prepare('DELETE FROM login_attempts WHERE ip = ? AND success = 0')->execute([$ip]);
     }
-    // Prune old IPs
-    foreach ($data as $k => $v) {
-        $data[$k] = array_values(array_filter($v, fn($t) => time() - $t < 300));
-        if (empty($data[$k])) unset($data[$k]);
+
+    // Occasional cleanup so the table cannot grow without bound.
+    if (random_int(1, 20) === 1) {
+        $pdo->exec('DELETE FROM login_attempts WHERE attempted_at < (NOW() - INTERVAL 30 DAY)');
     }
-    _saveAttempts($data);
 }
 
 $pages = [
@@ -98,24 +97,58 @@ $pages = [
     'bsba-hrm-compliance'    => 'BSBA-HRM Compliance',
     'footer'                 => 'Footer',
 ];
-
 $ip = $_SERVER['REMOTE_ADDR'] ?? '0.0.0.0';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['cms_password'])) {
-    if (isRateLimited($ip)) {
-        $loginError = 'Too many failed attempts. Please wait a few minutes and try again.';
-    } elseif (password_verify((string) $_POST['cms_password'], CMS_PASSWORD_HASH)) {
-        recordAttempt($ip, true);
-        session_regenerate_id(true);
-        $_SESSION['cms_auth']      = true;
-        $_SESSION['last_activity'] = time();
-        $_SESSION['csrf_token']    = bin2hex(random_bytes(32));
-        $csrfToken = $_SESSION['csrf_token'];
-        header('Location: admin.php');
-        exit;
-    } else {
-        recordAttempt($ip, false);
-        $loginError = 'Incorrect password. Please try again.';
+    $username = trim((string) ($_POST['cms_username'] ?? ''));
+    $password = (string) $_POST['cms_password'];
+
+    try {
+        $authDb = cms_db();
+    } catch (Throwable $e) {
+        error_log('admin login: ' . $e->getMessage());
+        $authDb     = null;
+        $loginError = 'The database is unavailable, so signing in is not possible right now.';
+    }
+
+    if ($authDb !== null) {
+        if (isRateLimited($authDb, $ip)) {
+            $loginError = 'Too many failed attempts. Please wait a few minutes and try again.';
+        } else {
+            $st = $authDb->prepare('SELECT * FROM users WHERE username = ? AND is_active = 1');
+            $st->execute([$username]);
+            $user = $st->fetch();
+
+            if ($user) {
+                $valid = password_verify($password, $user['password_hash']);
+            } else {
+                // Check against a throwaway hash so an unknown username costs the
+                // same time as a wrong password. Without this, response timing
+                // reveals which accounts exist.
+                password_verify($password, DUMMY_HASH);
+                $valid = false;
+            }
+
+            if ($valid) {
+                recordAttempt($authDb, $ip, $username, true);
+                $authDb->prepare('UPDATE users SET last_login_at = NOW() WHERE id = ?')
+                       ->execute([$user['id']]);
+
+                session_regenerate_id(true);
+                $_SESSION['cms_auth']      = true;
+                $_SESSION['cms_user']      = $user['username'];
+                $_SESSION['cms_name']      = $user['display_name'];
+                $_SESSION['last_activity'] = time();
+                $_SESSION['csrf_token']    = bin2hex(random_bytes(32));
+                $csrfToken = $_SESSION['csrf_token'];
+                header('Location: admin.php');
+                exit;
+            }
+
+            recordAttempt($authDb, $ip, $username !== '' ? $username : null, false);
+            // The same message either way, so the form never confirms a username.
+            $loginError = 'Incorrect username or password.';
+        }
     }
 }
 
@@ -256,6 +289,8 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
 .sidebar-nav li a i             { width: 15px; text-align: center; font-size: 0.77rem; flex-shrink: 0; }
 .sidebar-divider { height: 1px; background: rgba(255,255,255,0.1); margin: 5px 14px; }
 .sidebar-footer { padding: 8px 8px 14px; border-top: 1px solid rgba(255,255,255,0.12); margin-top: auto; flex-shrink: 0; }
+.signed-in-as { display: flex; align-items: center; gap: 9px; padding: 9px 12px; font-size: 0.78rem; color: rgba(255,255,255,0.75); overflow: hidden; }
+.signed-in-as span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .sidebar-footer a {
   display: flex; align-items: center; gap: 8px; color: rgba(255,255,255,0.5); font-size: 0.8rem;
   text-decoration: none; padding: 7px 10px; border-radius: 7px; transition: background .15s, color .15s;
@@ -710,7 +745,8 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
       <div class="login-error"><i class="fa-solid fa-triangle-exclamation"></i> <?= htmlspecialchars($loginError) ?></div>
     <?php endif; ?>
     <form method="POST">
-      <input type="password" name="cms_password" class="login-input" placeholder="Enter admin password" autofocus autocomplete="current-password" required />
+      <input type="text" name="cms_username" class="login-input" placeholder="Username" autofocus autocomplete="username" required style="margin-bottom:10px" />
+      <input type="password" name="cms_password" class="login-input" placeholder="Password" autocomplete="current-password" required />
       <button type="submit" class="login-btn"><i class="fa-solid fa-lock-open"></i> &nbsp;Sign In</button>
     </form>
   </div>
@@ -770,6 +806,10 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
     </ul>
 
     <div class="sidebar-footer">
+      <div class="signed-in-as">
+        <i class="fa-solid fa-user"></i>
+        <span><?= htmlspecialchars($_SESSION['cms_name'] ?? $_SESSION['cms_user'] ?? 'Signed in', ENT_QUOTES) ?></span>
+      </div>
       <a href="?logout=1"><i class="fa-solid fa-right-from-bracket"></i> Sign Out</a>
     </div>
   </aside>

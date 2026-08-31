@@ -16,6 +16,7 @@ your-project/
 ├── migrate.php           ← CLI tool: imports data/*.json into the database
 ├── revisions.php         ← API endpoint: list, view and restore past versions
 ├── backup.php            ← CLI tool: dump, restore and prune the database
+├── users.php             ← CLI tool: manage editor accounts
 │
 ├── backups/              ← Gzipped database dumps — NOT committed
 ├── config.php            ← Admin password — NOT committed, create on each server
@@ -105,11 +106,37 @@ php migrate.php
 Put the same credentials in `config.php` (`DB_HOST`, `DB_NAME`, `DB_USER`,
 `DB_PASS`). Check the result with `php migrate.php --status`.
 
-### 5. Access the admin panel
+### 5. Create the first editor account
+Accounts live in the database. Create the first one from the password you just
+set in `config.php`:
+
+```bash
+php users.php --seed
+```
+
+It asks for a username and display name, reuses the existing password hash, and
+prints what to do next. After that you can remove `CMS_PASSWORD_HASH` from
+`config.php` — it is no longer used for signing in.
+
+Managing accounts afterwards:
+
+```bash
+php users.php --list
+php users.php --add <username>       # prompts for name and password
+php users.php --passwd <username>    # change someone's password
+php users.php --disable <username>   # revoke access, keep their history
+php users.php --enable  <username>
+```
+
+Accounts are disabled rather than deleted, because `content_revisions.saved_by`
+names the person who made each change and that attribution should survive them
+leaving. The tool refuses to disable the last active account.
+
+### 6. Access the admin panel
 Go to: `https://yoursite.com/admin.php`
 
 This URL is not linked anywhere on the public site — it is hidden by URL only.
-Log in with the password you set above.
+Log in with the username and password you set above.
 
 ---
 
@@ -162,8 +189,13 @@ To add another program:
 - `upload.php` derives each file's extension from its sniffed MIME type, never
   from the uploaded filename. SVG is rejected because it executes script when
   opened directly
-- The admin password is stored only as a bcrypt hash and checked with
-  `password_verify()`; the plaintext is never written to disk
+- Each editor has their own account; passwords are stored only as bcrypt hashes
+  and checked with `password_verify()`, and plaintext is never written to disk
+- A failed sign-in gives the same message whether the username or the password
+  was wrong, and an unknown username still runs a hash comparison, so neither the
+  wording nor the response time reveals which accounts exist
+- Sign-in attempts are rate limited to 5 failures per IP address in 5 minutes,
+  recorded in the database rather than a JSON file inside the web root
 - CSRF tokens on all four write endpoints are compared with `hash_equals()`,
   so the check does not leak information through timing
 - `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy` and

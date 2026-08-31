@@ -33,3 +33,33 @@ CREATE TABLE IF NOT EXISTS content_revisions (
     KEY idx_page_saved   (page_key, saved_at),
     KEY idx_page_version (page_key, version)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Editor accounts. Replaces the single shared password in config.php, so that
+-- pages.updated_by and content_revisions.saved_by name an actual person rather
+-- than always reading "admin".
+CREATE TABLE IF NOT EXISTS users (
+    id            INT UNSIGNED NOT NULL AUTO_INCREMENT,
+    username      VARCHAR(64)  NOT NULL,
+    password_hash VARCHAR(255) NOT NULL,
+    display_name  VARCHAR(128) NOT NULL,
+    -- Disabling rather than deleting keeps a departed editor's name attached to
+    -- the revisions they made.
+    is_active     TINYINT(1)   NOT NULL DEFAULT 1,
+    created_at    DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    last_login_at DATETIME     NULL,
+    PRIMARY KEY (id),
+    UNIQUE KEY uq_users_username (username)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Login rate limiting. Replaces data/login-attempts.json, which was rewritten in
+-- full on every failed login and stored visitor IP addresses in the web root.
+CREATE TABLE IF NOT EXISTS login_attempts (
+    id           BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+    ip           VARCHAR(45)  NOT NULL,   -- wide enough for IPv6
+    username     VARCHAR(64)  NULL,
+    success      TINYINT(1)   NOT NULL DEFAULT 0,
+    attempted_at DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (id),
+    KEY idx_attempts_ip   (ip, attempted_at),
+    KEY idx_attempts_user (username, attempted_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
